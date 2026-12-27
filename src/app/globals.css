@@ -238,6 +238,72 @@ body {
   -webkit-transform: rotateY(180deg) translateZ(2px);
 }
 
+/* 3D Hardcover Book ("El Libro de Origen 20sobre20") */
+.v20-book-stage {
+  perspective: 1800px;
+  -webkit-perspective: 1800px;
+}
+
+@keyframes v20BookTurnNext {
+  0% {
+    transform: rotateY(0deg);
+  }
+  100% {
+    transform: rotateY(-180deg);
+  }
+}
+
+@keyframes v20BookTurnPrev {
+  0% {
+    transform: rotateY(0deg);
+  }
+  100% {
+    transform: rotateY(180deg);
+  }
+}
+
+@keyframes v20BookOpenReveal {
+  0% {
+    opacity: 0.25;
+    transform: perspective(1800px) rotateY(-16deg) scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: perspective(1800px) rotateY(0deg) scale(1);
+  }
+}
+
+@keyframes v20BookCoverClose {
+  0% {
+    opacity: 0.4;
+    transform: perspective(1800px) rotateY(14deg) scale(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: perspective(1800px) rotateY(0deg) scale(1);
+  }
+}
+
+.v20-book-leaf-next {
+  animation: v20BookTurnNext 620ms cubic-bezier(0.45, 0, 0.55, 1) forwards;
+  will-change: transform;
+}
+
+.v20-book-leaf-prev {
+  animation: v20BookTurnPrev 620ms cubic-bezier(0.45, 0, 0.55, 1) forwards;
+  will-change: transform;
+}
+
+.v20-book-open-anim {
+  animation: v20BookOpenReveal 560ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  will-change: transform, opacity;
+}
+
+.v20-book-cover-anim {
+  animation: v20BookCoverClose 460ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  will-change: transform, opacity;
+}
+
 .v20-no-scrollbar::-webkit-scrollbar {
   display: none;
 }
@@ -332,7 +398,11 @@ html.js-reveal-ready .reveal:not(.is-visible) {
   .v20-marquee-track,
   .v20-ember-glow,
   .v20-skillet-float,
-  .tagine-letter {
+  .tagine-letter,
+  .v20-book-leaf-next,
+  .v20-book-leaf-prev,
+  .v20-book-open-anim,
+  .v20-book-cover-anim {
     animation: none !important;
   }
   [data-reveal],
