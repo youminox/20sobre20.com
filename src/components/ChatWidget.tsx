@@ -1,13 +1,35 @@
 "use client";
 
-import { useEffect, useRef, useState, type FormEvent } from "react";
-import { CHAT_ENDPOINT, OPEN_CHAT_EVENT } from "@/lib/chat-constants";
+import { useEffect, useRef, useState, type CSSProperties, type FormEvent } from "react";
+import { CHAT_ENDPOINT, GRILL_FLARE_EVENT, OPEN_CHAT_EVENT } from "@/lib/chat-constants";
 
 interface Msg {
   role: "user" | "assistant";
   content: string;
   options?: string[];
 }
+
+const HEAT_BG_COLORS = [
+  "#6b1a2c", // 0: default burdeos
+  "#881928", // 1: warming
+  "#a61c24", // 2: glowing red
+  "#c6221e", // 3: hot red
+  "#dc2626", // 4: incandescent red
+  "#ea3e14", // 5: forge orange-red
+  "#f9530b", // 6: about to burn
+  "#17100d", // 7: charred glowing coal
+];
+
+const BURN_SPARKS: Array<{ sx: string; sy: string; delay: string }> = [
+  { sx: "-34px", sy: "-28px", delay: "0ms" },
+  { sx: "-14px", sy: "-40px", delay: "35ms" },
+  { sx: "6px", sy: "-44px", delay: "60ms" },
+  { sx: "26px", sy: "-34px", delay: "25ms" },
+  { sx: "40px", sy: "-16px", delay: "80ms" },
+  { sx: "-42px", sy: "-10px", delay: "50ms" },
+  { sx: "18px", sy: "-24px", delay: "110ms" },
+  { sx: "-22px", sy: "-20px", delay: "95ms" },
+];
 
 function getOrCreateVisitorId(): string {
   if (typeof window === "undefined") return "anon";
@@ -22,6 +44,7 @@ function getOrCreateVisitorId(): string {
 
 export default function ChatWidget() {
   const [open, setOpen] = useState(false);
+  const openRef = useRef(false);
   const [tab, setTab] = useState<"chat" | "reserve">("chat");
   const [messages, setMessages] = useState<Msg[]>([
     {
@@ -39,6 +62,13 @@ export default function ChatWidget() {
   const [loading, setLoading] = useState(false);
   const [sessionId, setSessionId] = useState<string | null>(null);
 
+  // 7-click progressive heat & burned-coal teaser bubble state
+  const [heatClicks, setHeatClicks] = useState(0);
+  const [showBurnBubble, setShowBurnBubble] = useState(false);
+  const [sparkKey, setSparkKey] = useState(0);
+  const coolDelayTimerRef = useRef<number | null>(null);
+  const coolStepIntervalRef = useRef<number | null>(null);
+
   // Reservation lead state
   const [resName, setResName] = useState("");
   const [resGuests, setResGuests] = useState("2");
@@ -52,14 +82,19 @@ export default function ChatWidget() {
   const listRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
+    openRef.current = open;
+    if (open) {
+      setShowBurnBubble(false);
+    }
+  }, [open]);
+
+  useEffect(() => {
     fetch(CHAT_ENDPOINT)
       .then((r) => r.json())
       .then((d) => {
         if (d?.ok && d?.config?.welcome_message) {
           setMessages((prev) =>
-            prev.length === 1
-              ? [{ ...prev[0], content: d.config.welcome_message }]
-              : prev
+            prev.length === 1 ? [{ ...prev[0], content: d.config.welcome_message }] : prev
           );
         }
       })
@@ -71,6 +106,57 @@ export default function ChatWidget() {
       listRef.current.scrollTop = listRef.current.scrollHeight;
     }
   }, [messages, open, tab]);
+
+  // Listen for Hero grill flare clicks: progressive red-hot fill (1..6) -> burned coal + bubble (7)
+  useEffect(() => {
+    const clearCooldownTimers = () => {
+      if (coolDelayTimerRef.current) {
+        window.clearTimeout(coolDelayTimerRef.current);
+        coolDelayTimerRef.current = null;
+      }
+      if (coolStepIntervalRef.current) {
+        window.clearInterval(coolStepIntervalRef.current);
+        coolStepIntervalRef.current = null;
+      }
+    };
+
+    const onGrillFlare = () => {
+      clearCooldownTimers();
+
+      setHeatClicks((prev) => {
+        const next = Math.min(7, prev + 1);
+        if (next === 7) {
+          setSparkKey((k) => k + 1);
+          if (!openRef.current) {
+            setShowBurnBubble(true);
+          }
+        }
+        return next;
+      });
+
+      // Keep accumulated heat for 25s before cooling step-by-step (only cools clicks < 7)
+      coolDelayTimerRef.current = window.setTimeout(() => {
+        coolStepIntervalRef.current = window.setInterval(() => {
+          setHeatClicks((curr) => {
+            if (curr <= 0 || curr >= 7) {
+              if (coolStepIntervalRef.current) {
+                window.clearInterval(coolStepIntervalRef.current);
+                coolStepIntervalRef.current = null;
+              }
+              return curr;
+            }
+            return curr - 1;
+          });
+        }, 2500);
+      }, 25000);
+    };
+
+    window.addEventListener(GRILL_FLARE_EVENT, onGrillFlare);
+    return () => {
+      window.removeEventListener(GRILL_FLARE_EVENT, onGrillFlare);
+      clearCooldownTimers();
+    };
+  }, []);
 
   const sendMessage = async (text: string) => {
     const clean = text.trim();
@@ -119,10 +205,13 @@ export default function ChatWidget() {
 
   useEffect(() => {
     const handler = (e: Event) => {
-      const prompt = (e as CustomEvent<{ prompt?: string }>).detail?.prompt || "";
+      const detail = (e as CustomEvent<{ prompt?: string; tab?: "chat" | "reserve" }>).detail;
+      const prompt = detail?.prompt || "";
+      const nextTab = detail?.tab === "reserve" ? "reserve" : "chat";
+      setShowBurnBubble(false);
       setOpen(true);
-      setTab("chat");
-      if (prompt) {
+      setTab(nextTab);
+      if (prompt && nextTab === "chat") {
         sendMessage(prompt);
       }
     };
@@ -166,8 +255,91 @@ export default function ChatWidget() {
     }
   };
 
+  const isBurned = heatClicks >= 7;
+  const isHotShake = heatClicks === 5 || heatClicks === 6;
+  const fillPct = isBurned ? 100 : Math.round((heatClicks / 7) * 100);
+  const bgHex = HEAT_BG_COLORS[Math.min(7, heatClicks)];
+
+  const triggerGlow =
+    heatClicks === 0
+      ? "0 12px 35px rgba(0,0,0,0.65)"
+      : isBurned
+        ? "0 12px 35px rgba(0,0,0,0.85), 0 0 26px rgba(234,88,12,0.72), inset 0 0 16px rgba(239,68,68,0.52)"
+        : `0 12px 32px rgba(0,0,0,0.68), 0 0 ${12 + heatClicks * 4}px rgba(239, 68, 68, ${
+            0.3 + heatClicks * 0.1
+          })`;
+
   return (
     <div className="fixed bottom-5 right-5 z-50 flex flex-col items-end">
+      {/* 7-Click Burn-Out Proactive AI Speech Bubble */}
+      {showBurnBubble && !open && (
+        <div
+          role="dialog"
+          aria-label="Mensaje de El Parrillero IA"
+          className="relative mb-3.5 w-[290px] sm:w-[316px] max-w-[calc(100vw-2.5rem)] rounded-2xl border border-[#f97316]/60 bg-[#18110e]/96 p-3.5 text-[#efe3cf] shadow-[0_20px_50px_rgba(0,0,0,0.78),0_0_24px_rgba(234,88,12,0.3)] backdrop-blur-md animate-[v20BubblePop_0.38s_cubic-bezier(0.22,1,0.36,1)]"
+        >
+          <button
+            type="button"
+            onClick={() => setShowBurnBubble(false)}
+            aria-label="Cerrar mensaje"
+            className="absolute right-2.5 top-2.5 flex h-6 w-6 items-center justify-center rounded-full bg-white/10 text-[11px] text-[#efe3cf]/80 hover:bg-white/20 hover:text-white cursor-pointer"
+          >
+            ✕
+          </button>
+
+          <button
+            type="button"
+            onClick={() => {
+              setShowBurnBubble(false);
+              setOpen(true);
+              setTab("chat");
+            }}
+            className="block w-full pr-6 text-left cursor-pointer"
+          >
+            <p className="font-mono text-[9.5px] font-bold uppercase tracking-[0.16em] text-[#fb923c]">
+              El Parrillero IA · Al rojo vivo
+            </p>
+            <p className="mt-1 text-[13px] font-semibold leading-snug text-[#fff7ed]">
+              ¡Hola! 🔥 Veo que estás interesado, pregúntame lo que desees.
+            </p>
+          </button>
+
+          <div className="mt-3 flex flex-wrap gap-1.5">
+            <button
+              type="button"
+              onClick={() => {
+                setShowBurnBubble(false);
+                setOpen(true);
+                setTab("chat");
+                sendMessage(
+                  "Recomiéndame el mejor corte de la carta según cuántas personas somos y presupuesto."
+                );
+              }}
+              className="rounded-full border border-[#f97316]/45 bg-[#2a160d] px-2.5 py-1 text-[10.5px] font-semibold text-[#fed7aa] hover:bg-[#f97316] hover:text-[#140d0a] transition-colors cursor-pointer"
+            >
+              🥩 Recomiéndame un corte
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                setShowBurnBubble(false);
+                setOpen(true);
+                setTab("reserve");
+              }}
+              className="rounded-full border border-[#efe3cf]/25 bg-white/8 px-2.5 py-1 text-[10.5px] font-semibold text-[#efe3cf] hover:border-[#e09a43] hover:text-[#e09a43] transition-colors cursor-pointer"
+            >
+              📅 Reservar mesa
+            </button>
+          </div>
+
+          {/* Speech bubble pointer triangle toward button */}
+          <span
+            aria-hidden="true"
+            className="pointer-events-none absolute -bottom-2 right-8 h-3.5 w-3.5 rotate-45 border-b border-r border-[#f97316]/60 bg-[#18110e]"
+          />
+        </div>
+      )}
+
       {open && (
         <div className="mb-3 flex h-[540px] w-[355px] max-w-[calc(100vw-2rem)] flex-col overflow-hidden rounded-3xl border border-[#b9803a]/35 bg-[#120e0c] text-[#efe3cf] shadow-[0_24px_70px_rgba(0,0,0,0.75)]">
           {/* Header */}
@@ -351,17 +523,112 @@ export default function ChatWidget() {
         </div>
       )}
 
-      <button
-        type="button"
-        onClick={() => setOpen((v) => !v)}
-        aria-label="Abrir El Parrillero IA"
-        className="group inline-flex items-center gap-2.5 rounded-full border border-[#b9803a]/70 bg-[#6b1a2c] px-4 py-3 text-xs font-bold text-[#efe3cf] shadow-[0_12px_35px_rgba(0,0,0,0.65)] transition-transform hover:scale-105 cursor-pointer"
-      >
-        <span className="flex h-6 w-6 items-center justify-center rounded-full bg-[#e09a43] text-xs text-[#120d0b]">
-          🔥
-        </span>
-        <span>{open ? "Cerrar IA" : "El Parrillero IA"}</span>
-      </button>
+      {/* Floating Trigger with 7-Click Red-Hot Ignition -> Charred Coal Burn-Out */}
+      <div className="relative overflow-visible">
+        {/* Click-7 Golden Spark Burst */}
+        {sparkKey > 0 && (
+          <div
+            key={`sparks-${sparkKey}`}
+            aria-hidden="true"
+            className="pointer-events-none absolute left-1/2 top-1/2 z-20"
+          >
+            {BURN_SPARKS.map((sp, idx) => (
+              <span
+                key={idx}
+                className="absolute h-1.5 w-1.5 rounded-full bg-[#fde047] shadow-[0_0_8px_#fb923c]"
+                style={
+                  {
+                    "--sx": sp.sx,
+                    "--sy": sp.sy,
+                    animation: `v20SparkPop 650ms cubic-bezier(0.22,1,0.36,1) ${sp.delay} forwards`,
+                  } as CSSProperties
+                }
+              />
+            ))}
+          </div>
+        )}
+
+        {/* Click-7 Subtle Rising Wispy Smoke Above Charred Button */}
+        {isBurned && !open && (
+          <div aria-hidden="true" className="pointer-events-none absolute -top-3 left-6 z-0 flex gap-3">
+            <span className="h-3 w-3 rounded-full bg-[#d6c8bc]/30 blur-[3px] animate-[v20SmokeWisp_2.6s_ease-out_infinite]" />
+            <span className="h-2.5 w-2.5 rounded-full bg-[#e8ddd3]/25 blur-[3px] animate-[v20SmokeWisp_3.1s_ease-out_0.7s_infinite]" />
+          </div>
+        )}
+
+        <button
+          type="button"
+          data-heat-clicks={heatClicks}
+          onClick={() => {
+            setShowBurnBubble(false);
+            setOpen((v) => !v);
+          }}
+          aria-label="Abrir El Parrillero IA"
+          className={`group relative z-10 inline-flex items-center gap-2.5 overflow-hidden rounded-full border px-4 py-3 text-xs font-bold text-[#efe3cf] transition-all duration-300 hover:scale-105 cursor-pointer ${
+            isBurned
+              ? "border-[#f97316]"
+              : heatClicks >= 4
+                ? "border-[#fb923c]"
+                : "border-[#b9803a]/70"
+          }`}
+          style={{
+            backgroundColor: bgHex,
+            boxShadow: triggerGlow,
+            animation: isHotShake ? "v20HeatTremor 0.28s linear infinite" : undefined,
+          }}
+        >
+          {/* Rising Internal Liquid Fire Fill (Clicks 1..6) */}
+          {heatClicks > 0 && !isBurned && (
+            <span
+              aria-hidden="true"
+              className="pointer-events-none absolute inset-x-0 bottom-0 z-0 transition-all duration-500"
+              style={{
+                height: `${fillPct}%`,
+                background:
+                  "linear-gradient(0deg, rgba(153,27,27,0.95) 0%, rgba(239,68,68,0.92) 48%, rgba(251,146,60,0.92) 85%, rgba(253,224,71,0.95) 100%)",
+                animation: "v20LiquidFlame 1.1s ease-in-out infinite",
+              }}
+            />
+          )}
+
+          {/* Charred Coal Ember Crack Texture (Click 7) */}
+          {isBurned && (
+            <span
+              aria-hidden="true"
+              className="pointer-events-none absolute inset-0 z-0"
+              style={{
+                background:
+                  "radial-gradient(circle at 22% 75%, rgba(239,68,68,0.52), transparent 52%), radial-gradient(circle at 78% 30%, rgba(249,115,22,0.44), transparent 48%), linear-gradient(135deg, rgba(23,16,13,0.92) 0%, rgba(42,18,12,0.88) 100%)",
+              }}
+            />
+          )}
+
+          <span
+            className={`relative z-10 flex h-6 w-6 items-center justify-center rounded-full text-xs transition-colors ${
+              isBurned
+                ? "bg-[#f97316] text-[#140d0a] shadow-[0_0_12px_#fde047]"
+                : heatClicks >= 3
+                  ? "bg-[#fde047] text-[#7c2d12]"
+                  : "bg-[#e09a43] text-[#120d0b]"
+            }`}
+          >
+            🔥
+          </span>
+
+          <span className="relative z-10 drop-shadow-[0_1px_2px_rgba(0,0,0,0.6)]">
+            {open ? "Cerrar IA" : "El Parrillero IA"}
+          </span>
+
+          {heatClicks > 0 && !isBurned && !open && (
+            <span
+              aria-hidden="true"
+              className="relative z-10 rounded-full bg-black/35 px-1.5 py-0.5 font-mono text-[9px] font-bold text-[#fde047]"
+            >
+              {heatClicks}/7
+            </span>
+          )}
+        </button>
+      </div>
     </div>
   );
 }

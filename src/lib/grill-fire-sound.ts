@@ -118,12 +118,13 @@ function scheduleSingleCrackle(
   src.stop(startTime + dur + 0.003);
 }
 
-function scheduleGrillFlareUpNodes(ctx: AudioContext): void {
+function scheduleGrillFlareUpNodes(ctx: AudioContext, intensityScale = 1): void {
   const now = ctx.currentTime;
   const jitter = 0.92 + Math.random() * 0.16;
+  const clampedScale = Math.max(0.85, Math.min(1.3, intensityScale));
 
   const master = ctx.createGain();
-  master.gain.setValueAtTime(1, now);
+  master.gain.setValueAtTime(clampedScale, now);
   master.connect(ctx.destination);
 
   // 1. Sub-thump ignition ("boom" suave al avivar el fogón, 0–150ms)
@@ -204,10 +205,10 @@ function scheduleGrillFlareUpNodes(ctx: AudioContext): void {
 /**
  * Fires an immediate dramatic "fogón de parrilla" flare-up + sizzle + crackles burst.
  */
-export function playGrillFlareUp(forceUnlock = true): void {
+export function playGrillFlareUp(forceUnlock = true, intensityScale = 1): void {
   if (typeof window === "undefined") return;
   const nowMs = Date.now();
-  if (nowMs - lastFlareMs < 180) return;
+  if (nowMs - lastFlareMs < 85) return;
 
   const ctx = getFireAudioContext();
   if (!ctx) return;
@@ -215,7 +216,7 @@ export function playGrillFlareUp(forceUnlock = true): void {
   try {
     if (ctx.state === "running") {
       lastFlareMs = nowMs;
-      scheduleGrillFlareUpNodes(ctx);
+      scheduleGrillFlareUpNodes(ctx, intensityScale);
       return;
     }
     if (forceUnlock && ctx.state === "suspended") {
@@ -224,7 +225,7 @@ export function playGrillFlareUp(forceUnlock = true): void {
         .resume()
         .then(() => {
           try {
-            scheduleGrillFlareUpNodes(ctx);
+            scheduleGrillFlareUpNodes(ctx, intensityScale);
           } catch {
             // ignore audio scheduling failure
           }

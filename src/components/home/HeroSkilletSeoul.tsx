@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { HERO_SKILLET_SLIDES } from "@/data/menu";
 import { RESTAURANT } from "@/lib/site";
-import { openChat } from "@/lib/chat-constants";
+import { emitGrillFlare, openChat } from "@/lib/chat-constants";
 import {
   playGrillFlareUp,
   setGrillAmbientScale,
@@ -36,6 +36,8 @@ export default function HeroSkilletSeoul() {
 
   const sectionRef = useRef<HTMLElement | null>(null);
   const fireSoundOnRef = useRef(false);
+  const comboCountRef = useRef(0);
+  const comboResetTimerRef = useRef<number | null>(null);
   const tabsContainerRef = useRef<HTMLDivElement | null>(null);
   const tabBtnRefs = useRef<(HTMLButtonElement | null)[]>([]);
   const skilletWrapRef = useRef<HTMLDivElement | null>(null);
@@ -309,16 +311,24 @@ export default function HeroSkilletSeoul() {
     observer.observe(el);
     return () => {
       observer.disconnect();
+      if (comboResetTimerRef.current) window.clearTimeout(comboResetTimerRef.current);
       stopGrillAmbient();
     };
   }, []);
 
   const handleActivateFire = () => {
     if (burstTriggerRef.current) burstTriggerRef.current();
+    comboCountRef.current = Math.min(4, comboCountRef.current + 1);
+    if (comboResetTimerRef.current) window.clearTimeout(comboResetTimerRef.current);
+    comboResetTimerRef.current = window.setTimeout(() => {
+      comboCountRef.current = 0;
+    }, 5000);
+
     fireSoundOnRef.current = true;
     setFireSoundOn(true);
     startGrillAmbient();
-    playGrillFlareUp(true);
+    playGrillFlareUp(true, 1 + (comboCountRef.current - 1) * 0.08);
+    emitGrillFlare();
   };
 
   const handleToggleFireMute = () => {

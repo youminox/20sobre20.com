@@ -6,6 +6,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import SmoothScroll from "@/components/SmoothScroll";
 import ClientEffects from "@/components/ClientEffects";
+import ViewportFireFrame from "@/components/ViewportFireFrame";
 import ChatWidget from "@/components/ChatWidget";
 import {
   ADSENSE_CLIENT,
@@ -93,6 +94,7 @@ export default function RootLayout({
         <Header />
         <main>{children}</main>
         <Footer />
+        <ViewportFireFrame />
         <ChatWidget />
       </body>
     </html>
