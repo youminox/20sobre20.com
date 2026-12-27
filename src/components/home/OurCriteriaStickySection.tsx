@@ -46,24 +46,24 @@ export default function OurCriteriaStickySection() {
   const current = CRITERIA_STEPS[active];
 
   return (
-    <section className="border-t border-[#efe3cf]/10 bg-[#120e0c] py-20 sm:py-28 text-[#efe3cf]">
+    <section className="v20-wood-surface border-t border-[#f6ecdc]/12 py-16 sm:py-24 text-[#f6ecdc]">
       <div className="wrap grid gap-10 lg:grid-cols-12 lg:items-start">
         {/* Left Sticky Narrative & Visual */}
         <div className="lg:col-span-5 lg:sticky lg:top-28 space-y-6">
           <div>
-            <p className="font-caps text-[11px] font-semibold uppercase tracking-[0.22em] text-[#b9803a]">
+            <p className="font-caps text-[11px] font-semibold uppercase tracking-[0.22em] text-[#e09a43]">
               Nuestro Criterio
             </p>
             <h2 className="mt-2 font-editorial text-3xl sm:text-5xl font-medium leading-[1.08]">
               La carne antes del fuego.
             </h2>
-            <p className="mt-3 text-sm text-[#a89d92]">
+            <p className="mt-3 text-sm text-[#d4c2ae]">
               La experiencia comienza mucho antes de encender la parrilla. Selecciona cada pilar
               para conocer nuestro método.
             </p>
           </div>
 
-          <div className="overflow-hidden rounded-3xl border border-[#efe3cf]/15 bg-[#1b1512] shadow-2xl">
+          <div className="overflow-hidden rounded-3xl border border-[#f6ecdc]/18 bg-[#3b2418] shadow-2xl">
             <div className="relative aspect-[4/3] overflow-hidden">
               <img
                 key={current.image}
@@ -96,28 +96,28 @@ export default function OurCriteriaStickySection() {
                 onMouseEnter={() => setActive(idx)}
                 className={`w-full text-left rounded-3xl border p-6 sm:p-7 transition-all duration-300 cursor-pointer ${
                   isSelected
-                    ? "border-[#b9803a] bg-[#1c1613] shadow-[0_14px_38px_rgba(0,0,0,0.45)]"
-                    : "border-[#efe3cf]/10 bg-[#15110f]/75 hover:border-[#efe3cf]/28"
+                    ? "border-[#e09a43] bg-[#462c1e] shadow-[0_14px_38px_rgba(18,10,5,0.45)]"
+                    : "border-[#f6ecdc]/14 bg-[#382217]/85 hover:border-[#f6ecdc]/32"
                 }`}
               >
                 <div className="flex items-start gap-4 sm:gap-6">
                   <span
                     className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl font-editorial text-xl font-semibold transition-colors ${
                       isSelected
-                        ? "bg-[#6b1a2c] text-[#efe3cf]"
-                        : "bg-[#221c18] text-[#958a80]"
+                        ? "bg-[#6b1a2c] text-[#f6ecdc]"
+                        : "bg-[#2a1910] text-[#cbb8a3]"
                     }`}
                   >
                     {step.num}
                   </span>
                   <div className="flex-1">
-                    <p className="font-caps text-[11px] font-semibold uppercase tracking-[0.2em] text-[#b9803a]">
+                    <p className="font-caps text-[11px] font-semibold uppercase tracking-[0.2em] text-[#e09a43]">
                       {step.label}
                     </p>
-                    <h3 className="mt-1 font-editorial text-xl sm:text-2xl font-medium text-[#efe3cf]">
+                    <h3 className="mt-1 font-editorial text-xl sm:text-2xl font-medium text-[#f6ecdc]">
                       {step.title}
                     </h3>
-                    <p className="mt-2 text-sm leading-relaxed text-[#a89d92]">{step.body}</p>
+                    <p className="mt-2 text-sm leading-relaxed text-[#d4c2ae]">{step.body}</p>
                   </div>
                 </div>
               </button>

@@ -88,7 +88,7 @@ export default function RootLayout({
           strategy="afterInteractive"
         />
       </head>
-      <body className="min-h-screen bg-[#0c0b0b] text-[#efe3cf] antialiased">
+      <body className="min-h-screen bg-[#2b1a11] text-[#f6ecdc] antialiased">
         <SmoothScroll />
         <ClientEffects />
         <Header />

@@ -341,20 +341,28 @@ export default function ChatWidget() {
       )}
 
       {open && (
-        <div className="mb-3 flex h-[540px] w-[355px] max-w-[calc(100vw-2rem)] flex-col overflow-hidden rounded-3xl border border-[#b9803a]/35 bg-[#120e0c] text-[#efe3cf] shadow-[0_24px_70px_rgba(0,0,0,0.75)]">
+        <div className="mb-3 flex h-[540px] w-[355px] max-w-[calc(100vw-2rem)] flex-col overflow-hidden rounded-3xl border border-[#b9803a]/40 bg-[#23150e] text-[#f6ecdc] shadow-[0_24px_70px_rgba(0,0,0,0.75)]">
           {/* Header */}
-          <div className="bg-[#6b1a2c] px-4 py-3.5 text-[#efe3cf]">
+          <div className="bg-[#6b1a2c] px-4 py-3.5 text-[#f6ecdc]">
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2.5">
-                <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#0c0b0b]/40 text-sm">
+                <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#1a0f0a]/45 text-sm">
                   🔥
                 </span>
                 <div>
                   <p className="font-editorial text-sm font-bold leading-tight">
                     El Parrillero IA · 20sobre20
                   </p>
-                  <p className="font-mono text-[10px] text-[#efe3cf]/80">
-                    Sommelier de carnes y reservas
+                  <p className="font-mono text-[10px]">
+                    {loading ? (
+                      <span className="font-semibold text-emerald-300 animate-pulse">
+                        Escribiendo...
+                      </span>
+                    ) : (
+                      <span className="text-[#f6ecdc]/80">
+                        En línea · Sommelier de carnes y reservas
+                      </span>
+                    )}
                   </p>
                 </div>
               </div>
@@ -422,8 +430,17 @@ export default function ChatWidget() {
                   </div>
                 ))}
                 {loading && (
-                  <div className="inline-block rounded-2xl border border-[#efe3cf]/12 bg-[#1c1613] px-3.5 py-2 text-xs text-[#958a80]">
-                    Consultando la carta y brasas...
+                  <div
+                    role="status"
+                    aria-live="polite"
+                    className="inline-flex items-center gap-2 rounded-2xl rounded-bl-sm border border-[#f6ecdc]/15 bg-[#342015] px-3.5 py-2.5 text-xs text-[#f6ecdc]/90"
+                  >
+                    <span className="italic font-medium text-[#f0b45d]">Escribiendo</span>
+                    <span className="inline-flex items-center gap-1" aria-label="Escribiendo">
+                      <span className="h-1.5 w-1.5 rounded-full bg-[#f0b45d] animate-[v20TypingDot_1.2s_ease-in-out_infinite_0ms]" />
+                      <span className="h-1.5 w-1.5 rounded-full bg-[#f0b45d] animate-[v20TypingDot_1.2s_ease-in-out_infinite_160ms]" />
+                      <span className="h-1.5 w-1.5 rounded-full bg-[#f0b45d] animate-[v20TypingDot_1.2s_ease-in-out_infinite_320ms]" />
+                    </span>
                   </div>
                 )}
               </div>

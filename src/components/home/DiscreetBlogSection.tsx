@@ -12,7 +12,7 @@ export default function DiscreetBlogSection({ articles }: { articles: ArticleCar
   if (four.length === 0) return null;
 
   return (
-    <section className="border-t border-[#efe3cf]/10 bg-[#0a0909] py-14 sm:py-16 text-[#efe3cf]">
+    <section className="border-t border-[#f6ecdc]/12 bg-[#24150e] py-14 sm:py-16 text-[#f6ecdc]">
       <div className="wrap">
         <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
           <div>
@@ -38,7 +38,7 @@ export default function DiscreetBlogSection({ articles }: { articles: ArticleCar
               <Link
                 key={art.slug}
                 href={`/${art.slug}/`}
-                className="group overflow-hidden rounded-2xl border border-[#efe3cf]/10 bg-[#13100e] transition-colors hover:border-[#b9803a]/45"
+                className="group overflow-hidden rounded-2xl border border-[#f6ecdc]/14 bg-[#352015] transition-colors hover:border-[#e09a43]/55"
               >
                 {art.image && (
                   <div className="aspect-[3/2] overflow-hidden bg-[#1a1512]">

@@ -42,8 +42,8 @@ export default function Header() {
     <header
       className={`sticky top-0 z-40 transition-colors duration-300 ${
         scrolled
-          ? "border-b border-[#efe3cf]/15 bg-[#0c0b0b]/92 backdrop-blur-md"
-          : "border-b border-[#efe3cf]/12 bg-[#0c0b0b]/80 backdrop-blur-sm"
+          ? "border-b border-[#f6ecdc]/18 bg-[#24150e]/94 backdrop-blur-md"
+          : "border-b border-[#f6ecdc]/14 bg-[#281810]/85 backdrop-blur-sm"
       }`}
     >
       <div className="wrap flex h-[74px] items-center justify-between gap-4">
@@ -120,7 +120,7 @@ export default function Header() {
       </div>
 
       {menuOpen && (
-        <div className="lg:hidden border-t border-[#efe3cf]/15 bg-[#0c0b0b] px-5 py-5 space-y-3">
+        <div className="lg:hidden border-t border-[#f6ecdc]/15 bg-[#26170f] px-5 py-5 space-y-3">
           {NAV_LINKS.map((item) => (
             <Link
               key={item.href}

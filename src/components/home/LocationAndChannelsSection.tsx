@@ -9,11 +9,11 @@ export default function LocationAndChannelsSection() {
   return (
     <section
       id="ubicacion"
-      className="border-t border-[#efe3cf]/10 bg-[#0c0b0b] py-20 sm:py-28 text-[#efe3cf]"
+      className="v20-wood-surface border-t border-[#f6ecdc]/12 py-16 sm:py-24 text-[#f6ecdc]"
     >
-      <div className="wrap space-y-16">
+      <div className="wrap space-y-14">
         {/* Channels Bar: Store 20sobre20.pe + Delivery + WhatsApp */}
-        <div className="grid gap-6 lg:grid-cols-12 items-center rounded-[2rem] border border-[#efe3cf]/12 bg-[#15110f] p-6 sm:p-10">
+        <div className="v20-wood-card grid gap-6 lg:grid-cols-12 items-center rounded-[2rem] border p-6 sm:p-10">
           <div className="lg:col-span-6 space-y-4">
             <p className="font-caps text-[11px] font-semibold uppercase tracking-[0.22em] text-[#b9803a]">
               En Mesa, Delivery o En Tu Parrilla
@@ -80,7 +80,7 @@ export default function LocationAndChannelsSection() {
 
         {/* Location + Click-to-Load Google Maps (Zero LCP Penalty) */}
         <div className="grid gap-8 lg:grid-cols-12 items-stretch">
-          <div className="lg:col-span-5 flex flex-col justify-between rounded-[2rem] border border-[#efe3cf]/12 bg-[#15110f] p-6 sm:p-8 space-y-6">
+          <div className="v20-wood-card lg:col-span-5 flex flex-col justify-between rounded-[2rem] border p-6 sm:p-8 space-y-6">
             <div className="space-y-4">
               <p className="font-caps text-[11px] font-semibold uppercase tracking-[0.22em] text-[#b9803a]">
                 Visítanos en el Sur Chico
@@ -136,7 +136,7 @@ export default function LocationAndChannelsSection() {
             </div>
           </div>
 
-          <div className="lg:col-span-7 overflow-hidden rounded-[2rem] border border-[#efe3cf]/15 bg-[#15110f] min-h-[380px] relative">
+          <div className="lg:col-span-7 overflow-hidden rounded-[2rem] border border-[#f6ecdc]/18 bg-[#352015] min-h-[380px] relative">
             {mapLoaded ? (
               <iframe
                 title="Mapa de ubicación de 20sobre20 en Punta Hermosa"

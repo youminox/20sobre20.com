@@ -461,6 +461,7 @@ export interface HeroSkilletSlide {
   price: string;
   image: string;
   imageAlt: string;
+  imagePositionClass?: string;
   optionsLabel: string;
   options: string[];
   badge: string;
@@ -479,6 +480,7 @@ export const HERO_SKILLET_SLIDES: HeroSkilletSlide[] = [
     price: "S/158",
     image: "/media/ig-09-corte-mesa.webp",
     imageAlt: "Bife de Chorizo Producción Exclusiva sellado a la brasa en 20sobre20 Punta Hermosa",
+    imagePositionClass: "scale-[1.36] object-[52%_58%]",
     optionsLabel: "Término preferido",
     options: ["Término Azul", "Jugoso", "Término Medio"],
     badge: "Corte Insignia · 21 días dry-aged",
@@ -495,6 +497,7 @@ export const HERO_SKILLET_SLIDES: HeroSkilletSlide[] = [
     price: "S/110",
     image: "/media/ig-07-ribeye-risotto.webp",
     imageAlt: "Ribeye Angus con risotto cremoso de setas y reducción de carne en 20sobre20",
+    imagePositionClass: "scale-[1.18] object-[50%_62%]",
     optionsLabel: "Selección Angus",
     options: ["Ribeye Risotto", "Asado de Tira", "Picaña Reserva"],
     badge: "Ganado propio desde 2015",
@@ -511,6 +514,7 @@ export const HERO_SKILLET_SLIDES: HeroSkilletSlide[] = [
     price: "S/420",
     image: "/media/pe-corte-dsc9960.webp",
     imageAlt: "Corte Wagyu y Ribeye de altísimo marmoleo de 20sobre20",
+    imagePositionClass: "scale-[1.12] object-center",
     optionsLabel: "Acompañamiento",
     options: ["Papas amarillas", "Ensalada casa", "Puré de yuca"],
     badge: "Grado BMS 8-9 · Edición limitada",

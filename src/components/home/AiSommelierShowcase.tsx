@@ -55,11 +55,7 @@ export default function AiSommelierShowcase() {
   return (
     <section
       id="asistente-ia"
-      className="relative overflow-hidden border-t border-[#efe3cf]/10 bg-[#140e0c] py-20 sm:py-28 text-[#efe3cf]"
-      style={{
-        backgroundImage:
-          "radial-gradient(60% 60% at 15% 50%, rgba(107,26,44,0.34), transparent 70%), radial-gradient(50% 50% at 85% 25%, rgba(185,128,58,0.18), transparent 68%)",
-      }}
+      className="v20-wood-surface-alt relative overflow-hidden border-t border-[#f6ecdc]/12 py-16 sm:py-24 text-[#f6ecdc]"
     >
       <div className="wrap grid gap-10 lg:grid-cols-12 lg:items-center">
         {/* Left: AI Sommelier Pitch + Animated Demo Bubble */}
@@ -80,7 +76,7 @@ export default function AiSommelierShowcase() {
           </p>
 
           {/* Animated Live Preview Chat Mockup */}
-          <div className="rounded-3xl border border-[#efe3cf]/15 bg-[#0c0b0b]/90 p-5 sm:p-6 shadow-2xl space-y-4">
+          <div className="rounded-3xl border border-[#f6ecdc]/18 bg-[#24150e]/92 p-5 sm:p-6 shadow-2xl space-y-4">
             <div className="flex items-center justify-between border-b border-[#efe3cf]/10 pb-3">
               <div className="flex items-center gap-2.5">
                 <span className="flex h-9 w-9 items-center justify-center rounded-full bg-[#6b1a2c] text-sm">
@@ -142,7 +138,7 @@ export default function AiSommelierShowcase() {
         <div className="lg:col-span-5">
           <form
             onSubmit={handleQuickReserve}
-            className="rounded-[2rem] border border-[#b9803a]/35 bg-[#191310]/95 p-6 sm:p-8 shadow-2xl space-y-4"
+            className="rounded-[2rem] border border-[#e09a43]/40 bg-[#3b2418]/95 p-6 sm:p-8 shadow-2xl space-y-4"
           >
             <div>
               <span className="font-caps text-[10px] font-bold uppercase tracking-[0.2em] text-[#e09a43]">

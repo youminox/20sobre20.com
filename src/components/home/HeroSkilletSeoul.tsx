@@ -28,7 +28,7 @@ interface Particle {
 export default function HeroSkilletSeoul() {
   const [activeIdx, setActiveIdx] = useState(0);
   const [selectedOption, setSelectedOption] = useState<string>(HERO_SKILLET_SLIDES[0].options[1]);
-  const [fireSoundOn, setFireSoundOn] = useState(false);
+  const [hasClickedFire, setHasClickedFire] = useState(false);
   const [tabUnderline, setTabUnderline] = useState<{ left: number; width: number }>({
     left: 0,
     width: 140,
@@ -325,20 +325,10 @@ export default function HeroSkilletSeoul() {
     }, 5000);
 
     fireSoundOnRef.current = true;
-    setFireSoundOn(true);
+    setHasClickedFire(true);
     startGrillAmbient();
     playGrillFlareUp(true, 1 + (comboCountRef.current - 1) * 0.08);
     emitGrillFlare();
-  };
-
-  const handleToggleFireMute = () => {
-    if (fireSoundOnRef.current) {
-      fireSoundOnRef.current = false;
-      setFireSoundOn(false);
-      stopGrillAmbient();
-    } else {
-      handleActivateFire();
-    }
   };
 
   const handleReserveWithCut = () => {
@@ -353,27 +343,27 @@ export default function HeroSkilletSeoul() {
   return (
     <section
       ref={sectionRef}
-      className="relative min-h-[min(calc(100vh-74px),860px)] flex flex-col justify-between overflow-hidden bg-[#0c0b0b] text-[#efe3cf]"
+      className="v20-wood-surface relative min-h-[min(calc(100vh-74px),860px)] flex flex-col justify-between overflow-hidden text-[#f6ecdc]"
     >
-      {/* Seoul-style warm top-right corner radial glow */}
+      {/* Warm steakhouse wood table amber spotlight */}
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0"
         style={{
           background:
-            "radial-gradient(58% 68% at 80% 24%, rgba(185, 128, 58, 0.22), rgba(46, 44, 43, 0.28) 42%, transparent 72%)",
+            "radial-gradient(62% 66% at 74% 34%, rgba(224, 154, 67, 0.24), rgba(92, 54, 32, 0.22) 45%, transparent 74%)",
         }}
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 top-0 h-32"
+        className="pointer-events-none absolute inset-x-0 top-0 h-28"
         style={{
-          background: "linear-gradient(180deg, rgba(12,11,11,0.78) 0%, rgba(12,11,11,0) 100%)",
+          background: "linear-gradient(180deg, rgba(32,19,12,0.72) 0%, rgba(32,19,12,0) 100%)",
         }}
       />
 
       {/* Centered Seoul Street Category Tabs with sliding gold underline */}
-      <div className="wrap relative z-20 pt-6 sm:pt-8">
+      <div className="wrap relative z-20 pt-4 sm:pt-7">
         <div className="flex justify-center">
           <div
             ref={tabsContainerRef}
@@ -419,42 +409,42 @@ export default function HeroSkilletSeoul() {
         </div>
       </div>
 
-      {/* Main Split Stage: Left Editorial Copy + Right Sizzling Cast-Iron Skillet */}
-      <div className="wrap relative z-10 grid items-center gap-10 py-8 sm:py-12 lg:grid-cols-12 lg:py-14">
-        {/* Left Copy Block */}
-        <div ref={copyRef} className="lg:col-span-5 space-y-5">
-          <div className="inline-flex items-center gap-2 rounded-full border border-[#b9803a]/35 bg-[#1a1411]/85 px-3.5 py-1.5 text-[11px] font-semibold text-[#e09a43]">
+      {/* Main Split Stage: Mobile shows Skillet FIRST above the fold; Desktop keeps Left Copy + Right Skillet */}
+      <div className="wrap relative z-10 grid items-center gap-6 py-4 sm:py-10 lg:grid-cols-12 lg:gap-10 lg:py-14">
+        {/* Left Copy Block (order-2 on mobile, order-1 on desktop) */}
+        <div ref={copyRef} className="order-2 lg:order-1 lg:col-span-5 space-y-3.5 sm:space-y-5">
+          <div className="inline-flex items-center gap-2 rounded-full border border-[#e09a43]/40 bg-[#3a2317]/85 px-3.5 py-1.5 text-[11px] font-semibold text-[#f3b969]">
             <span className="h-1.5 w-1.5 rounded-full bg-[#e09a43]" />
             <span>{slide.badge} · Punta Hermosa</span>
           </div>
 
-          <h1 className="font-editorial text-5xl sm:text-6xl lg:text-[74px] font-medium leading-[1.01] tracking-[-0.01em] text-[#efe3cf]">
+          <h1 className="font-editorial text-4xl sm:text-6xl lg:text-[74px] font-medium leading-[1.01] tracking-[-0.01em] text-[#f6ecdc]">
             {slide.titleLine1}
             <br />
             {slide.titleLine2}
           </h1>
 
-          <p className="max-w-md text-sm sm:text-base leading-relaxed text-[#a89d92]">
+          <p className="max-w-md text-sm sm:text-base leading-relaxed text-[#d4c2ae]">
             {slide.description}
           </p>
 
-          <p className="text-xs sm:text-sm font-medium text-[#958a80]">{slide.weight}</p>
+          <p className="text-xs sm:text-sm font-medium text-[#cbb8a3]">{slide.weight}</p>
 
-          <div className="flex items-baseline gap-4 pt-1">
-            <span className="font-editorial text-4xl sm:text-5xl font-medium text-[#efe3cf]">
+          <div className="flex items-baseline gap-4 pt-0.5">
+            <span className="font-editorial text-3xl sm:text-5xl font-medium text-[#f6ecdc]">
               {slide.price}
             </span>
-            <span className="font-mono text-[11px] uppercase tracking-wider text-[#b9803a]">
+            <span className="font-mono text-[11px] uppercase tracking-wider text-[#e09a43]">
               ★ {RESTAURANT.rating} ({RESTAURANT.reviewCount} reseñas)
             </span>
           </div>
 
           {/* Seoul-style joined option pills */}
-          <div className="pt-2">
-            <span className="block mb-2 font-caps text-[10px] uppercase tracking-[0.16em] text-[#958a80]">
+          <div className="pt-1">
+            <span className="block mb-2 font-caps text-[10px] uppercase tracking-[0.16em] text-[#cbb8a3]">
               {slide.optionsLabel}
             </span>
-            <div className="inline-flex overflow-hidden rounded-[10px] border border-[#efe3cf]/35 bg-[#120e0c]/75">
+            <div className="inline-flex overflow-hidden rounded-[10px] border border-[#f6ecdc]/30 bg-[#23150e]/80">
               {slide.options.map((opt, oIdx) => {
                 const isSel = selectedOption === opt;
                 return (
@@ -500,9 +490,9 @@ export default function HeroSkilletSeoul() {
           </div>
         </div>
 
-        {/* Right Stage: The Sizzling Cast-Iron Skillet ("Efecto de la Sartén") */}
-        <div className="relative lg:col-span-7 flex items-center justify-center">
-          <div className="relative w-full max-w-[560px] aspect-square flex items-center justify-center">
+        {/* Right Stage: Sizzling Cast-Iron Skillet (order-1 on mobile so the fire show is immediately above the fold) */}
+        <div className="order-1 lg:order-2 relative lg:col-span-7 flex items-center justify-center">
+          <div className="relative w-full max-w-[310px] sm:max-w-[440px] lg:max-w-[560px] aspect-square flex items-center justify-center">
             {/* Ambient bed of live glowing embers under the skillet */}
             <div
               aria-hidden="true"
@@ -557,7 +547,9 @@ export default function HeroSkilletSeoul() {
                       alt={slide.imageAlt}
                       width={760}
                       height={760}
-                      className="h-full w-full object-cover scale-[1.06] contrast-[1.07] saturate-[1.08]"
+                      className={`h-full w-full object-cover contrast-[1.08] saturate-[1.08] ${
+                        slide.imagePositionClass || "scale-[1.08] object-center"
+                      }`}
                     />
                     {/* Warm ember rim reflection inside the pan */}
                     <div
@@ -580,36 +572,23 @@ export default function HeroSkilletSeoul() {
               className="pointer-events-none absolute inset-0 h-full w-full z-20"
             />
 
-            {/* Flame & Grill Burner ("Fogón") Sound Controls */}
-            <div className="absolute bottom-3 right-3 z-30 flex items-center gap-1.5">
+            {/* Single Pulsing "Avivar fuego" Trigger (beats like fire until 1st click, centered on mobile away from ChatWidget) */}
+            <div className="absolute -bottom-1 left-1/2 -translate-x-1/2 lg:left-auto lg:translate-x-0 lg:bottom-3 lg:right-3 z-30">
               <button
                 type="button"
                 onClick={handleActivateFire}
-                aria-label="Avivar el fuego de la sartén con sonido de fogón"
-                className={`inline-flex items-center gap-1.5 rounded-full border px-3.5 py-1.5 font-mono text-[10px] font-semibold backdrop-blur-xs transition-all cursor-pointer ${
-                  fireSoundOn
-                    ? "border-[#e09a43] bg-[#2a150b]/90 text-[#f6c478] shadow-[0_0_18px_rgba(224,154,67,0.38)]"
-                    : "border-[#efe3cf]/20 bg-[#120e0c]/85 text-[#e09a43] hover:border-[#e09a43]"
+                data-fire-pulsing={!hasClickedFire ? "true" : "false"}
+                aria-label="Avivar el fuego de la sartén"
+                className={`inline-flex items-center gap-2 whitespace-nowrap rounded-full border px-4 py-2 font-mono text-[11px] font-bold backdrop-blur-xs transition-all cursor-pointer ${
+                  !hasClickedFire
+                    ? "v20-fire-cta-pulse border-[#fb923c] bg-gradient-to-r from-[#7c1d12] via-[#b42c11] to-[#c2410c] text-[#fff7ed]"
+                    : "border-[#e09a43]/75 bg-[#2a150b]/90 text-[#f6c478] hover:border-[#fb923c]"
                 }`}
               >
-                🔥 Avivar fuego
-              </button>
-
-              <button
-                type="button"
-                onClick={handleToggleFireMute}
-                aria-label={
-                  fireSoundOn ? "Silenciar sonido de fogón" : "Activar sonido de fogón"
-                }
-                aria-pressed={fireSoundOn}
-                className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-1.5 font-mono text-[10px] font-semibold backdrop-blur-xs transition-colors cursor-pointer ${
-                  fireSoundOn
-                    ? "border-[#e09a43]/60 bg-[#1c130d]/90 text-[#efe3cf] hover:border-[#efe3cf]"
-                    : "border-[#efe3cf]/18 bg-[#120e0c]/80 text-[#958a80] hover:border-[#e09a43] hover:text-[#e09a43]"
-                }`}
-              >
-                <span aria-hidden="true">{fireSoundOn ? "🔊" : "🔇"}</span>
-                <span>{fireSoundOn ? "Fogón ON" : "Sonido"}</span>
+                <span aria-hidden="true" className="text-sm leading-none">
+                  🔥
+                </span>
+                <span>Avivar fuego</span>
               </button>
             </div>
           </div>

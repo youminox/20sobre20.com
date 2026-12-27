@@ -31,16 +31,16 @@ const MILESTONES = [
 
 export default function RanchTimelineSection() {
   return (
-    <section id="historia" className="bg-[#0e0c0b] py-16 sm:py-20 text-[#efe3cf]">
+    <section id="historia" className="v20-wood-surface-alt py-16 sm:py-20 text-[#f6ecdc]">
       <div className="wrap">
         <div className="max-w-3xl" data-reveal="">
-          <p className="font-caps text-[11px] font-semibold uppercase tracking-[0.22em] text-[#b9803a]">
+          <p className="font-caps text-[11px] font-semibold uppercase tracking-[0.22em] text-[#e09a43]">
             Nuestra Historia · Del Establo al Fuego
           </p>
-          <h2 className="mt-3 font-editorial text-3xl sm:text-5xl font-medium leading-[1.1] text-[#efe3cf]">
+          <h2 className="mt-3 font-editorial text-3xl sm:text-5xl font-medium leading-[1.1] text-[#f6ecdc]">
             De la crianza a la parrilla.
           </h2>
-          <p className="mt-4 text-sm sm:text-base leading-relaxed text-[#a89d92]">
+          <p className="mt-4 text-sm sm:text-base leading-relaxed text-[#d4c2ae]">
             En 20sobre20 la carne no es solo el centro de nuestra cocina: es el vínculo con
             nuestras raíces ganaderas. Conocer el origen de cada animal es el primer estándar de
             excelencia que ves reflejado en cada veta.
@@ -52,9 +52,9 @@ export default function RanchTimelineSection() {
             <article
               key={m.year}
               data-reveal=""
-              className="v20-card group overflow-hidden rounded-3xl border border-[#efe3cf]/12 bg-[#161210]"
+              className="v20-card v20-wood-card group overflow-hidden rounded-3xl border"
             >
-              <div className="relative aspect-[4/3] overflow-hidden bg-[#1e1815]">
+              <div className="relative aspect-[4/3] overflow-hidden bg-[#2b1a11]">
                 <img
                   src={m.image}
                   alt={m.alt}
@@ -63,13 +63,13 @@ export default function RanchTimelineSection() {
                   loading="lazy"
                   className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
                 />
-                <span className="absolute left-3.5 top-3.5 rounded-full bg-[#0c0b0b]/85 border border-[#b9803a]/50 px-3 py-1 font-mono text-xs font-bold text-[#e09a43] backdrop-blur-xs">
+                <span className="absolute left-3.5 top-3.5 rounded-full bg-[#24150e]/88 border border-[#e09a43]/55 px-3 py-1 font-mono text-xs font-bold text-[#f0b45d] backdrop-blur-xs">
                   {m.year}
                 </span>
               </div>
               <div className="p-5">
-                <h3 className="font-editorial text-xl font-medium text-[#efe3cf]">{m.title}</h3>
-                <p className="mt-2.5 text-xs sm:text-sm leading-relaxed text-[#958a80]">
+                <h3 className="font-editorial text-xl font-medium text-[#f6ecdc]">{m.title}</h3>
+                <p className="mt-2.5 text-xs sm:text-sm leading-relaxed text-[#cbb8a3]">
                   {m.text}
                 </p>
               </div>

@@ -180,7 +180,7 @@ const MENU_BEATS: MenuBeat[] = [
     titleLine2: "EXTRAS & BAR",
     caption:
       "Cierra la experiencia en Punta Hermosa con postres artesanales al pisco y caramelo salado, acompañamientos clásicos, cervezas y bebidas naturales.",
-    bg: "#120e0c",
+    bg: "#2f1d13",
     dark: true,
     eyebrowColor: "#e09a43",
     sheetTitle: "El Cierre & Bar",
@@ -226,8 +226,6 @@ export default function InteractiveFlipMenuSection() {
   const sheenTimerRef = useRef<number | null>(null);
   const faceSwapTimerRef = useRef<number | null>(null);
 
-  const [soundEnabled, setSoundEnabled] = useState(true);
-  const soundEnabledRef = useRef(true);
   const [isFlipping, setIsFlipping] = useState(false);
 
   const [flip, setFlip] = useState<FlipState>(INITIAL_FLIP);
@@ -238,10 +236,6 @@ export default function InteractiveFlipMenuSection() {
 
   const [subTabByBeat, setSubTabByBeat] = useState<Record<string, number>>({});
   const [selectedItems, setSelectedItems] = useState<Record<string, MenuItem>>({});
-
-  useEffect(() => {
-    soundEnabledRef.current = soundEnabled;
-  }, [soundEnabled]);
 
   useEffect(() => {
     const cleanupAudio = setupPageFlipAudioUnlock();
@@ -276,9 +270,7 @@ export default function InteractiveFlipMenuSection() {
         return;
       }
 
-      if (soundEnabledRef.current) {
-        playPageFlipSound(directGesture, 1);
-      }
+      playPageFlipSound(directGesture, 1);
       triggerSheen();
 
       const dir = nextBeat > prev.activeBeat ? 1 : -1;
@@ -349,23 +341,10 @@ export default function InteractiveFlipMenuSection() {
     window.scrollTo({ top: targetTop, behavior: "smooth" });
   };
 
-  const toggleSound = () => {
-    setSoundEnabled((prev) => {
-      const next = !prev;
-      soundEnabledRef.current = next;
-      if (next) {
-        playPageFlipSound(true, 0.9);
-      }
-      return next;
-    });
-  };
-
   const handleSubTabChange = (beatId: string, sIdx: number) => {
     setSubTabByBeat((prev) => {
       if ((prev[beatId] ?? 0) === sIdx) return prev;
-      if (soundEnabledRef.current) {
-        playPageFlipSound(true, 0.6);
-      }
+      playPageFlipSound(true, 0.6);
       return { ...prev, [beatId]: sIdx };
     });
   };
@@ -894,23 +873,7 @@ export default function InteractiveFlipMenuSection() {
                 {current.caption}
               </p>
 
-              {/* Paper Page-Turn Sound Control Pill */}
-              <div>
-                <button
-                  type="button"
-                  onClick={toggleSound}
-                  className={`inline-flex items-center gap-2 rounded-full border px-3.5 py-1.5 font-mono text-[10.5px] font-semibold uppercase tracking-wider transition-colors cursor-pointer ${
-                    current.dark
-                      ? "border-[#e09a43]/35 bg-white/8 text-[#efe3cf] hover:border-[#e09a43]"
-                      : "border-[#6b1a2c]/25 bg-white/75 text-[#3d251e] hover:border-[#6b1a2c]"
-                  }`}
-                >
-                  <span aria-hidden="true">{soundEnabled ? "🔊" : "🔇"}</span>
-                  <span>{soundEnabled ? "Sonido de hoja: ON" : "Sonido de hoja: OFF"}</span>
-                </button>
-              </div>
-
-              <div className="flex flex-wrap items-center gap-3 pt-1">
+              <div className="flex flex-wrap items-center gap-3 pt-2">
                 {selectedList.length > 0 ? (
                   <button
                     type="button"
@@ -1026,18 +989,6 @@ export default function InteractiveFlipMenuSection() {
               </div>
 
               <div className="flex items-center gap-1.5 shrink-0">
-                <button
-                  type="button"
-                  onClick={toggleSound}
-                  aria-label={soundEnabled ? "Silenciar sonido de hoja" : "Activar sonido de hoja"}
-                  className={`inline-flex items-center gap-1 rounded-full border px-2 py-1 font-mono text-[9.5px] font-bold cursor-pointer ${
-                    current.dark
-                      ? "border-[#e09a43]/40 text-[#efe3cf] bg-white/10"
-                      : "border-[#6b1a2c]/25 text-[#3d251e] bg-white/85"
-                  }`}
-                >
-                  <span>{soundEnabled ? "🔊" : "🔇"}</span>
-                </button>
                 <button
                   type="button"
                   onClick={openWhatsAppSelection}
