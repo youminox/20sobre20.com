@@ -28,13 +28,14 @@ html {
   scroll-behavior: smooth;
   background-color: var(--stage);
   color: var(--cream);
+  overflow-x: clip;
 }
 
 body {
   font-family: var(--font-sans);
   background-color: var(--stage);
   color: var(--cream);
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 .wrap {
@@ -144,6 +145,35 @@ body {
 
 .v20-card:hover {
   transform: translate3d(0, -4px, 0);
+}
+
+/* WebKit / iOS Safari hardened 3D card flip helpers */
+.v20-3d-card {
+  transform-style: preserve-3d;
+  -webkit-transform-style: preserve-3d;
+}
+
+.v20-3d-face-front {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  transform: rotateY(0deg) translateZ(2px);
+  -webkit-transform: rotateY(0deg) translateZ(2px);
+}
+
+.v20-3d-face-back {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  transform: rotateY(180deg) translateZ(2px);
+  -webkit-transform: rotateY(180deg) translateZ(2px);
+}
+
+.v20-no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.v20-no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }
 
 /* Scroll reveal driven by ClientEffects.tsx (SSR-safe progressive enhancement) */
