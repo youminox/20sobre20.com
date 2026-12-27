@@ -532,8 +532,8 @@ export default function HeroSkilletSeoul() {
       {/* Seoul Street bottom centered scroll chevron */}
       <div className="relative z-20 flex justify-center pb-6">
         <a
-          href="#carta-dinamica"
-          aria-label="Explorar la carta"
+          href="#carta-interactiva"
+          aria-label="Explorar la carta interactiva"
           className="inline-flex flex-col items-center gap-1 text-[#efe3cf]/70 hover:text-[#b9803a] transition-colors"
         >
           <span className="font-caps text-[10px] uppercase tracking-[0.2em]">Descubrir</span>

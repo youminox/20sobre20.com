@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import HeroSkilletSeoul from "@/components/home/HeroSkilletSeoul";
 import CurvedMarqueeDivider from "@/components/home/CurvedMarqueeDivider";
+import InteractiveFlipMenuSection from "@/components/home/InteractiveFlipMenuSection";
 import RanchTimelineSection from "@/components/home/RanchTimelineSection";
 import OurCriteriaStickySection from "@/components/home/OurCriteriaStickySection";
 import KitchenMenuShowcase from "@/components/home/KitchenMenuShowcase";
@@ -104,12 +105,13 @@ export default function HomePage() {
       />
       <HeroSkilletSeoul />
       <CurvedMarqueeDivider />
+      <InteractiveFlipMenuSection />
       <RanchTimelineSection />
       <OurCriteriaStickySection />
-      <KitchenMenuShowcase />
       <ReelsAndGallerySection />
       <AiSommelierShowcase />
       <LocationAndChannelsSection />
+      <KitchenMenuShowcase />
       <DiscreetBlogSection articles={featuredFour} />
     </>
   );

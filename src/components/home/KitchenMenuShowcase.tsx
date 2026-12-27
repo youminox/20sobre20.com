@@ -38,7 +38,7 @@ export default function KitchenMenuShowcase() {
   return (
     <section
       id="carta-dinamica"
-      className="relative overflow-hidden bg-[#17110e] py-20 sm:py-28"
+      className="relative overflow-hidden border-t border-[#efe3cf]/10 bg-[#17110e] py-20 sm:py-28"
       style={{
         backgroundImage:
           "radial-gradient(65% 55% at 20% 10%, rgba(185,128,58,0.18), transparent 65%), radial-gradient(50% 60% at 88% 90%, rgba(107,26,44,0.28), transparent 65%)",
