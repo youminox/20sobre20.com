@@ -1,0 +1,161 @@
+{
+  "id": 187,
+  "slug": "como-cocinar-tomahawk-1kg-sin-quemarlo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "punto-coccion-tecnicas",
+  "title": "Cómo Cocinar un Tomahawk de 1 kg Paso a Paso (Parrilla y Horno)",
+  "metaDescription": "Guía completa sobre cómo cocinar un tomahawk: técnica paso a paso, tiempos y temperaturas exactas, tabla práctica y recomendaciones para tu parrilla.",
+  "primaryKeyword": "cómo cocinar un tomahawk",
+  "secondaryKeywords": [
+    "cómo cocinar un tomahawk guia",
+    "cómo cocinar un tomahawk trucos parrilla",
+    "cómo cocinar un tomahawk consejos"
+  ],
+  "searchIntentSummary": "Guía informativa en español orientada a resolver cómo cocinar un tomahawk con pasos prácticos, tabla y recomendación real.",
+  "amazonBrandsModels": [
+    "MEATER Pro",
+    "Weber Master-Touch GBS E-5750"
+  ],
+  "grillSpecBadge": {
+    "capacityOrSize": "950-1.100 g · 5 a 6 cm de grosor",
+    "categoryFocus": "Corte con hueso de 1 kg (Ribeye Tomahawk)",
+    "fuelOrMaterial": "Carbón vegetal / Leña / Horno + sartén de hierro",
+    "idealTemp": "115 °C (240 °F) indirecto · 54 °C (129 °F) núcleo final",
+    "keyAlert": "No selles en fuego directo desde el inicio: quemarás la grasa exterior antes de templar el centro junto al hueso."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-23",
+  "publishedAt": "2027-02-23",
+  "updatedAt": "2027-02-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1126,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para saber cómo cocinar un tomahawk de 1 kg sin quemarlo, aplica el sellado inverso (reverse sear). Cocina primero la pieza a calor indirecto en parrilla, asador o horno a 115 °C (240 °F) hasta alcanzar 48 °C internos. Luego, sella sobre brasa directa muy viva 60 segundos por lado para lograr costra Maillard y centro jugoso.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de métodos para cocinar un tomahawk de 1 kg",
+    "headers": [
+      "Método",
+      "Temp. cámara / brasa",
+      "Tiempo aprox. (1 kg)",
+      "Resultado y corteza"
+    ],
+    "rows": [
+      [
+        "Reverse sear en parrilla",
+        "115 °C indirecto / +280 °C sellado",
+        "45-55 min + 2 min sellado",
+        "Cocción uniforme y sabor a humo"
+      ],
+      [
+        "Horno + sartén de hierro",
+        "110 °C horno / 260 °C hierro",
+        "45-50 min + 2 min sellado",
+        "Control total en cocina interior"
+      ],
+      [
+        "Parrilla a dos zonas clásica",
+        "250 °C sellado / 140 °C indirecto",
+        "3 min sellado + 35-45 min",
+        "Riesgo de banda gris exterior"
+      ],
+      [
+        "Fuego directo continuo",
+        "240-270 °C constantes",
+        "18-24 min (arriesgado)",
+        "Exterior quemado y centro crudo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "analysis": "En un tomahawk de 1 kg y cinco centímetros de grosor, calcular el punto a ojo es la receta segura para pasarlo o dejarlo frío junto a la costilla. El MEATER Pro resuelve este problema con cinco sensores internos que detectan el punto exacto más frío de la carne mientras otro sensor vigila la temperatura ambiente del asador. Al resistir hasta 550 °C (1.022 °F) en su extremo cerámico, puedes mantenerlo insertado desde la fase lenta a 115 °C hasta el sellado final sobre las brasas en barbacoa, horno o sartén de hierro.",
+      "badge": "Precisión térmica en cortes gruesos",
+      "bestFor": "Controlar el núcleo junto al hueso sin abrir la tapa",
+      "cons": [
+        "Requiere llevar smartphone cerca si no usas puente Wi-Fi",
+        "Precio superior frente a sondas básicas con cable"
+      ],
+      "dimensionsOrWeight": "Sonda de 5 mm de grosor x 13 cm de longitud",
+      "fuelOrPower": "Batería interna recargable por USB-C (Bluetooth 5.2)",
+      "keySpecs": [
+        "5 sensores internos y 1 ambiental (hasta 550 °C)",
+        "Sumergible y apto para sellado a llama directa",
+        "Cálculo automático de tiempo de reposo en app"
+      ],
+      "material": "Acero inoxidable 304 y punta cerámica de zirconia",
+      "name": "MEATER Pro",
+      "priceRange": "129 - 149 € / $129 USD",
+      "pros": [
+        "Mide la temperatura real más fría cerca del hueso",
+        "Resiste llama viva sin retirar la sonda al sellar"
+      ],
+      "queryES": "MEATER Pro termometro carne",
+      "queryUS": "MEATER Pro wireless meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "callout": {
+        "label": "Consejo de carnicería",
+        "text": "No añadas pimienta negra molida ni hierbas antes del sellado fuerte; a más de 250 °C se carbonizan y aportan amargor. Agrégalas recién salido de la brasa."
+      },
+      "heading": "Preparación previa: atemperado, hueso y cuándo salar",
+      "paragraphs": [
+        "Un tomahawk de 1 kg procedente de ganado Angus o Hereford, especialmente si cuenta con maduración seca de 21 días, requiere mimo antes de tocar el fuego. Saca la pieza del refrigerador entre 45 y 60 minutos antes para atemperar el exterior, y seca muy bien la superficie con papel absorbente. La humedad superficial genera vapor e impide el dorado limpio.",
+        "Respecto a cuándo salar la carne, aplica sal gruesa o escamas por todas las caras entre 40 minutos y 12 horas antes (dry brining en rejilla). La sal disuelve parte de los jugos y se reabsorbe sazonando hasta el interior. Para evitar que el hueso largo se ennegrezca y desprenda olor acre en la parrilla, envuélvelo con papel de aluminio doble."
+      ]
+    },
+    {
+      "heading": "Cómo cocinar un tomahawk en parrilla o barbacoa a dos zonas",
+      "paragraphs": [
+        "En esta guía para cocinar un tomahawk de 1 kg sin arrebatarlo, la clave es la configuración en dos zonas. En una barbacoa de carbón con tapa como la Weber Master-Touch GBS E-5750, concentra las brasas en un lateral y deja el otro libre, o usa un ahumador de pellets tipo Traeger para mantener 115 °C (240 °F) estables con tapa cerrada.",
+        "Coloca el corte en la zona indirecta con la punta del hueso mirando hacia el fuego para proteger la carne magra. Con el sellado inverso (reverse sear), la grasa intramuscular se funde despacio durante 45 a 55 minutos hasta que la sonda marca 47-48 °C (117 °F) para punto medio-rojo. Es uno de los mejores trucos de parrilla para eliminar bandas grises."
+      ]
+    },
+    {
+      "bullets": [
+        "Grosor ideal: 5 a 6 cm para evitar sobrecocción al sellar",
+        "Punto poco hecho (rare): retira a 43 °C (109 °F) antes de sellar",
+        "Al punto (medium rare): retira a 48 °C (118 °F) para llegar a 54 °C",
+        "A punto (medium): retira a 53 °C (127 °F) para terminar en 59 °C"
+      ],
+      "heading": "Método mixto en horno y sartén de hierro fundido",
+      "paragraphs": [
+        "Si no dispones de asador exterior, el horno convencional combinado con una sartén gruesa de hierro fundido ofrece resultados idénticos de steakhouse. Precalienta el horno a 110 °C (230 °F) con calor arriba y abajo sin ventilador forzado, coloca el tomahawk sobre una rejilla encima de una bandeja y hornea entre 45 y 50 minutos hasta alcanzar 48 °C en el centro.",
+        "Al retirar del horno, calienta la sartén de hierro al máximo hasta que humee ligeramente y añade una cucharada de aceite de alto punto de humo, como aguacate o girasol alto oleico. Sella 60 segundos por cara presionando suavemente para asegurar contacto uniforme. En los últimos 20 segundos, baja el fuego y baña con mantequilla, ajo machacado y romero."
+      ]
+    },
+    {
+      "heading": "Sellado final, reposo obligatorio y trinche junto al hueso",
+      "paragraphs": [
+        "Tanto en parrilla como en cocina, el golpe final sobre brasa viva o hierro ardiente a más de 270 °C (518 °F) debe ser breve: entre 45 y 60 segundos por lado y otros 20 segundos sobre el borde graso lateral. Entre los consejos clave para cocinar un tomahawk destaca mover la pieza un cuarto de vuelta para lograr un marcado uniforme sin quemar la grasa.",
+        "Tras el sellado, entender por qué reposar la carne después de asar marca la diferencia: déjala 10 minutos sobre tabla tibia, cubierta de forma holgada con papel aluminio sin sellar la costra. La temperatura subirá 3 a 4 °C por inercia térmica y los jugos se redistribuirán. Separa el lomo del hueso con un corte limpio y trincha en láminas de un centímetro."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "En método reverse sear a 115 °C (240 °F), un tomahawk de 1 kg y 5 cm de grosor tarda entre 45 y 55 minutos de calor indirecto, más 2 minutos de sellado final a fuego vivo y 10 minutos de reposo antes de cortar.",
+      "question": "¿Cuánto tiempo tarda en cocinarse un tomahawk de 1 kg?"
+    },
+    {
+      "answer": "Si buscas un punto medio-rojo (medium rare) de 54 °C (129 °F) en mesa, retira la carne de la zona indirecta a 48 °C (118 °F). El sellado rápido de dos minutos y el reposo posterior elevarán el núcleo hasta la temperatura exacta sin resecar.",
+      "question": "¿A qué temperatura interna se saca el tomahawk para punto medio-rojo?"
+    },
+    {
+      "answer": "La parrilla o barbacoa a dos zonas aporta un matiz ahumado de carbón o leña imposible de replicar dentro de casa. Sin embargo, el horno a 110 °C ofrece una estabilidad térmica superior en días de viento, logrando exactamente la misma jugosidad si sellas en hierro fundido.",
+      "question": "¿Es mejor hacer el tomahawk primero a la brasa o al horno?"
+    }
+  ],
+  "relatedSlugs": [
+    "cuando-salar-la-carne-antes-o-despues",
+    "por-que-reposar-la-carne-despues-de-asar",
+    "que-es-el-reverse-sear-sellado-inverso",
+    "traeger-ironwood-650-analisis"
+  ]
+}

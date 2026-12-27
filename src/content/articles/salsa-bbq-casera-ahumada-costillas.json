@@ -1,0 +1,161 @@
+{
+  "id": 181,
+  "slug": "salsa-bbq-casera-ahumada-costillas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "salsas-guarniciones",
+  "title": "Salsa BBQ Casera Equilibrada para Glasear Costillas y Hamburguesas",
+  "metaDescription": "Guía completa sobre salsa bbq casera ahumada: técnica paso a paso, tiempos y temperaturas exactas, tabla práctica y recomendaciones para tu parrilla.",
+  "primaryKeyword": "salsa bbq casera ahumada",
+  "secondaryKeywords": [
+    "salsa bbq casera ahumada guia",
+    "salsa bbq casera ahumada trucos parrilla",
+    "salsa bbq casera ahumada consejos"
+  ],
+  "searchIntentSummary": "Guía informativa en español orientada a resolver salsa bbq casera ahumada con pasos prácticos, tabla y recomendación real.",
+  "amazonBrandsModels": [
+    "Traeger Pro 575",
+    "Lodge EC6D43 Esmaltada"
+  ],
+  "grillSpecBadge": {
+    "capacityOrSize": "Rendimiento: 750 ml (25 oz)",
+    "categoryFocus": "Reducción y glaseado BBQ",
+    "fuelOrMaterial": "Hierro fundido esmaltado y pellets de nogal",
+    "idealTemp": "85 °C–90 °C (reducción) / 135 °C (glaseado)",
+    "keyAlert": "Aplicar debajo de 150 °C (302 °F) para evitar amargor por azúcar quemado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1121,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una buena salsa bbq casera ahumada combina tomate concentrado, vinagre de manzana, melaza oscura, azúcar moreno y pimentón de la Vera en una reducción lenta a 85 °C–90 °C (185 °F–194 °F). Aplícala en los últimos 15 minutos de cocción para lograr un glaseado brillante sin caramelizar ni quemar los azúcares sobre las brasas.",
+  "comparisonTable": {
+    "caption": "Punto exacto de aplicación y densidad según corte en parrilla o asador",
+    "headers": [
+      "Uso en parrilla",
+      "Consistencia ideal",
+      "Temp. de aplicación",
+      "Ventana de glaseado"
+    ],
+    "rows": [
+      [
+        "Costillas de cerdo",
+        "Densa y adhesiva",
+        "120 °C–135 °C (250 °F–275 °F)",
+        "Últimos 15–20 min"
+      ],
+      [
+        "Hamburguesa smash o gruesa",
+        "Media, fluida",
+        "160 °C–175 °C (320 °F–347 °F)",
+        "Últimos 2 min (fuera de llama)"
+      ],
+      [
+        "Pollo en cuartos",
+        "Ligera con más vinagre",
+        "140 °C–155 °C (284 °F–311 °F)",
+        "Últimos 10–12 min"
+      ],
+      [
+        "Salsa de mesa (dip)",
+        "Reducción clásica",
+        "60 °C–65 °C (140 °F–149 °F)",
+        "Servicio directo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "analysis": "Al preparar una salsa bbq casera ahumada con base de tomate y vinagre de manzana, una olla de acero fino genera puntos calientes que carbonizan la melaza en el fondo. La Lodge EC6D43 de 5,7 litros soluciona esto gracias a sus paredes gruesas de hierro fundido, manteniendo un hervor suave constante a 88 °C (190 °F). Su recubrimiento de porcelana vitrificada evita sabores metálicos por acidez —algo común en hierro desnudo recién curado— y permite llevar la reducción directamente a un ahumador Traeger Pro 575 sin tapa para infundir aroma de madera real.",
+      "badge": "Ideal para reducciones lentas",
+      "bestFor": "Reducir salsa bbq casera ahumada sin puntos calientes ni oxidación ácida",
+      "cons": [
+        "Peso elevado de 6,1 kg al manipularla llena",
+        "El esmalte exige espátulas de madera o silicona para no rayarse"
+      ],
+      "dimensionsOrWeight": "5,7 L (6 qt) / 6,1 kg (13,5 lb)",
+      "fuelOrPower": "Compatible con inducción, gas, brasa indirecta y horno hasta 260 °C (500 °F)",
+      "keySpecs": [
+        "Capacidad útil de 5,7 litros (6 cuartos)",
+        "Esmalte interior liso resistente al tomate y vinagre",
+        "Tapa pesada con retención uniforme de humedad"
+      ],
+      "material": "Hierro fundido con esmalte vítreo de porcelana",
+      "name": "Lodge EC6D43 Olla Holandesa Esmaltada 6 Quart",
+      "priceRange": "75 € – 105 € / $79 – $99 USD",
+      "pros": [
+        "Inercia térmica estable que evita quemar el azúcar de la salsa",
+        "Superficie esmaltada no reactiva frente a ácidos y fácil de limpiar"
+      ],
+      "queryES": "Lodge EC6D43 Olla Holandesa Esmaltada",
+      "queryUS": "Lodge EC6D43 Enameled Cast Iron Dutch Oven"
+    }
+  ],
+  "sections": [
+    {
+      "bullets": [
+        "Base ácida: vinagre de manzana (5 % acidez) para limpiar el paladar.",
+        "Agente brillante: melaza oscura y azúcar moreno, ricos en sólidos caramelizables.",
+        "Aroma ahumado: pimentón de la Vera dulce y toque picante en proporción 3:1.",
+        "Fondo salino: 12 g de sal kosher y 10 g de ajo granulado."
+      ],
+      "heading": "Equilibrio químico: dulzor, acidez y humo real en esta guía",
+      "paragraphs": [
+        "Para lograr una salsa bbq casera ahumada equilibrada conviene respetar la proporción Kansas City ajustada: 240 g de tomate triturado concentrado, 120 ml de vinagre de sidra de manzana, 70 g de azúcar moreno, 45 g de melaza negra y 30 g de mostaza amarilla. Esta base aporta acidez suficiente para cortar la grasa infiltrada de costillas de cerdo o hamburguesas de vacuno sin resultar empalagosa.",
+        "El perfil ahumado nace en dos capas: 15 g de pimentón ahumado de la Vera durante el sofrito inicial en aceite neutro, seguido de humo natural si dispones de ahumador. En lugar de abusar de humo líquido artificial —que deja notas químicas amargas—, basta media cucharadita de salsa inglesa Worcestershire y pimienta negra recién molida para redondear el fondo umami."
+      ]
+    },
+    {
+      "callout": {
+        "label": "Consejo de seguridad térmica",
+        "text": "Enfría la salsa antes de triturar con batidora de inmersión y comprueba la textura en plato frío: si el surco tarda 3 segundos en cerrarse, la viscosidad es perfecta."
+      },
+      "heading": "Cocción lenta y técnica de ahumado en parrilla o asador",
+      "paragraphs": [
+        "Sofríe media cebolla picada muy fina en 15 ml de aceite durante 6 minutos a fuego medio-bajo antes de incorporar las especias secas durante 45 segundos. Añade los ingredientes líquidos y lleva la mezcla en una olla Lodge EC6D43 esmaltada a un hervor mínimo de 85 °C–90 °C (185 °F–194 °F) durante 25 minutos, removiendo cada 5 minutos para espesar sin agarrar el fondo.",
+        "Si buscas profundizar el carácter de esta salsa bbq casera ahumada, un truco profesional consiste en transferir la olla destapada a la rejilla superior de un ahumador de pellets como el Traeger Pro 575 configurado a 107 °C (225 °F) con madera de nogal (hickory) o manzano durante 40 minutos. Así la superficie líquida absorbe humo limpio mientras termina de reducir un 20 %."
+      ]
+    },
+    {
+      "heading": "Trucos de parrilla para glasear costillas sin quemar el azúcar",
+      "paragraphs": [
+        "El error más frecuente en barbacoa o asador ocurre al pincelar la salsa desde el minuto uno sobre fuego directo. Por encima de 165 °C (329 °F), la sacarosa y la fructosa de la melaza se carbonizan en menos de tres minutos, cubriendo el costillar con una costra negra amarga que arruina horas de cocción lenta a baja temperatura.",
+        "En costillas St. Louis o baby back, aplica dos capas finas con brocha de silicona cuando la carne alcance 90 °C (194 °F) internos y queden apenas 15 minutos en zona indirecta a 135 °C (275 °F). El calor residual fija la pectina del tomate y crea un barniz elástico; estos trucos de parrilla marcan la diferencia frente a salsas industriales."
+      ]
+    },
+    {
+      "heading": "Aplicación en hamburguesas y maridajes dentro del menú de asado",
+      "paragraphs": [
+        "Para hamburguesas gruesas de aguja y pecho madurado 21 días, o piezas selladas en plancha eléctrica de contacto tipo griddler a 190 °C (374 °F), pinta la carne solo durante los últimos 90 segundos tras fundir el queso cheddar. Si buscas un golpe extra de grasa aromática en cortes sin glaseado dulce, alterna con mantequilla compuesta de ajo asado y hierbas.",
+        "Sirve un cuenco tibio a 60 °C (140 °F) junto a la tabla para quien desee mojar sin saturar la corteza exterior. En la mesa, esta salsa bbq casera ahumada convive de maravilla con la frescura herbácea de un chimichurri argentino clásico para los cortes vacunos y con unas papas amarillas fritas crujientes que recojan el excedente de glaseado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Guardada en un frasco de vidrio esterilizado y hermético a 4 °C (39 °F), se mantiene en óptimas condiciones hasta 3 semanas gracias a la acidez del vinagre de manzana y la concentración de azúcar. Para periodos largos, puedes congelarla en porciones de 200 ml durante 3 meses sin perder textura.",
+      "question": "¿Cuánto tiempo se conserva la salsa bbq casera ahumada en nevera?"
+    },
+    {
+      "answer": "Si redujo en exceso, añade agua caliente o caldo de carne a cucharadas mientras bates a fuego mínimo hasta recuperar fluidez. Cuando domine el dulzor, incorpora 15 ml extra de vinagre de manzana y 5 g de mostaza amarilla o una pizca de cayena para restablecer el contraste ácido.",
+      "question": "¿Cómo corregir una salsa barbacoa que quedó demasiado espesa o muy dulce?"
+    },
+    {
+      "answer": "Sí. El pimentón ahumado de la Vera y 3 g de sal ahumada aportan notas limpias de madera desde cualquier cocina de gas o inducción. Evita superar dos gotas de humo líquido comercial, ya que concentra fenoles muy intensos que opacan el tomate y la melaza en cocciones cortas.",
+      "question": "¿Puedo prepararla sin ahumador de pellets ni barbacoa de carbón?"
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-papas-amarillas-fritas-crujientes",
+    "mantequilla-compuesta-ajo-asado-hierbas-bife",
+    "receta-chimichurri-argentino-autentico",
+    "cuisinart-griddler-gr-4n-analisis"
+  ]
+}

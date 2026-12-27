@@ -1,0 +1,161 @@
+{
+  "id": 158,
+  "slug": "equivalencias-cortes-carne-peru-argentina-espana-usa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cortes-de-carne",
+  "title": "Tabla de Equivalencias de Cortes de Carne: Perú, Argentina, España y EE. UU.",
+  "metaDescription": "Guía completa sobre equivalencias cortes de carne: técnica paso a paso, tiempos y temperaturas exactas, tabla práctica y recomendaciones para tu parrilla.",
+  "primaryKeyword": "equivalencias cortes de carne",
+  "secondaryKeywords": [
+    "equivalencias cortes de carne guia",
+    "equivalencias cortes de carne trucos parrilla",
+    "equivalencias cortes de carne consejos"
+  ],
+  "searchIntentSummary": "Guía informativa en español orientada a resolver equivalencias cortes de carne con pasos prácticos, tabla y recomendación real.",
+  "amazonBrandsModels": [
+    "Victorinox Fibrox 20 cm",
+    "Teakhaus End Grain"
+  ],
+  "grillSpecBadge": {
+    "capacityOrSize": "Grosores de 2.5 a 4 cm (1 a 1.5 pulgadas)",
+    "categoryFocus": "Despiece bovino internacional y punto de cocción",
+    "fuelOrMaterial": "Ganado Angus / Hereford con maduración seca 21 días",
+    "idealTemp": "54 °C – 57 °C (130 °F – 135 °F) término medio",
+    "keyAlert": "El nombre cambia por país, no el músculo: pide siempre por ubicación anatómica y grosor."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1120,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las equivalencias de cortes de carne entre Perú, Argentina, España y EE. UU. dependen de la anatomía y el despiece: el bife de chorizo argentino equivale al bife angosto peruano, al lomo bajo español y al New York Strip estadounidense, mientras el ojo de bife corresponde al bife ancho, chuletón sin hueso y ribeye.",
+  "comparisonTable": {
+    "caption": "Equivalencias técnicas de los 4 cortes principales para parrilla y barbacoa",
+    "headers": [
+      "Perú",
+      "Argentina",
+      "España",
+      "EE. UU."
+    ],
+    "rows": [
+      [
+        "Bife angosto",
+        "Bife de chorizo",
+        "Lomo bajo",
+        "New York Strip"
+      ],
+      [
+        "Bife ancho",
+        "Ojo de bife",
+        "Lomo alto",
+        "Ribeye"
+      ],
+      [
+        "Entraña fina",
+        "Entraña",
+        "Entraña",
+        "Skirt Steak"
+      ],
+      [
+        "Lomo fino",
+        "Lomo",
+        "Solomillo",
+        "Tenderloin"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "analysis": "Cuando compras lomo alto entero o un bloque de bife angosto en origen, porcionar bien en casa marca la diferencia frente a los cortes finos de supermercado. El Victorinox Fibrox Pro de 20 cm domina en despostaderos y parrillas de Punta Hermosa o Buenos Aires porque su acero X50CrMoV15 (55-56 HRC) aguanta el contacto con tejido conectivo sin astillarse. Al trazar medallones de 3.5 cm sobre una tabla estable de teca como la Teakhaus End Grain, su geometría ofrece cortes limpios en una sola pasada sin desgarrar fibras ni perder jugos.",
+      "badge": "Estándar de Carnicería",
+      "bestFor": "Porcionar bifes anchos, limpiar membranas y trinchar sobre tabla",
+      "cons": [
+        "Estética industrial sin remaches de madera",
+        "Requiere chaira frecuente tras cortar costras gruesas"
+      ],
+      "dimensionsOrWeight": "Hoja 20 cm (8 pulgadas) / 2.5 mm lomo / 165 g",
+      "fuelOrPower": "Manual (filo recto estampado)",
+      "keySpecs": [
+        "Acero X50CrMoV15 de afilado rápido con chaira",
+        "Certificación NSF y mango ergonómico antideslizante",
+        "Hoja rígida de 20 cm ideal para piezas de 3 a 5 cm"
+      ],
+      "material": "Acero inoxidable suizo X50CrMoV15 (55-56 HRC) y mango TPE antideslizante",
+      "name": "Victorinox Fibrox Pro 20 cm (Cuchillo de Chef)",
+      "priceRange": "40 - 55 € / USD",
+      "pros": [
+        "Agarre firme incluso con grasa de res o humedad",
+        "Retiene buen filo y se recupera en segundos"
+      ],
+      "queryES": "Victorinox Fibrox 20 cm",
+      "queryUS": "Victorinox Fibrox Pro 8 inch"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué cambian los nombres entre Perú, Argentina, España y EE. UU.",
+      "paragraphs": [
+        "La anatomía del vacuno es idéntica en cualquier continente, pero cada escuela de despiece traza las líneas de sierra y cuchillo según su tradición culinaria. Mientras Argentina y Perú separan el cuarto trasero pensando en el fuego directo del asador, en España el lomo suele mantenerse con hueso para chuletón y en Estados Unidos la clasificación USDA prioriza porciones individuales con mayor marmoleo intramuscular.",
+        "En ganaderías británicas Angus y Hereford, entender esta guía de equivalencias de cortes de carne evita confusiones al comparar piezas nobles como el bife de chorizo frente al ribeye o cortes de presentación con costilla larga como el tomahawk de 1.2 kg. Identificar la región lumbar, dorsal o ventral te garantiza pedir exactamente la textura y grasa que exige tu barbacoa."
+      ]
+    },
+    {
+      "bullets": [
+        "Tira de asado (Perú/Arg.) = Costillar de tira (España) = Flanken Short Ribs (EE. UU.).",
+        "Colita de cuadril (Perú/Arg.) = Rabillo de cadera (España) = Tri-Tip (EE. UU.).",
+        "Malaya / Matambre (Perú/Arg.) = Falda exterior fina (España) = Rose Meat / Suadero (EE. UU.).",
+        "Cuadril (Perú/Arg.) = Cadera (España) = Top Sirloin (EE. UU.)."
+      ],
+      "heading": "Equivalencias en cortes del lomo, costillar y vacío",
+      "paragraphs": [
+        "El mayor choque cultural aparece entre el lomo alto y el lomo bajo. En el extremo delantero cercano a las costillas nace el bife ancho peruano, idéntico al ojo de bife argentino y al ribeye americano, famoso por su núcleo graso central. Hacia la zona lumbar aparece el bife angosto o bife de chorizo, que en España se vende como lomo bajo y en EE. UU. como New York Strip.",
+        "En los cortes finos y de falda también hay matices clave para el parrillero. La entraña fina peruana y argentina coincide con el skirt steak estadounidense, pero conviene diferenciar bien la entraña frente al vacío (bavette o flank según el recorte del músculo abdominal). Por su parte, la picaña brasileña equivale a la tapa de cuadril argentina, picaña en España y culotte o sirloin cap en EE. UU."
+      ]
+    },
+    {
+      "callout": {
+        "label": "Regla de fuego por corte",
+        "text": "La entraña fina (1 a 1.5 cm) requiere fuego vivo 3 a 4 minutos por lado y reposo breve; los cortes de 4 cm piden sellado fuerte más calor indirecto y 7 minutos de reposo sobre madera."
+      },
+      "heading": "Trucos de parrilla según el grosor, maduración y brasa",
+      "paragraphs": [
+        "Aplicar buenos trucos de parrilla importa tanto como elegir la pieza correcta en el mostrador. Un ribeye Angus con maduración seca de 21 días concentra sabor a nuez y pierde humedad superficial, por lo que sella más rápido que un bife fresco. Si buscas un término medio jugoso, exige grosores de entre 3 y 4 cm (1.2 a 1.5 pulgadas) para evitar que el centro se pase.",
+        "La gestión térmica define la costra Maillard sin quemar la grasa externa. Enciende carbón quebracho o briquetas de buena densidad usando una chimenea de encendido para obtener brasa blanca uniforme en quince minutos. Trabaja el sellado inicial a fuego fuerte de 230 °C a 260 °C (450 °F – 500 °F) y mueve los bifes gruesos a zona indirecta hasta alcanzar 55 °C (131 °F) internos."
+      ]
+    },
+    {
+      "heading": "Consejos clave para comprar en carnicería sin equivocarte",
+      "paragraphs": [
+        "Estos consejos prácticos funcionan en cualquier mercado de Lima, Buenos Aires, Madrid o Miami: nunca pidas solo por el nombre local si el carnicero trabaja con otro despiece. Señala si buscas la pieza con tapa de grasa dorsal, como el bife de chorizo tradicional, o limpia para corte magro. En cortes españoles como el chuletón de vaca vieja, confirma si el peso incluye hueso de costilla.",
+        "Antes de pagar, revisa que la grasa intermuscular sea firme y de tono blanco crema o ligeramente marfil en ganado alimentado a pastura. Evita bifes cortados a menos de 2 cm si planeas usar parrilla a carbón abierta, y lleva siempre un termómetro de sonda instantánea. Dejar atemperar la carne 35 minutos fuera de nevera garantiza cocción pareja del borde al núcleo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "No exactamente. El bife de chorizo equivale al New York Strip (lomo bajo en España y bife angosto en Perú), ubicado en la zona lumbar con una banda lateral de grasa. El ribeye corresponde al ojo de bife o bife ancho, situado más adelante hacia las costillas y con mayor grasa intramuscular.",
+      "question": "¿El bife de chorizo argentino es lo mismo que el ribeye estadounidense?"
+    },
+    {
+      "answer": "En España puedes pedir entraña de ternera o vaca directamente, especificando entraña fina (diafragma) para evitar que te den vacío o falda gruesa. En Estados Unidos debes buscar skirt steak, preferiblemente outside skirt steak si quieres la pieza más tierna, jugosa y fácil de limpiar para el asador.",
+      "question": "¿Cómo pido entraña fina en España y en Estados Unidos?"
+    },
+    {
+      "answer": "Para parrilla o barbacoa de carbón, el grosor ideal oscila entre 3.5 y 4.5 cm (unos 450 a 650 g deshuesado). Retira la carne del fuego al marcar 52 °C – 54 °C (126 °F – 129 °F) internos para que, tras reposar, alcance un término medio perfecto de 56 °C (133 °F).",
+      "question": "¿Qué grosor y temperatura interna convienen para un bife ancho o chuletón?"
+    }
+  ],
+  "relatedSlugs": [
+    "bife-de-chorizo-vs-ribeye-diferencias",
+    "entrana-fina-vs-vacio-diferencias",
+    "que-es-el-corte-tomahawk-peso-coccion",
+    "weber-rapidfire-chimenea-encendido-analisis"
+  ]
+}

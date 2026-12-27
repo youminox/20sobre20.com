@@ -1,0 +1,161 @@
+{
+  "id": 159,
+  "slug": "coccion-carryover-cuantos-grados-sube-carne",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "punto-coccion-tecnicas",
+  "title": "Cocción Residual (Carryover): Cuántos Grados Sube la Carne al Reposar",
+  "metaDescription": "Guía completa sobre cocción residual carryover carne: técnica paso a paso, tiempos y temperaturas exactas, tabla práctica y recomendaciones para tu parrilla.",
+  "primaryKeyword": "cocción residual carryover carne",
+  "secondaryKeywords": [
+    "cocción residual carryover carne guia",
+    "cocción residual carryover carne trucos parrilla",
+    "cocción residual carryover carne consejos"
+  ],
+  "searchIntentSummary": "Guía informativa en español orientada a resolver cocción residual carryover carne con pasos prácticos, tabla y recomendación real.",
+  "amazonBrandsModels": [
+    "MEATER Pro",
+    "ThermoWorks Thermapen ONE"
+  ],
+  "grillSpecBadge": {
+    "capacityOrSize": "Cortes de 2,5 cm a piezas de 3 kg",
+    "categoryFocus": "Control térmico y cocción residual (carryover)",
+    "fuelOrMaterial": "Carbón, leña, gas o hierro fundido",
+    "idealTemp": "Retiro a 49–52 °C (120–125 °F) para punto medio",
+    "keyAlert": "No envuelvas en aluminio apretado: atrapa vapor, ablanda la costra y dispara el carryover."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1087,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La cocción residual o carryover hace que la carne suba entre 2 °C y 8 °C (4 °F a 15 °F) tras retirarla de la parrilla, asador o barbacoa. Para lograr el punto exacto sin pasarte, retira cortes gruesos 4–5 °C antes de tu objetivo y piezas grandes hasta 7 °C antes.",
+  "comparisonTable": {
+    "caption": "Subida térmica estimada por cocción residual según corte y método",
+    "headers": [
+      "Tipo de corte",
+      "Grosor / Peso",
+      "Subida (Carryover)",
+      "Retiro (Punto 55 °C)"
+    ],
+    "rows": [
+      [
+        "Filete fino (lomo bajo)",
+        "2–2,5 cm / 300 g",
+        "+2 a 3 °C (+4–5 °F)",
+        "52–53 °C (126 °F)"
+      ],
+      [
+        "Corte grueso (ribeye/bife)",
+        "4–5 cm / 600 g",
+        "+4 a 6 °C (+7–11 °F)",
+        "49–51 °C (121 °F)"
+      ],
+      [
+        "Sellado inverso (low & slow)",
+        "4–5 cm / 600 g",
+        "+1 a 2 °C (+2–4 °F)",
+        "53–54 °C (128 °F)"
+      ],
+      [
+        "Pieza entera (picaña/costillar)",
+        "1,5–2,5 kg",
+        "+6 a 9 °C (+10–16 °F)",
+        "47–49 °C (117 °F)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "analysis": "En nuestra guía sobre cocción residual carryover carne, el MEATER Pro destaca porque mide cinco puntos internos simultáneos mientras vigila la temperatura ambiente de la barbacoa hasta 550 °C. Su algoritmo calcula la velocidad a la que penetra el calor desde la corteza y te avisa exactamente cuándo retirar el corte de la parrilla para que el carryover complete el punto durante el reposo. A diferencia de termómetros puntuales como el ThermoWorks Thermapen ONE, que brillan en lecturas de un segundo, el MEATER Pro elimina conjeturas en piezas gruesas o asados largos.",
+      "badge": "Mejor Sonda Inteligente",
+      "bestFor": "Predecir el carryover en tiempo real sin abrir la tapa",
+      "cons": [
+        "Requiere móvil con la app activa cerca del asador para las alertas.",
+        "La sonda de 5 mm deja una marca visible en filetes muy delgados."
+      ],
+      "dimensionsOrWeight": "Sonda de 5 mm de diámetro / Base de bambú",
+      "fuelOrPower": "Batería recargable USB-C (24 h) y Bluetooth 5.2",
+      "keySpecs": [
+        "5 sensores internos + 1 ambiental (hasta 550 °C)",
+        "Resistencia directa a llama viva e impermeable IPX8",
+        "Cálculo automático de retiro por cocción residual"
+      ],
+      "material": "Acero inoxidable y banda cerámica de zirconia",
+      "name": "MEATER Pro",
+      "priceRange": "129 € / $129 USD aprox.",
+      "pros": [
+        "Estima el momento exacto de retiro descontando la subida térmica del reposo.",
+        "Soporta sellado directo sobre brasas sin dañar la electrónica."
+      ],
+      "queryES": "MEATER Pro",
+      "queryUS": "MEATER Pro"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué sube la temperatura de la carne tras retirarla del fuego",
+      "paragraphs": [
+        "Cuando sellas un bife o entrecot sobre brasas o en una barbacoa de gas a 260 °C, el calor no se distribuye de golpe. La capa exterior alcanza temperaturas muy altas mientras el núcleo avanza más lento. Al retirar la pieza del asador, esa energía acumulada en el perímetro sigue viajando por conducción hacia el centro frío hasta equilibrarse.",
+        "Este fenómeno, conocido como cocción residual o carryover, explica por qué un corte retirado justo en su punto acaba sobrecocido diez minutos después. El gradiente térmico depende de la intensidad del fuego, la densidad muscular y la grasa intramuscular. Además, salar en el momento oportuno ayuda a que la superficie dore rápido sin resecar las fibras durante esa fase final."
+      ]
+    },
+    {
+      "bullets": [
+        "Filetes finos (2–2,5 cm): suben apenas 2–3 °C en 5 minutos de reposo.",
+        "Cortes steakhouse (4–5 cm): ganan 4–6 °C; retira a 50 °C si buscas 55 °C finales.",
+        "Asados grandes (más de 1,5 kg): escalan 6–9 °C durante 15–25 minutos fuera del fuego.",
+        "Sellado inverso: al tener calor uniforme, solo sube 1–2 °C tras el golpe de brasa."
+      ],
+      "heading": "Cuántos grados sube según el grosor, el hueso y la técnica",
+      "paragraphs": [
+        "No todas las piezas responden igual al salir de la parrilla. En ganado Angus o Hereford con maduración en seco de 21 días, la menor humedad libre acelera la transmisión térmica en cortes gruesos. Un chuletón o ribeye de 5 cm con hueso retiene más inercia térmica que un filete fino cocinado vuelta y vuelta.",
+        "La técnica de cocción también cambia por completo la ecuación. Si trabajas con fuego indirecto suave o aplicas sellado inverso (reverse sear) en una zona templada de tu parrilla, el interior sube de forma homogénea. Con menos diferencia térmica entre borde y centro, el impulso residual cae de forma drástica tras el sellado final."
+      ]
+    },
+    {
+      "callout": {
+        "label": "Regla de oro en tabla",
+        "text": "En cortes gruesos a fuego directo, resta 5 °C a tu temperatura objetivo y retira ahí la carne. Si tapas con aluminio, hazlo muy holgado; cerrarlo hermético genera efecto horno y dispara el carryover."
+      },
+      "heading": "Trucos de parrilla para clavar el punto con termómetro",
+      "paragraphs": [
+        "Aplicar estos trucos de parrilla sobre cocción residual carryover carne exige medir el centro geométrico real, lejos del hueso y de bolsas de grasa. Un termómetro instantáneo como el ThermoWorks Thermapen ONE ofrece lectura en un segundo con precisión de ±0,3 °C, ideal para pinchar varios cortes sin perder calor de la cámara ni dejar marcas innecesarias.",
+        "Si usas una barbacoa de gas multizona como una Weber Spirit o una parrilla de carbón en dos zonas, pasa el corte al área indirecta cuando le falten 8 °C para el objetivo. Así moderas el calor superficial y suavizas la curva de subida. Retira siempre sobre rejilla elevada para que la base no sude y la costra siga crujiente."
+      ]
+    },
+    {
+      "heading": "Consejos de reposo: cómo conservar jugos sin pasarte de punto",
+      "paragraphs": [
+        "El reposo correcto estabiliza la presión interna de las fibras musculares y evita que el corte pierda su jugo al primer cuchillazo. Dentro de estos consejos sobre cocción residual carryover carne, conviene usar una bandeja con rejilla templada a temperatura ambiente, evitando platos fríos de cerámica que roban calor demasiado rápido en días frescos.",
+        "Controla el tiempo según el volumen: cinco minutos bastan para un lomo fino, ocho a diez minutos para un bife ancho grueso y hasta veinte minutos para una picaña entera. Cuando la aguja del termómetro deje de subir y baje 1 °C, sabrás que el carryover ha terminado y las fibras están listas para trinchar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Un chuletón o ribeye grueso de 4 a 5 cm suele subir entre 4 °C y 6 °C (7 °F a 11 °F) durante los 8 a 10 minutos de reposo. Si buscas un punto medio jugoso de 55 °C finales, retíralo de la parrilla al llegar a 50 °C.",
+      "question": "¿Cuántos grados sube un chuletón o ribeye al reposar?"
+    },
+    {
+      "answer": "Puedes reducir el carryover cocinando a menor temperatura en zona indirecta o usando el método de sellado inverso, donde la diferencia térmica entre exterior e interior es mínima. También ayuda trasladar la carne a una rejilla fresca sin cubrirla con papel aluminio.",
+      "question": "¿Cómo reducir la cocción residual si temo pasarme de punto?"
+    },
+    {
+      "answer": "Al cortar la carne recién salida del fuego detienes gran parte del carryover porque expones el núcleo al aire, pero pierdes mucho jugo en la tabla. Las fibras tensas aún no han redistribuido la humedad, dejando la pieza más seca en boca.",
+      "question": "¿La carne sigue subiendo de temperatura si la corto enseguida?"
+    }
+  ],
+  "relatedSlugs": [
+    "cuando-salar-la-carne-antes-o-despues",
+    "por-que-reposar-la-carne-despues-de-asar",
+    "que-es-el-reverse-sear-sellado-inverso",
+    "weber-spirit-e-325s-analisis"
+  ]
+}

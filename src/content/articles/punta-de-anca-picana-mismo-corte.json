@@ -1,0 +1,160 @@
+{
+  "id": 200,
+  "slug": "punta-de-anca-picana-mismo-corte",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cortes-de-carne",
+  "title": "Punta de Anca, Picaña y Tapa de Cuadril: ¿Son Exactamente el Mismo Corte?",
+  "metaDescription": "Guía completa sobre punta de anca vs picaña: técnica paso a paso, tiempos y temperaturas exactas, tabla práctica y recomendaciones para tu parrilla.",
+  "primaryKeyword": "punta de anca vs picaña",
+  "secondaryKeywords": [
+    "punta de anca vs picaña guia",
+    "punta de anca vs picaña trucos parrilla",
+    "punta de anca vs picaña consejos"
+  ],
+  "searchIntentSummary": "Guía informativa en español orientada a resolver punta de anca vs picaña con pasos prácticos, tabla y recomendación real.",
+  "amazonBrandsModels": [
+    "John Boos Maple R03",
+    "MEATER Plus"
+  ],
+  "grillSpecBadge": {
+    "capacityOrSize": "Piezas de 1,0 a 1,6 kg; capa grasa de 1 a 1,5 cm",
+    "categoryFocus": "Cortes de Cuadril / Bíceps Femoral",
+    "fuelOrMaterial": "Carbón vegetal, leña o kamado cerámico",
+    "idealTemp": "54 °C – 57 °C (130 °F – 135 °F) interno",
+    "keyAlert": "Corta los filetes a favor de la fibra al porcionar y en contra al servir"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 1182,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí: en la comparativa punta de anca vs picaña (y tapa de cuadril) hablamos del mismo músculo, la porción superior del bíceps femoral o sirloin cap. La diferencia real entre Colombia, Brasil, Argentina y España no es anatómica, sino de desposte: peso de la pieza, recorte de la tercera vena y espesor de grasa.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Punta de anca vs Picaña y Tapa de cuadril",
+    "headers": [
+      "Denominación / País",
+      "Límite de desposte",
+      "Peso y grasa típica",
+      "Método ideal al fuego"
+    ],
+    "rows": [
+      [
+        "Picaña (Brasil / España)",
+        "Hasta la 3.ª vena dorsal",
+        "1,0 – 1,3 kg; grasa 1–1,5 cm",
+        "Espeto en U o calor indirecto"
+      ],
+      [
+        "Punta de Anca (Colombia / Venezuela)",
+        "Hasta 3.ª–4.ª vena del cuadril",
+        "1,2 – 1,6 kg; grasa 1–2 cm",
+        "Medallones 3,5 cm o entera a la brasa"
+      ],
+      [
+        "Tapa de Cuadril (Argentina / Uruguay)",
+        "Cuadril con algo de colita",
+        "1,4 – 2,0 kg; grasa 1,5 cm",
+        "Entera en parrilla lenta o barbacoa"
+      ],
+      [
+        "Sirloin Cap (EE. UU.)",
+        "Músculo limpio sin borde duro",
+        "0,9 – 1,4 kg; grasa 0,8–1 cm",
+        "Reverse sear a 115 °C (240 °F)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "analysis": "En piezas triangulares como la punta de anca o la picaña, el grosor varía de 2,5 cm en la punta hasta casi 7 cm en la base, por lo que cocinar a ojo deja el centro crudo o los bordes secos. El MEATER Plus resuelve ese problema midiendo en tiempo real el núcleo a 54 °C (130 °F) y el calor ambiental dentro de barbacoas con tapa o kamados cerámicos. Su sonda de acero inoxidable con cabezal cerámico soporta calor indirecto sin cables que estorben al girar, asegurando un reposo exacto antes de trinchar.",
+      "badge": "Control térmico inalámbrico",
+      "bestFor": "Clavar el punto medio (54 °C) en picañas enteras o medallones gruesos",
+      "cons": [
+        "No exponer el extremo cerámico a llama directa sobre 275 °C (527 °F)",
+        "Necesita móvil cerca de la parrilla para ver las alertas"
+      ],
+      "dimensionsOrWeight": "Sonda 130 mm x 6 mm",
+      "fuelOrPower": "Batería AAA (base repetidora)",
+      "keySpecs": [
+        "Doble sensor: 100 °C interno / 275 °C ambiente",
+        "Alcance Bluetooth hasta 50 m con repetidor",
+        "Cuerpo de acero inoxidable resistente al agua"
+      ],
+      "material": "Acero inoxidable, cerámica y bambú",
+      "name": "MEATER Plus",
+      "priceRange": "85 € – 105 € / $89 – $109",
+      "pros": [
+        "Evita pasarte de cocción al sellar tras calor indirecto",
+        "Mide a la vez núcleo del corte y temperatura del asador"
+      ],
+      "queryES": "MEATER Plus termometro carne inalambrico",
+      "queryUS": "MEATER Plus wireless meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Anatomía y desposte: dónde nace la diferencia real",
+      "paragraphs": [
+        "En el debate punta de anca vs picaña, la anatomía despeja el mito: ambas corresponden a la porción triangular superior del bíceps femoral, en el cuarto trasero. La diferencia aparece en el mesón de desposte al fijar el límite respecto a las venas dorsales. La picaña brasileña tradicional se corta justo en la tercera vena para mantenerla entre 1,0 y 1,2 kg, evitando zonas más fibrosas.",
+        "Por su parte, la punta de anca colombiana y la tapa de cuadril argentina suelen extenderse hasta la cuarta vena o conservar parte del cuadril, superando 1,5 kg. A diferencia del bife de chorizo o el ribeye, con alto marmoleo interno, este corte confía su jugosidad a la cubierta grasa superior. En ganado Angus o Hereford con maduración seca de 21 días, esa grasa ofrece notas avellanadas y terneza notable."
+      ]
+    },
+    {
+      "bullets": [
+        "Grasa ideal: entre 1 y 1,5 cm para fundir sin provocar llamaradas constantes.",
+        "Regla de las venas: cuenta hasta la tercera vena desde la punta para validar el recorte limpio.",
+        "Secado previo: seca el exterior con papel absorbente antes de salar para acelerar la costra Maillard."
+      ],
+      "heading": "Cómo elegir y preparar la pieza antes de encender el fuego",
+      "paragraphs": [
+        "En cualquier guía de punta de anca vs picaña, elegir bien la pieza en carnicería define el resultado. Busca un triángulo compacto de 1,1 a 1,4 kg, con capa de grasa blanca o crema de 1 a 1,5 cm de grosor y músculo rojo vivo. Si la pieza pasa de 1,6 kg y luce muy alargada, suele incluir zona dura de cadera más allá de la tercera vena.",
+        "Antes de salar, retira solo la membrana plateada de la cara magra y dibuja rombos superficiales sobre la grasa con hoja afilada, sin alcanzar el músculo rojo. Deja atemperar la pieza 45 minutos fuera del refrigerador mientras enciendes el carbón y aplica sal parrillera de grano medio apenas diez minutos antes de tocar la rejilla para evitar deshidratación superficial."
+      ]
+    },
+    {
+      "callout": {
+        "label": "Regla de oro al fuego",
+        "text": "Si la grasa fundida levanta llama amarilla sobre el carbón, desplaza la pieza unos segundos a zona templada para evitar sabor a hollín."
+      },
+      "heading": "Trucos de parrilla, barbacoa y asador: entera o en medallones",
+      "paragraphs": [
+        "Con buenos trucos de parrilla para punta de anca vs picaña, el método cambia según el formato. Para pieza entera en barbacoa con tapa o kamado cerámico, funciona excelente el reverse sear: inicia en calor indirecto a 115 °C (240 °F) con la grasa arriba hasta 48 °C (118 °F) internos, y remata sobre brasa viva a 260 °C (500 °F) dorando primero la grasa.",
+        "Si cortas medallones de 3,5 cm para asador abierto o espeto en U, sella a fuego fuerte 4 minutos por lado y sube la rejilla a calor medio hasta 54 °C (130 °F) para punto medio. Como sucede con un tomahawk grueso —y al revés que en la entraña fina o el vacío—, reposar la carne 8 a 10 minutos antes de cortar retiene todos los jugos."
+      ]
+    },
+    {
+      "heading": "El secreto final: cómo cortar a favor y en contra de la fibra",
+      "paragraphs": [
+        "Muchos parrilleros siguen excelentes consejos de punta de anca vs picaña en las brasas, pero fallan sobre la tabla. Este músculo exige una regla en dos tiempos: al porcionar la pieza cruda en medallones de 3 a 4 cm, corta a favor de la fibra, siguiendo el sentido longitudinal del músculo. Así preparas cada bife para el trinchado definitivo después de cocinar.",
+        "Tras el reposo, lleva la pieza a una tabla estable de arce macizo como la John Boos Maple R03, cuya ranura perimetral retiene los jugos sin castigar el filo, y rebana láminas de 1 cm en contra de la fibra. Al seccionar perpendicularmente los haces musculares con un cuchillo trinchador de acero alto carbono, la textura en boca multiplica su suavidad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Anatómicamente son el mismo corte: la parte superior del bíceps femoral. La diferencia está en el desposte regional. La picaña brasileña se limita a la tercera vena dorsal (1,0–1,3 kg), mientras la punta de anca colombiana suele ser más grande (hasta 1,6 kg) al incluir mayor porción de cuadril.",
+      "question": "¿Cuál es la diferencia principal entre punta de anca y picaña?"
+    },
+    {
+      "answer": "En España pídela como picaña o tapilla de cadera con su capa de grasa intacta. Es clave indicar al carnicero que no retire la cobertura blanca exterior ni la limpie en exceso, ya que en el despiece español tradicional suele separarse la grasa superficial destinada a guisos o filetes de plancha.",
+      "question": "¿Cómo se pide la picaña o punta de anca en una carnicería de España?"
+    },
+    {
+      "answer": "El punto ideal para máxima jugosidad es punto medio (medium rare), retirando la pieza del fuego entre 52 °C y 54 °C (125 °F–130 °F) para que suba a 56 °C (133 °F) durante el reposo de 10 minutos. Si la prefieres al punto, retira a 58 °C (136 °F).",
+      "question": "¿A qué temperatura interna queda perfecta la picaña o tapa de cuadril?"
+    }
+  ],
+  "relatedSlugs": [
+    "bife-de-chorizo-vs-ribeye-diferencias",
+    "entrana-fina-vs-vacio-diferencias",
+    "que-es-el-corte-tomahawk-peso-coccion",
+    "mejores-kamados-ceramicos"
+  ]
+}

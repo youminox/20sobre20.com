@@ -1,0 +1,161 @@
+{
+  "id": 163,
+  "slug": "pollo-a-la-parrilla-jugoso-temperatura-interna",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cocina-peruana-fuego",
+  "title": "Filete de Pierna de Pollo a la Parrilla: Marinado y Punto Exacto (74 °C)",
+  "metaDescription": "Guía completa sobre pollo a la parrilla jugoso: técnica paso a paso, tiempos y temperaturas exactas, tabla práctica y recomendaciones para tu parrilla.",
+  "primaryKeyword": "pollo a la parrilla jugoso",
+  "secondaryKeywords": [
+    "pollo a la parrilla jugoso guia",
+    "pollo a la parrilla jugoso trucos parrilla",
+    "pollo a la parrilla jugoso consejos"
+  ],
+  "searchIntentSummary": "Guía informativa en español orientada a resolver pollo a la parrilla jugoso con pasos prácticos, tabla y recomendación real.",
+  "amazonBrandsModels": [
+    "ThermoPro TP19H",
+    "Weber Spirit E-325s"
+  ],
+  "grillSpecBadge": {
+    "capacityOrSize": "Grosor parejo de 1,8 a 2,2 cm",
+    "categoryFocus": "Filete de pierna deshuesado (160-200 g)",
+    "fuelOrMaterial": "Carbón vegetal denso o gas a dos zonas",
+    "idealTemp": "Parrilla 210 °C (410 °F) · Centro 74 °C (165 °F)",
+    "keyAlert": "Retirar a 72 °C con piel gruesa o a 74 °C exactos en corte fino; nunca pinchar con tenedor."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-12",
+  "publishedAt": "2027-02-12",
+  "updatedAt": "2027-02-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1160,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lograr un pollo a la parrilla jugoso con filete de pierna deshuesado, marina las piezas 2 horas con salmuera equilibrada y ají panca, séllalas 3 minutos por lado a 210 °C (410 °F) y termina en fuego indirecto hasta que un termómetro marque 74 °C (165 °F) internos antes de reposar 5 minutos.",
+  "comparisonTable": {
+    "caption": "Parámetros técnicos según grosor y método en parrilla o asador",
+    "headers": [
+      "Corte y grosor",
+      "Fuego directo",
+      "Fuego indirecto",
+      "Punto interno y reposo"
+    ],
+    "rows": [
+      [
+        "Filete fino (1,5 cm, sin piel)",
+        "210 °C · 2,5 min/lado",
+        "170 °C · 2-3 min",
+        "74 °C (165 °F) · 4 min"
+      ],
+      [
+        "Filete medio (2,0 cm, con piel)",
+        "215 °C · 3 min (piel abajo)",
+        "165 °C · 5-6 min",
+        "72 °C a 74 °C · 5 min"
+      ],
+      [
+        "Muslo con hueso (3,5 cm)",
+        "200 °C · 3 min/lado",
+        "160 °C · 14-16 min",
+        "76 °C (169 °F) · 7 min"
+      ],
+      [
+        "Pechuga fileteada (2,0 cm)",
+        "210 °C · 2 min/lado",
+        "170 °C · 3-4 min",
+        "71 °C a 74 °C · 5 min"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "analysis": "El ThermoPro TP19H resuelve el mayor error al asar pierna de pollo: cortar la carne sobre la rejilla para comprobar si está cruda. Su sonda de acero inoxidable 304 con punta cónica fina penetra filetes de 1,8 cm sin abrir canales de escape para la humedad. Al ofrecer lectura en 2 a 3 segundos con precisión de ±0,5 °C, permite retirar cada pieza justo en 72-74 °C (160-165 °F). La pantalla retroiluminada gira 180° automáticamente, facilita lecturas nocturnas en barbacoa o asador y su cuerpo impermeable IP65 soporta salpicaduras de marinado.",
+      "badge": "Precisión Instantánea",
+      "bestFor": "Controlar el punto exacto de 74 °C (165 °F) sin perder jugos",
+      "cons": [
+        "No es sonda fija para dejar dentro de la barbacoa con tapa cerrada.",
+        "Requiere lavado manual rápido bajo el grifo; no admite lavavajillas."
+      ],
+      "dimensionsOrWeight": "16 x 4 x 2 cm plegado · 115 g",
+      "fuelOrPower": "1 pila AAA incluida con autoapagado de 90 segundos",
+      "keySpecs": [
+        "Lectura en 2-3 s (-50 °C a 300 °C)",
+        "Precisión de ±0,5 °C (±0,9 °F)",
+        "Resistencia al agua IP65 y pantalla rotatoria 180°"
+      ],
+      "material": "Sonda plegable de acero inoxidable 304 (11 cm) y carcasa ABS",
+      "name": "ThermoPro TP19H",
+      "priceRange": "20 € - 28 € / $18 - $26 USD",
+      "pros": [
+        "Punta ultrafina que mide el centro sin desgarrar la fibra ni soltar jugos.",
+        "Imán trasero y bloqueo de lectura para apartar la mano del calor de la brasa."
+      ],
+      "queryES": "ThermoPro TP19H",
+      "queryUS": "ThermoPro TP19H"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Preparación del filete y marinado peruano sin quemar el exterior",
+      "paragraphs": [
+        "El contramuslo o pierna deshuesada supera a la pechuga en la parrilla porque contiene entre un 8 % y 10 % de grasa intramuscular y colágeno que lubrica la fibra al fundirse. Para esta guía de pollo a la parrilla jugoso, selecciona filetes de 160 a 200 gramos y abre ligeramente el lomo más grueso con cuchillo hasta igualar un espesor de 1,8 a 2 centímetros.",
+        "Prepara un marinado breve de 90 minutos a 2 horas con pasta de ají panca, sillao, ajo molido, comino, aceite vegetal y sal al 1,5 % del peso de la carne. Evita añadir miel, azúcar o exceso de zumo de limón al adobo inicial: los azúcares carbonizan por encima de 175 °C (347 °F) y la acidez prolongada endurece la proteína superficial."
+      ]
+    },
+    {
+      "bullets": [
+        "Seca ligeramente el exceso de marinado líquido antes de tocar la rejilla para evitar cocción al vapor.",
+        "Arranca con la piel hacia la brasa 3 minutos sin moverla hasta que suelte de forma natural.",
+        "Usa pinzas en lugar de tenedor para voltear sin perforar la superficie ni perder jugos.",
+        "Traslada a fuego indirecto en cuanto los bordes blanqueen y cierra la tapa del asador."
+      ],
+      "heading": "Manejo de dos zonas: carbón vegetal y barbacoa de gas",
+      "paragraphs": [
+        "Uno de los mejores trucos de parrilla para pollo a la parrilla jugoso es dividir la superficie en zona de sellado fuerte (205-220 °C / 400-430 °F) y zona de cocción indirecta (165-175 °C / 330-350 °F). Si trabajas con brasa tradicional, usa un buen carbón vegetal de madera dura en un costado de la cuba y deja el otro libre para modular el calor sin llamaradas.",
+        "En barbacoa de gas, una configuración como la Weber Spirit E-325s facilita ese control gracias a sus quemadores independientes en acero inoxidable y rejillas de hierro colado porcelanizado. Mantén dos quemadores a potencia media-alta para marcar las vetas de Maillard y un quemador al mínimo o apagado para completar el interior con la tapa cerrada y temperatura estable."
+      ]
+    },
+    {
+      "callout": {
+        "label": "Regla térmica",
+        "text": "Inserta la sonda lateralmente en paralelo a la rejilla hasta el centro de la zona más gruesa, sin tocar metal caliente ni hueso."
+      },
+      "heading": "Por qué 74 °C (165 °F) es la frontera exacta de jugosidad",
+      "paragraphs": [
+        "Las aves requieren alcanzar 74 °C (165 °F) en el punto más grueso para garantizar inocuidad alimentaria, pero pasar de 82 °C (180 °F) contrae las fibras y expulsa agua. Aunque la pierna tolera mejor el calor que la pechuga, medir la temperatura con sonda digital marca la diferencia entre un bocado elástico y una textura tierna y sedosa.",
+        "Entre estos consejos para pollo a la parrilla jugoso, el ajuste por calor residual es decisivo. Si el filete conserva la piel y supera los 2 cm de grosor, retíralo a 71-72 °C (160-162 °F) en el centro geométrico: durante los 5 minutos de reposo la temperatura ascenderá hasta los 74 °C reglamentarios sin resecar los bordes."
+      ]
+    },
+    {
+      "heading": "Reposo, corte y armonía en la cocina peruana al fuego",
+      "paragraphs": [
+        "Al retirar las piezas del asador, colócalas 5 minutos sobre una rejilla elevada o tabla tibia sin cubrirlas herméticamente con papel aluminio. Tapar por completo atrapa el vapor y ablanda la piel crocante lograda en la brasa. Pasado ese tiempo, los jugos internos se redistribuyen y puedes filetear al bies en tiras de 1,5 cm manteniendo la humedad.",
+        "Este mismo control de brasa limpia y reposo articula un menú completo de cocina peruana al fuego. Puedes servir la pierna marinada con ají panca junto a un pulpo a la parrilla tierno de cocción rápida, acompañar con lomo saltado flambeado al wok de fuego vivo o reservar el fuego suave de tus brasas para un costillar Angus en cocción lenta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Un filete deshuesado de 180 gramos y 2 centímetros de grosor tarda entre 9 y 12 minutos en total: 3 minutos por cara a fuego directo a 210 °C (410 °F) y 3 a 6 minutos en zona indirecta con tapa cerrada hasta marcar 74 °C (165 °F).",
+      "question": "¿Cuánto tiempo tarda un filete de pierna de pollo en la parrilla?"
+    },
+    {
+      "answer": "Con piel ofrece mayor protección frente al calor directo y aporta una capa crujiente al fundir la grasa subcutánea. Si prefieres el filete sin piel para absorber más marinado de ají panca, reduce el sellado directo a 2 minutos por lado y termina en calor indirecto.",
+      "question": "¿Es mejor asar el filete de pierna con piel o sin piel?"
+    },
+    {
+      "answer": "El tono rosado en pierna o muslo bien cocido suele deberse a la mioglobina y pigmentos de la médula en aves jóvenes, no a carne cruda. Si la sonda calibrada marca 74 °C (165 °F) en el centro más profundo y el jugo sale claro, es seguro comerlo.",
+      "question": "¿Por qué sale rojo cerca del hueso o zona gruesa aunque marque 74 °C?"
+    }
+  ],
+  "relatedSlugs": [
+    "costillar-angus-salsa-de-seco-coccion-lenta",
+    "lomo-saltado-flambeado-secreto-wok",
+    "pulpo-a-la-parrilla-tierno-sin-quedar-duro",
+    "mejor-carbon-vegetal-para-parrilla"
+  ]
+}

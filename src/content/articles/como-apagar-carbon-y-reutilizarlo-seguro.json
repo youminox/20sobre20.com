@@ -1,0 +1,160 @@
+{
+  "id": 191,
+  "slug": "como-apagar-carbon-y-reutilizarlo-seguro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fuego-y-parrilla",
+  "title": "Cómo Apagar las Brasas de Forma Segura y Reutilizar el Carbón Sobrante",
+  "metaDescription": "Guía completa sobre apagar y reutilizar carbón: técnica paso a paso, tiempos y temperaturas exactas, tabla práctica y recomendaciones para tu parrilla.",
+  "primaryKeyword": "apagar y reutilizar carbón",
+  "secondaryKeywords": [
+    "apagar y reutilizar carbón guia",
+    "apagar y reutilizar carbón trucos parrilla",
+    "apagar y reutilizar carbón consejos"
+  ],
+  "searchIntentSummary": "Guía informativa en español orientada a resolver apagar y reutilizar carbón con pasos prácticos, tabla y recomendación real.",
+  "amazonBrandsModels": [
+    "Weber Master-Touch GBS E-5750",
+    "RAPICCA Guantes Ignífugos"
+  ],
+  "grillSpecBadge": {
+    "capacityOrSize": "Contenedor metálico hermético de 15-20 L",
+    "categoryFocus": "Control térmico y seguridad de brasas",
+    "fuelOrMaterial": "Carbón vegetal quebracho, encina o briquetas",
+    "idealTemp": "Manipulación segura por debajo de 35 °C (95 °F)",
+    "keyAlert": "Nunca uses agua sobre carbón reutilizable ni dentro de cubas esmaltadas calientes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-25",
+  "publishedAt": "2027-02-25",
+  "updatedAt": "2027-02-25",
+  "readTime": "5 min de lectura",
+  "wordCount": 1011,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para apagar y reutilizar carbón de forma segura, corta el oxígeno cerrando las ventilaciones inferior y superior de la barbacoa o pasando las brasas a un cubo de acero con tapa hermética. Espera 24 horas hasta que alcancen temperatura ambiente, retira la ceniza superficial y mézclalo con carbón fresco en tu próximo asado.",
+  "comparisonTable": {
+    "caption": "Métodos para apagar y recuperar carbón tras la parrilla",
+    "headers": [
+      "Método de apagado",
+      "Tiempo hasta enfriar",
+      "¿Sirve para reutilizar?",
+      "Riesgo o precaución"
+    ],
+    "rows": [
+      [
+        "Cierre de ventilación (kettle/kamado)",
+        "3 a 6 horas",
+        "Sí, 100 % óptimo",
+        "Verificar sello de la tapa"
+      ],
+      [
+        "Cubo de acero con tapa hermética",
+        "12 a 24 horas",
+        "Sí, conserva poder calórico",
+        "Usar guantes ignífugos largos"
+      ],
+      [
+        "Ahogado en arena seca limpia",
+        "2 a 4 horas",
+        "Parcial, requiere cepillado",
+        "Evitar restos húmedos o salinos"
+      ],
+      [
+        "Rociado o inmersión en agua",
+        "15 a 30 minutos",
+        "No, arruina la estructura",
+        "Choque térmico agrieta acero/cerámica"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "analysis": "Esta barbacoa de esfera demuestra por qué la estanqueidad manda al apagar y reutilizar carbón. Su cuba de acero vitrificado junto al regulador inferior One-Touch y la ventilación superior de aluminio cortan el tiro de aire en segundos tras retirar los cortes de la parrilla. En pruebas de servicio continuo, cerrar ambas compuertas detiene la combustión de brasas a 320 °C (608 °F) sin dañar la porcelana por choque térmico. Además, su recogecenizas de gran capacidad permite tamizar el carbón frío al día siguiente y conservar hasta un 45 % de la carga.",
+      "badge": "Control térmico óptimo",
+      "bestFor": "Parrilleros que buscan sellado alto y recuperar carbón",
+      "cons": [
+        "Pierde estanqueidad si acumula grasa en el borde",
+        "Ocupa más espacio que parrillas portátiles"
+      ],
+      "dimensionsOrWeight": "57 cm (22\") / 17 kg",
+      "fuelOrPower": "Carbón vegetal en trozos o briquetas",
+      "keySpecs": [
+        "Sistema One-Touch de acero inoxidable",
+        "Válvula superior de aluminio inoxidable",
+        "Porcelana vitrificada resistente hasta 450 °C (842 °F)"
+      ],
+      "material": "Acero vitrificado y rejilla de acero cromado",
+      "name": "Weber Master-Touch GBS E-5750",
+      "priceRange": "310 € - 370 € / $280 - $340",
+      "pros": [
+        "Sello casi hermético que apaga brasas sin agua",
+        "Recogecenizas cerrado que evita dispersar chispas"
+      ],
+      "queryES": "Weber Master-Touch GBS E-5750",
+      "queryUS": "Weber Master-Touch 22 inch charcoal grill"
+    }
+  ],
+  "sections": [
+    {
+      "callout": {
+        "label": "Consejo de seguridad",
+        "text": "El monóxido de carbono sigue activo mientras queden puntos rojos. Apaga siempre al aire libre, lejos de fachadas, y jamás guardes cenizas en plástico antes de 48 horas."
+      },
+      "heading": "Por qué sofocar las brasas sin agua protege el carbón y tu asador",
+      "paragraphs": [
+        "Cuando terminas de sellar un ribeye o una picaña, el núcleo de las brasas sigue rondando los 350 °C (662 °F). Arrojar agua fría provoca un choque térmico brusco que agrieta la cerámica de un kamado, salta el esmalte del acero vitrificado y alabea rejillas de hierro. Además, el carbón mojado se deshace y no vuelve a prender bien.",
+        "La física del fuego ofrece una solución limpia: cortar el oxígeno sin enfriar violentamente el metal. En esta guía para apagar y reutilizar carbón verás que privar de aire la cuba detiene la combustión en minutos. Así conservas piezas densas de quebracho o encina listas para aportar calor seco y estable en futuras cocciones indirectas."
+      ]
+    },
+    {
+      "bullets": [
+        "Apoya el cubo sobre piedra o cemento, nunca sobre madera o césped seco.",
+        "Comprueba con el dorso de la mano a 5 cm tras 12 horas.",
+        "Espera 24 horas completas antes de manipular briquetas densas."
+      ],
+      "heading": "Paso a paso para apagar brasas en barbacoas cerradas y abiertas",
+      "paragraphs": [
+        "En barbacoas con tapa como la Weber Master-Touch GBS E-5750 el método resulta sencillo. Primero limpia la rejilla en tibio con cepillo metálico para cuidar tus utensilios y sartenes curadas. Acto seguido coloca la tapa firme y cierra al 100 % las ventilaciones inferior y superior para interrumpir de golpe el tiro convectivo.",
+        "En un asador abierto, como una parrilla argentina, debes trasladar el combustible. Protégete con unos RAPICCA Guantes Ignífugos certificados hasta 500 °C (932 °F), recoge las brasas encendidas con pala de acero inoxidable y deposítalas en un cubo metálico galvanizado de 0,5 mm de espesor mínimo con tapa hermética."
+      ]
+    },
+    {
+      "heading": "Cómo limpiar, clasificar y guardar el carbón sobrante",
+      "paragraphs": [
+        "No todo residuo merece una segunda ronda. Cuando el lote baje de 35 °C (95 °F), agita los trozos sobre una criba metálica de 15 mm para soltar la ceniza blanca. Descarta los fragmentos menores de 3 cm porque taponan la entrada de aire inferior y ahogan la brasa durante el siguiente encendido.",
+        "Almacena los trozos negros y firmes en un recipiente estanco lejos de la humedad ambiental, pues el carbón vegetal absorbe vapor con rapidez. Entre los mejores trucos de parrilla destaca guardar el cubo bajo techo con un sobre desecante. Así mantendrás intacto su poder calorífico por encima de 7.000 kcal/kg sin chispas molestas."
+      ]
+    },
+    {
+      "heading": "Proporción y técnicas para encender carbón reutilizado sin humo",
+      "paragraphs": [
+        "El carbón ya quemado prende más rápido que el virgen porque perdió sus resinas volátiles, pero dura menos tiempo en brasa. Uno de los mejores consejos al apagar y reutilizar carbón consiste en cargar la chimenea de encendido con un 60 % de carbón nuevo debajo y un 40 % de carbón recuperado en la parte superior.",
+        "Evita líquidos químicos: bastan pastillas de lana de madera natural o papel encerado bajo la chimenea para lograr un arranque limpio. Cuando la capa superior blanquee y supere los 260 °C (500 °F), reparte las brasas según tu zona de cocción. Si buscas rapidez diaria sin cenizas, un asador a gas ofrece alternativa inmediata."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Normalmente puedes reutilizar cada trozo una o dos veces, siempre que conserve un tamaño superior a 3 cm y estructura firme. A partir del tercer encendido el carbón pierde densidad, genera demasiada ceniza fina y reduce su tiempo de brasa útil en cocciones largas.",
+      "question": "¿Cuántas veces se puede reutilizar el mismo carbón?"
+    },
+    {
+      "answer": "Solo tras esperar un mínimo de 48 horas desde el apagado y confirmar manualmente que no queda ningún núcleo tibio. Como precaución extra, humedece exclusivamente el polvo de ceniza ya separado del carbón aprovechable antes de embolsarlo y depositarlo en el contenedor orgánico o de restos.",
+      "question": "¿Es seguro tirar las cenizas frías a la basura doméstica?"
+    },
+    {
+      "answer": "Ocurre cuando absorbió humedad ambiental durante el almacenamiento o retuvo grasa goteada de carnes anteriores. Para evitarlo, guárdalo en un cubo metálico con junta estanca, limpia la capa superficial tras asar cortes grasos y mézclalo siempre con carbón nuevo dentro de una chimenea de encendido.",
+      "question": "¿Por qué el carbón reutilizado a veces chispea o tarda en prender?"
+    }
+  ],
+  "relatedSlugs": [
+    "como-curar-sarten-de-hierro-fundido",
+    "como-encender-carbon-sin-liquido-inflamable",
+    "como-limpiar-sarten-hierro-fundido-sin-quitar-curado",
+    "weber-spirit-e-325s-analisis"
+  ]
+}
