@@ -12,11 +12,11 @@ import {
 } from "@/lib/amazon";
 
 const NAV_LINKS = [
-  { href: "/", label: "Inicio" },
-  { href: "/carta/", label: "La Carta" },
-  { href: "/#historia", label: "Ganadería" },
-  { href: "/#ubicacion", label: "Ubicación" },
-  { href: "/guias/", label: "Guías Parrilleras" },
+  { href: "/", label: "Inicio", mobileLabel: "Inicio" },
+  { href: "/carta/", label: "La Carta", mobileLabel: "La Carta" },
+  { href: "/#historia", label: "Ganadería", mobileLabel: "Ganadería" },
+  { href: "/#ubicacion", label: "Ubicación", mobileLabel: "Ubicación" },
+  { href: "/guias/", label: "Guías", mobileLabel: "Guías Parrilleras" },
 ];
 
 export default function Header() {
@@ -46,18 +46,15 @@ export default function Header() {
           : "border-b border-[#f6ecdc]/14 bg-[#281810]/85 backdrop-blur-sm"
       }`}
     >
-      <div className="wrap flex h-[74px] items-center justify-between gap-4">
-        <Link href="/" className="flex items-center gap-3 shrink-0" aria-label="20sobre20 Inicio">
-          <img
-            src="/media/pe-logo-marca.webp"
-            alt="veinte sobre veinte"
-            width={154}
-            height={36}
-            className="h-7 w-auto sm:h-8 object-contain"
-          />
-        </Link>
+      <div className="wrap flex h-[78px] sm:h-[84px] items-center justify-between gap-3 xl:grid xl:grid-cols-[1fr_auto_1fr] xl:items-center xl:gap-6">
+        {/* Mobile/Tablet left spacer matching the 40x40 hamburger button so the logo stays dead-center */}
+        <div aria-hidden="true" className="h-10 w-10 shrink-0 xl:hidden" />
 
-        <nav aria-label="Navegación principal" className="hidden lg:flex items-center gap-7">
+        {/* Desktop Left Navigation */}
+        <nav
+          aria-label="Navegación principal"
+          className="hidden xl:flex items-center gap-5 2xl:gap-6 justify-self-start"
+        >
           {NAV_LINKS.map((item) => {
             const active =
               item.href === "/"
@@ -67,7 +64,7 @@ export default function Header() {
               <Link
                 key={item.href}
                 href={item.href}
-                className={`relative font-caps text-[12px] font-semibold uppercase tracking-[0.15em] transition-colors ${
+                className={`relative whitespace-nowrap font-caps text-[11.5px] font-semibold uppercase tracking-[0.14em] transition-colors ${
                   active ? "text-[#efe3cf]" : "text-[#efe3cf]/75 hover:text-[#efe3cf]"
                 }`}
               >
@@ -80,12 +77,28 @@ export default function Header() {
           })}
         </nav>
 
-        <div className="hidden sm:flex items-center gap-2.5">
+        {/* Centered & Enlarged Brand Logo across Mobile, Tablet & Desktop */}
+        <Link
+          href="/"
+          className="flex items-center justify-center shrink-0 xl:justify-self-center"
+          aria-label="20sobre20 Inicio"
+        >
+          <img
+            src="/media/pe-logo-marca.webp"
+            alt="veinte sobre veinte"
+            width={220}
+            height={45}
+            className="h-[38px] min-[390px]:h-10 sm:h-11 w-auto max-w-[56vw] object-contain"
+          />
+        </Link>
+
+        {/* Desktop Right Actions */}
+        <div className="hidden xl:flex items-center justify-end gap-2.5 justify-self-end">
           <button
             type="button"
             onClick={toggleRegion}
             title="Cambiar tienda de Amazon (España / USA-Latam)"
-            className="rounded-full border border-[#efe3cf]/20 px-2.5 py-1.5 font-mono text-[10px] font-bold text-[#efe3cf]/80 hover:border-[#b9803a] hover:text-[#efe3cf] transition-colors"
+            className="rounded-full border border-[#efe3cf]/20 px-2.5 py-1.5 font-mono text-[10px] font-bold text-[#efe3cf]/80 hover:border-[#b9803a] hover:text-[#efe3cf] transition-colors cursor-pointer"
           >
             {region === "ES" ? "🇪🇸 ES" : "🌎 US/PE"}
           </button>
@@ -93,7 +106,7 @@ export default function Header() {
           <button
             type="button"
             onClick={() => openChat()}
-            className="inline-flex items-center gap-1.5 rounded-full border border-[#b9803a]/60 bg-[#b9803a]/15 px-3.5 py-2 text-xs font-semibold text-[#efe3cf] hover:bg-[#b9803a]/28 transition-colors cursor-pointer"
+            className="inline-flex items-center gap-1.5 whitespace-nowrap rounded-full border border-[#b9803a]/60 bg-[#b9803a]/15 px-3.5 py-2 text-xs font-semibold text-[#efe3cf] hover:bg-[#b9803a]/28 transition-colors cursor-pointer"
           >
             <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
             Parrillero IA
@@ -103,24 +116,25 @@ export default function Header() {
             href={RESTAURANT.whatsappReserveUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 rounded-full bg-[#efe3cf] px-4 py-2 font-editorial text-xs font-semibold text-[#16120f] hover:bg-white transition-colors"
+            className="inline-flex items-center gap-1.5 whitespace-nowrap rounded-full bg-[#efe3cf] px-4 py-2 font-editorial text-xs font-semibold text-[#16120f] hover:bg-white transition-colors"
           >
             Reservar mesa
           </a>
         </div>
 
+        {/* Mobile/Tablet Hamburger Button */}
         <button
           type="button"
           onClick={() => setMenuOpen((v) => !v)}
           aria-label="Abrir menú"
-          className="lg:hidden inline-flex h-10 w-10 items-center justify-center rounded-full border border-[#efe3cf]/25 text-[#efe3cf]"
+          className="xl:hidden inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-[#efe3cf]/25 text-[#efe3cf] cursor-pointer"
         >
           {menuOpen ? "✕" : "☰"}
         </button>
       </div>
 
       {menuOpen && (
-        <div className="lg:hidden border-t border-[#f6ecdc]/15 bg-[#26170f] px-5 py-5 space-y-3">
+        <div className="xl:hidden border-t border-[#f6ecdc]/15 bg-[#26170f] px-5 py-5 space-y-3">
           {NAV_LINKS.map((item) => (
             <Link
               key={item.href}
@@ -128,10 +142,18 @@ export default function Header() {
               onClick={() => setMenuOpen(false)}
               className="block py-1.5 font-caps text-xs font-semibold uppercase tracking-[0.14em] text-[#efe3cf]/90"
             >
-              {item.label}
+              {item.mobileLabel}
             </Link>
           ))}
           <div className="pt-3 border-t border-[#efe3cf]/10 flex flex-wrap gap-2">
+            <button
+              type="button"
+              onClick={toggleRegion}
+              title="Cambiar tienda de Amazon (España / USA-Latam)"
+              className="rounded-full border border-[#efe3cf]/25 px-3.5 py-2.5 font-mono text-[11px] font-bold text-[#efe3cf]"
+            >
+              {region === "ES" ? "🇪🇸 Amazon ES" : "🌎 Amazon US/PE"}
+            </button>
             <button
               type="button"
               onClick={() => {
