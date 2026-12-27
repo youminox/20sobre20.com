@@ -1,0 +1,161 @@
+{
+  "id": 46,
+  "slug": "por-que-reposar-la-carne-despues-de-asar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "punto-coccion-tecnicas",
+  "title": "Por Qué y Cuántos Minutos Reposar la Carne Antes de Cortarla",
+  "metaDescription": "Guía completa sobre reposar carne después de asar: técnica paso a paso, tiempos y temperaturas exactas, tabla práctica y recomendaciones para tu parrilla.",
+  "primaryKeyword": "reposar carne después de asar",
+  "secondaryKeywords": [
+    "reposar carne después de asar guia",
+    "reposar carne después de asar trucos parrilla",
+    "reposar carne después de asar consejos"
+  ],
+  "searchIntentSummary": "Guía informativa en español orientada a resolver reposar carne después de asar con pasos prácticos, tabla y recomendación real.",
+  "amazonBrandsModels": [
+    "John Boos Maple R03",
+    "ThermoPro TP19H"
+  ],
+  "grillSpecBadge": {
+    "capacityOrSize": "5–45 minutos según grosor",
+    "categoryFocus": "Reposo y retención de jugos",
+    "fuelOrMaterial": "Parrilla, barbacoa o asador",
+    "idealTemp": "Retirar 3–4 °C (5–7 °F) antes del punto",
+    "keyAlert": "Nunca envuelvas cortes individuales en aluminio hermético"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1056,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Reposar la carne después de asar toma entre 5 y 15 minutos en cortes individuales y hasta 30 minutos en piezas enteras. Este descanso permite que el gradiente térmico se equilibre, la temperatura interna suba 3–4 °C (5–7 °F) por calor residual y los jugos vuelvan a distribuirse antes del corte.",
+  "comparisonTable": {
+    "caption": "Guía de tiempos de reposo y calor residual según corte y grosor",
+    "headers": [
+      "Corte de res",
+      "Grosor o peso",
+      "Reposo ideal",
+      "Calor residual"
+    ],
+    "rows": [
+      [
+        "Entraña o bife angosto fino",
+        "2–2,5 cm (0,8–1 in)",
+        "5–7 minutos",
+        "+2 °C (+3–4 °F)"
+      ],
+      [
+        "Ribeye, picaña o bife ancho",
+        "4–5 cm (1,5–2 in)",
+        "8–12 minutos",
+        "+3–4 °C (+5–7 °F)"
+      ],
+      [
+        "Chuletón o tomahawk grueso",
+        "5,5–7 cm / 1,2 kg",
+        "12–15 minutos",
+        "+4–5 °C (+7–9 °F)"
+      ],
+      [
+        "Costillar o brisket entero",
+        "3–5 kg (6,5–11 lb)",
+        "25–45 minutos",
+        "+5–7 °C (+9–12 °F)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "analysis": "Para calcular con exactitud cuándo retirar un corte y empezar a reposar la carne después de asar, confiar en el tacto falla ante distintos niveles de marmoleo y maduración. El ThermoPro TP19H resuelve ese margen de error leyendo el núcleo en apenas dos o tres segundos gracias a su punta cónica fina de acero inoxidable 304. Su bloqueo de pantalla permite retirar la mano rápido de la parrilla caliente y comprobar si faltan esos 3–4 °C que completará el calor residual. Es resistente al agua IP65, magnético para tenerlo en la barbacoa y muy fiable.",
+      "badge": "Precisión antes del reposo",
+      "bestFor": "Controlar el núcleo térmico antes de retirar del fuego",
+      "cons": [
+        "No queda fijo dentro del asador cerrado",
+        "Conviene calibrar anualmente en baño de hielo"
+      ],
+      "dimensionsOrWeight": "Sonda 11 cm (4,3 in), 140 g",
+      "fuelOrPower": "1 pila AAA con autoapagado",
+      "keySpecs": [
+        "Lectura en 2–3 s, precisión ±0,5 °C (±0,9 °F)",
+        "Rango -50 °C a 300 °C (-58 °F a 572 °F)",
+        "Impermeable IP65 con pantalla rotatoria de 180°"
+      ],
+      "material": "Cuerpo ABS con goma y sonda acero inoxidable 304",
+      "name": "ThermoPro TP19H Termómetro Digital",
+      "priceRange": "25 € – 32 € / $20 – $28",
+      "pros": [
+        "Punta fina que mide sin perder jugos",
+        "Bloqueo Lock para leer fuera de la brasa"
+      ],
+      "queryES": "ThermoPro TP19H",
+      "queryUS": "ThermoPro TP19H"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué reposar la carne después de asar transforma la jugosidad",
+      "paragraphs": [
+        "Al asar en parrilla o barbacoa a 230–260 °C (450–500 °F), las fibras musculares exteriores se contraen con fuerza y empujan el agua y la mioglobina hacia el centro más frío. En cortes Angus o Hereford con maduración seca de 21 días, la concentración de sabor es alta; cortarlos recién salidos del fuego libera esa presión y vacía el jugo.",
+        "Durante el descanso fuera del asador, el gradiente térmico entre la costra y el núcleo comienza a equilibrarse. Conforme baja la temperatura superficial, las proteínas miofibrilares se relajan, los jugos aumentan ligeramente su viscosidad y la grasa intramuscular se estabiliza. Esa redistribución capilar mantiene la humedad retenida dentro del músculo al momento de trinchar."
+      ]
+    },
+    {
+      "callout": {
+        "label": "Regla de steakhouse",
+        "text": "En un ribeye de 4,5 cm buscando punto medio-rojo a 54 °C (130 °F), retira del asador a 50 °C (122 °F). La inercia térmica completará el punto en 10 minutos."
+      },
+      "heading": "Cuántos minutos reposar según grosor y calor residual",
+      "paragraphs": [
+        "El tiempo óptimo para reposar carne después de asar depende del grosor y la masa térmica, nunca de una cifra fija. Una entraña fina de 2 cm equilibra su temperatura en 5 minutos, mientras que un chuletón de 5 cm con hueso requiere de 12 a 15 minutos apoyado en una tabla de temperaturas internas.",
+        "El calor residual (carryover cooking) sigue cocinando el interior tras apartar la pieza de la brasa. La técnica empleada también modifica esta guía: el sellado directo clásico genera una diferencia térmica agresiva que exige descanso completo, mientras que el sellado inverso o reverse sear calienta parejo y reduce el reposo a apenas 3–5 minutos."
+      ]
+    },
+    {
+      "bullets": [
+        "Prioriza rejilla elevada o tabla de madera densa para evitar que el fondo hierva en su líquido.",
+        "Reposa en un rincón templado (22–28 °C), protegido de corrientes de aire frío.",
+        "Reserva el papel carnicero envolvente solo para piezas grandes de ahumado como brisket o costillar.",
+        "Añade sal en escamas al trinchar si prefieres salar después de sellar."
+      ],
+      "heading": "Dónde y cómo reposar sin ablandar la costra",
+      "paragraphs": [
+        "La superficie de descanso define si conservas una reacción de Maillard crujiente o la reblandeces. Apoyar un corte caliente sobre cerámica fría condensa vapor debajo y encharca la corteza inferior. Resulta mucho más efectivo emplear una rejilla de acero inoxidable sobre bandeja o una tabla de arce macizo como la John Boos Maple R03 con canal perimetral.",
+        "Evita envolver cortes individuales herméticamente en papel aluminio, pues creas una cámara de vapor que arruina el sellado en cuatro minutos y dispara la cocción residual. Si sopla viento frío por debajo de 15 °C (59 °F) junto a la barbacoa, coloca una hoja suelta por encima sin cerrar los bordes para dejar salir humedad."
+      ]
+    },
+    {
+      "heading": "Consejos y trucos de parrilla antes de cortar",
+      "paragraphs": [
+        "Estos consejos de reposo rinden al máximo cuando mides el núcleo antes de retirar la carne. Si dudas entre salar antes o después, el salado previo ayuda a retener humedad interna, mientras que el descanso final impide perderla al trinchar. Emplea un cuchillo bien afilado de 25 cm y corta siempre perpendicular a la fibra muscular.",
+        "Nunca descartes el líquido reunido en la tabla tras aplicar estos trucos de parrilla: es un concentrado de grasa fundida, mioglobina y aromas tostados. Viértelo sobre las láminas recién cortadas justo antes de servir. Si la costra perdió algo de calor tras un descanso largo, un toque de 15 segundos sobre brasa viva devuelve el crujiente."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Un corte grueso de 4 cm o más conserva más de 52 °C (125 °F) en el centro durante 15 minutos gracias a su inercia térmica. Si el exterior pierde algo de calor en climas fríos, basta un baño con su jugo tibio o servir sobre platos precalentados.",
+      "question": "¿La carne se enfría si la dejo reposar 10 o 15 minutos?"
+    },
+    {
+      "answer": "Con el método de sellado inverso el núcleo y los bordes llegan casi a la misma temperatura durante la fase lenta, por lo que apenas hay gradiente térmico. Un descanso breve de 3 a 5 minutos mientras preparas la tabla basta para estabilizar los jugos sin enfriar la costra.",
+      "question": "¿Es necesario reposar la carne si la cociné con sellado inverso?"
+    },
+    {
+      "answer": "No conviene envolver cortes individuales de forma hermética porque el vapor atrapado ablanda la costra tostada y eleva demasiado el calor residual. En días ventosos o con piezas grandes de asador, coloca una hoja suelta por encima sin sellar los costados para proteger del aire frío.",
+      "question": "¿Debo tapar el corte con papel aluminio durante el descanso?"
+    }
+  ],
+  "relatedSlugs": [
+    "cuando-salar-la-carne-antes-o-despues",
+    "que-es-el-reverse-sear-sellado-inverso",
+    "tabla-temperaturas-internas-carne-res",
+    "mejores-tablas-de-cortar-madera-carne"
+  ]
+}

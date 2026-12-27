@@ -1,0 +1,161 @@
+{
+  "id": 38,
+  "slug": "mantequilla-compuesta-ajo-asado-hierbas-bife",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "salsas-guarniciones",
+  "title": "Mantequilla Compuesta de Ajo Asado y Romero para Terminar Bifes",
+  "metaDescription": "Guía completa sobre mantequilla compuesta para bife: técnica paso a paso, tiempos y temperaturas exactas, tabla práctica y recomendaciones para tu parrilla.",
+  "primaryKeyword": "mantequilla compuesta para bife",
+  "secondaryKeywords": [
+    "mantequilla compuesta para bife guia",
+    "mantequilla compuesta para bife trucos parrilla",
+    "mantequilla compuesta para bife consejos"
+  ],
+  "searchIntentSummary": "Guía informativa en español orientada a resolver mantequilla compuesta para bife con pasos prácticos, tabla y recomendación real.",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Sal Maldon Original"
+  ],
+  "grillSpecBadge": {
+    "capacityOrSize": "200 g por rulo (8 a 10 medallones de 1,5 cm)",
+    "categoryFocus": "Salsas y Acabados de Steakhouse",
+    "fuelOrMaterial": "Mantequilla 82 % MG + Hierro Fundido",
+    "idealTemp": "54 °C - 57 °C (130 °F - 135 °F) en reposo",
+    "keyAlert": "Retira el corte de la parrilla o barbacoa antes de aplicar el medallón para evitar que el suero lácteo se queme."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1184,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mantequilla compuesta para bife se elabora batiendo 200 g de mantequilla europea (82 % de materia grasa) a temperatura ambiente con una cabeza de ajo asada a 190 °C (375 °F), romero fresco picado y escamas de Sal Maldon Original. Se coloca un medallón frío de 20 g sobre el corte durante el reposo.",
+  "comparisonTable": {
+    "caption": "Parámetros técnicos para aplicar mantequilla compuesta según corte y técnica de asador",
+    "headers": [
+      "Corte y Maduración",
+      "Temp. Interna Final",
+      "Medallón Recomendado",
+      "Base Grasa y Sal"
+    ],
+    "rows": [
+      [
+        "Bife angosto Angus (21 días seco)",
+        "54 °C (130 °F)",
+        "1,5 cm / 20 g",
+        "82 % MG + Sal Maldon Original"
+      ],
+      [
+        "Ojo de bife / Ribeye Hereford",
+        "57 °C (135 °F)",
+        "1,0 cm / 15 g",
+        "84 % MG sin sal añadida"
+      ],
+      [
+        "Lomo fino sellado en parrilla",
+        "52 °C (125 °F)",
+        "2,0 cm / 25 g",
+        "82 % MG + ajo confitado"
+      ],
+      [
+        "Baño arrosé en Lodge L10SK3",
+        "175 °C (347 °F) base",
+        "30 g al apagar fuego",
+        "Mitad mantequilla, mitad sebo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "analysis": "En un asador de alta temperatura, la sartén Lodge L10SK3 resuelve dos pasos críticos al preparar mantequilla compuesta para bife: asar los bulbos de ajo directo sobre las brasas y ejecutar el baño térmico o arrosé sin quemar los sólidos lácteos. Sus 4,5 mm de hierro fundido acumulan calor estable a 175 °C (347 °F) al retirar la pieza del fuego directo. Al inclinar sus picos vertedores, la grasa emulsiona con el romero y el jugo del corte, recubriendo cortezas caramelizadas de cortes madurados 21 días sin perder temperatura ni agrietar el sellado exterior.",
+      "badge": "Estándar para Arrosé y Ajo Asado",
+      "bestFor": "Confitar cabezas de ajo sobre brasas y bañar bifes gruesos con mantequilla compuesta",
+      "cons": [
+        "Su peso de 2,42 kg exige usar manopla térmica y el asa auxiliar para inclinarla al bañar el bife.",
+        "Requiere secado inmediato tras el lavado para evitar oxidación superficial."
+      ],
+      "dimensionsOrWeight": "26 cm de diámetro (10,25 pulgadas) / 2,42 kg",
+      "fuelOrPower": "Parrilla de carbón, leña, barbacoa de gas e inducción",
+      "keySpecs": [
+        "Base de 4,5 mm de espesor para calor uniforme",
+        "Soporta hasta 260 °C (500 °F) en brasas directas",
+        "Doble pico vertedor para cucharar mantequilla fundida"
+      ],
+      "material": "Hierro fundido sazonado con aceite vegetal",
+      "name": "Sartén de Hierro Fundido Lodge L10SK3 (26 cm)",
+      "priceRange": "38 - 52 EUR / 25 - 35 USD",
+      "pros": [
+        "Mantiene la inercia térmica ideal para emulsionar mantequilla y jugos sin enfriarse al recibir la carne.",
+        "Apta para ir directo de las rejillas del asador a la mesa sin deformarse ni liberar recubrimientos."
+      ],
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge L10SK3 cast iron skillet 10.25"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Base Láctea y Ajo Asado: Proporciones de Steakhouse",
+      "paragraphs": [
+        "Esta mantequilla compuesta para bife guía parte de una regla de oro en cocina de brasa: elegir mantequilla fermentada sin sal con un 82 % a 84 % de materia grasa. Al contener menos agua que las versiones comerciales estándar, no ablanda la costra Maillard cuando toca un bife de chorizo recién salido de la parrilla o barbacoa, sino que funde en una película brillante y sedosa.",
+        "Para suavizar la alicina picante, corta la parte superior de una cabeza de ajo, rocíala con 10 ml de aceite de oliva, envuélvela en papel aluminio y ásala 40 minutos a 190 °C (375 °F) dentro de una sartén Lodge L10SK3 junto a las brasas. Obtendrás 35 g de pulpa dulce y caramelizada que integra el aroma de humo sin amargar."
+      ]
+    },
+    {
+      "bullets": [
+        "Relación base: 200 g de mantequilla por 35 g de ajo asado y 8 g de romero.",
+        "Temperatura de batido: 18 °C (64 °F) para airear sin separar el suero.",
+        "Toque ácido opcional: 5 ml de jugo de limón o ralladura fina para cortes grasos.",
+        "Conservación: hasta 7 días en refrigeración o 90 días congelada en porciones."
+      ],
+      "heading": "Cómo Emulsionar, Formar el Rulo y Equilibrar la Sal",
+      "paragraphs": [
+        "Bate 200 g de mantequilla pomada a 18 °C (64 °F) hasta blanquearla ligeramente y añade el puré de ajo asado frío junto con 8 g de hojas de romero fresco picadas a cuchillo muy fino. Incorpora 4 g de escamas de Sal Maldon Original trituradas entre los dedos para aportar destellos salinos que realcen la carne sin saturar la emulsión.",
+        "Conviene cuidar la temperatura del ajo antes de mezclarlo: si supera los 25 °C (77 °F), romperá la estructura grasa y el cilindro quedará granuloso. Siguiendo estos consejos sobre mantequilla compuesta para bife, extiende la mezcla sobre film alimentario, enróllala en un cilindro de 3,5 cm de diámetro y refrigera al menos 2 horas a 4 °C (39 °F)."
+      ]
+    },
+    {
+      "callout": {
+        "label": "Regla del Punto de Humo",
+        "text": "La mantequilla entera quema sus proteínas lácteas a partir de 150 °C (302 °F). Si deseas bañar el bife en sartén caliente, baja el fuego o mezcla mitad mantequilla compuesta y mitad grasa de res."
+      },
+      "heading": "Trucos de Parrilla para Aplicar el Medallón en el Reposo",
+      "paragraphs": [
+        "Entre los trucos de mantequilla compuesta para bife en parrilla, el momento de aplicación define el resultado. Retira tu entrecot o bife ancho Angus de 3,5 cm cuando alcance 52 °C (125 °F) internos y llévalo a una tabla tibia. Coloca un medallón frío de 20 g justo al iniciar los 6 minutos de reposo para que descienda hasta 55 °C (131 °F).",
+        "Si trabajas piezas Hereford con 21 días de maduración seca, donde la grasa intramuscular ya es intensa, usa medallones más delgados de 1 cm para no opacar el perfil cárnico. Cuando prefieras una presentación en asador argentino o peruano, evita el fuego vivo y termina con unos cristales de Sal Maldon Original al filetear con buenos cuchillos para carne."
+      ]
+    },
+    {
+      "heading": "Maridajes de Guarnición y Alternativas según el Corte",
+      "paragraphs": [
+        "La versatilidad de esta mantequilla aromatizada se multiplica cuando se aprovechan sus jugos residuales en la tabla. Ese fondo de grasa dorada y romero funciona de maravilla para untar unas papas amarillas fritas crujientes recién escurridas o vegetales asados en la barbacoa, integrando toda la guarnición bajo el mismo perfil tostado del ajo asado y la corteza del bife.",
+        "Sin embargo, no todos los cortes piden el mismo acabado lácteo. Para bifes magros como el lomo fino, la mantequilla compuesta aporta untuosidad insustituible; en cambio, para cortes muy infiltrados como el asado de tira o la entraña, suele rendir mejor alternar con la acidez herbal de un chimichurri argentino auténtico o la frescura cítrica de una salsa criolla peruana."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "No es recomendable para el sellado inicial porque los sólidos lácteos y el romero picado se carbonizan por encima de 150 °C (302 °F), dejando sabor amargo. Sella primero con aceite de alto punto de humo a 230 °C (446 °F) y aplica la mantequilla solo al final o en el reposo.",
+      "question": "¿Se puede cocinar el bife directamente con la mantequilla compuesta desde el inicio?"
+    },
+    {
+      "answer": "El ajo crudo aporta un picor agresivo que domina el sabor de cortes nobles como un Angus madurado 21 días y puede quemarse si haces baño en sartén. Asarlo a 190 °C (375 °F) transforma sus azúcares en notas dulces y avellanadas que complementan la corteza caramelizada.",
+      "question": "¿Cuál es la diferencia entre usar ajo crudo y ajo asado en la mantequilla para bife?"
+    },
+    {
+      "answer": "Calcula un medallón de 15 a 20 g (entre 1 y 1,5 cm de grosor) para un corte de 300 a 400 g. El rulo envuelto en papel sulfurizado y film plástico dura hasta 7 días en nevera a 4 °C (39 °F) o 3 meses en congelador.",
+      "question": "¿Cuánta mantequilla compuesta se necesita por cada bife y cómo se conserva el sobrante?"
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-papas-amarillas-fritas-crujientes",
+    "receta-chimichurri-argentino-autentico",
+    "salsa-criolla-peruana-para-carnes-parrilla",
+    "mejores-cuchillos-para-carne"
+  ]
+}

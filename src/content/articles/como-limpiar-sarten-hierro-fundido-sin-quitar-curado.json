@@ -1,0 +1,161 @@
+{
+  "id": 26,
+  "slug": "como-limpiar-sarten-hierro-fundido-sin-quitar-curado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fuego-y-parrilla",
+  "title": "Cómo Limpiar y Quitar Óxido de una Sartén de Hierro Fundido",
+  "metaDescription": "Guía completa sobre limpiar sartén hierro fundido: técnica paso a paso, tiempos y temperaturas exactas, tabla práctica y recomendaciones para tu parrilla.",
+  "primaryKeyword": "limpiar sartén hierro fundido",
+  "secondaryKeywords": [
+    "limpiar sartén hierro fundido guia",
+    "limpiar sartén hierro fundido trucos parrilla",
+    "limpiar sartén hierro fundido consejos"
+  ],
+  "searchIntentSummary": "Guía informativa en español orientada a resolver limpiar sartén hierro fundido con pasos prácticos, tabla y recomendación real.",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "OXO Good Grips Pinzas"
+  ],
+  "grillSpecBadge": {
+    "capacityOrSize": "Sartenes y planchas de 20 a 38 cm (8\" a 15\")",
+    "categoryFocus": "Mantenimiento y restauración de hierro fundido",
+    "fuelOrMaterial": "Hierro fundido gris (4,5–5 mm) con pátina polimerizada",
+    "idealTemp": "Limpieza a 50–65 °C (120–150 °F) | Re-curado a 230 °C (450 °F)",
+    "keyAlert": "Nunca sumerjas hierro caliente en agua fría: el choque térmico puede fisurar la base."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1124,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para limpiar una sartén de hierro fundido sin quitar el curado, lávala aún tibia (50–65 °C / 120–150 °F) con agua caliente y un cepillo rígido o sal gruesa como abrasivo. Evita el remojo prolongado y el lavavajillas. Sécala al fuego lento 3 minutos y aplica una capa ultrafina de aceite neutro para proteger la pátina polimerizada.",
+  "comparisonTable": {
+    "caption": "Métodos para limpiar sartén de hierro fundido y eliminar óxido según el estado de la pátina",
+    "headers": [
+      "Método",
+      "Uso indicado",
+      "Temperatura",
+      "Impacto en el curado"
+    ],
+    "rows": [
+      [
+        "Agua caliente y cepillo",
+        "Limpieza diaria tras sellar",
+        "55–65 °C (130–150 °F)",
+        "Intacto (conserva la pátina)"
+      ],
+      [
+        "Sal gruesa y aceite neutro",
+        "Costra carbonizada en parrilla",
+        "60–80 °C (140–175 °F)",
+        "Pulido suave (protege capa)"
+      ],
+      [
+        "Malla de acero inoxidable",
+        "Residuos de marinados dulces",
+        "50–60 °C (120–140 °F)",
+        "Mínimo si no hay presión"
+      ],
+      [
+        "Vinagre 50/50 y lana #00",
+        "Óxido rojo superficial",
+        "Ambiente (máx. 30 min)",
+        "Elimina curado (requiere re-curado)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "analysis": "La Lodge L10SK3 de 30,5 cm es el estándar de batalla tanto en cocina de casa como sobre las brasas de una barbacoa o asador. Sus 3,6 kg de hierro fundido almacenan suficiente energía térmica para sellar un corte grueso de lomo alto sin que caiga la temperatura de la base al contacto. Viene pre-curada de fábrica, lo que facilita su limpieza inmediata tras el primer uso con agua tibia y cepillo. Si aparece óxido por humedad o un mal secado en exteriores, su grosor permite lijar, lavar y volver a polimerizar la pátina sin riesgo de deformación.",
+      "badge": "Referencia para Parrilla y Cocina",
+      "bestFor": "Sellado de cortes gruesos en parrilla, barbacoa o asador",
+      "cons": [
+        "Superficie arenosa de fábrica que mejora tras varios usos y curados",
+        "Peso elevado (3,6 kg en vacío) que exige dos manos"
+      ],
+      "dimensionsOrWeight": "30,5 cm diámetro × 5 cm alto | 3,6 kg (8 lb)",
+      "fuelOrPower": "Carbón, leña, gas, pellets, inducción y horno hasta 260 °C+",
+      "keySpecs": [
+        "Paredes de ~4,8 mm para retención térmica constante",
+        "Asa auxiliar frontal para maniobrar 3,6 kg con seguridad",
+        "Compatible con fuego directo sobre rejillas de carbón"
+      ],
+      "material": "Hierro fundido pre-curado con aceite de soja vegetal",
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido (30,5 cm / 12\")",
+      "priceRange": "35–50 € / $29–$40 USD",
+      "pros": [
+        "Soporta limpieza agresiva con sal o malla y acepta re-curado infinito",
+        "Gran inercia térmica ideal para costra Maillard en bife o ribeye"
+      ],
+      "queryES": "Lodge L10SK3 sarten hierro fundido 30 cm",
+      "queryUS": "Lodge L10SK3 12 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "callout": {
+        "label": "Dato clave del curado",
+        "text": "El curado real no es grasa suelta: es aceite polimerizado a más de 200 °C (400 °F) unido químicamente al hierro. Solo los ácidos fuertes, la sosa o la abrasión severa lo eliminan."
+      },
+      "heading": "Limpieza diaria tras cocinar o sellar en parrilla",
+      "paragraphs": [
+        "Esta guía práctica para limpiar una sartén de hierro fundido empieza por el control térmico. Tras retirar la carne o las verduras, espera a que la pieza baje a 55–65 °C (130–150 °F) antes de tocar el agua. A esa temperatura los jugos caramelizados aún ceden sin quemar la mano y evitas el choque térmico que puede agrietar la fundición sobre el fregadero.",
+        "Raspa los restos adheridos con una espátula plana o un estropajo de cota de malla de acero inoxidable 316 bajo el chorro caliente, sin frotar con agresividad. Si quedan residuos grasos de un marinado, una gota mínima de jabón suave sin cítricos no destruye el curado polimerizado, pero el estropajo verde abrasivo y el lavavajillas sí arrancan la capa protectora."
+      ]
+    },
+    {
+      "heading": "Trucos de parrilla con sal gruesa para costra difícil",
+      "paragraphs": [
+        "Entre los mejores trucos de parrilla para limpiar una sartén de hierro fundido destaca el desglasado en seco con sal kosher o sal marina gruesa. Si sellaste cortes madurados sobre carbón encendido sin líquidos inflamables o sobre un asador de pellets con fuego directo, vierte tres cucharadas de sal sobre la base tibia a 70–80 °C (160–175 °F) junto a una cucharadita de aceite.",
+        "Dobla un paño de papel grueso, sujétalo con unas pinzas de parrilla largas como las OXO Good Grips y frota la sal en círculos para proteger tus dedos del calor residual. Los cristales actúan como abrasivo selectivo: desprenden azúcares quemados y restos de proteína sin rayar la pátina. Desecha la sal sucia, enjuaga rápido con agua muy caliente y seca al instante."
+      ]
+    },
+    {
+      "bullets": [
+        "Sumerge en vinagre 50/50 máximo 30 minutos y vigila cada 10.",
+        "Frota con lana de acero #00 hasta ver hierro gris uniforme.",
+        "Neutraliza el ácido lavando con agua fría y bicarbonato sódico.",
+        "Seca de inmediato al fuego y hornea a 230 °C (450 °F) con aceite fino."
+      ],
+      "heading": "Cómo quitar el óxido sin dañar el metal",
+      "paragraphs": [
+        "Cuando una sartén pasa días a la intemperie junto a la barbacoa o se guarda húmeda, aparece óxido naranja por oxidación superficial del hierro. Si la mancha es leve, basta frotar con lana de acero fina #00 o papel de aluminio arrugado y un poco de aceite hasta recuperar el tono gris mate del metal, sin necesidad de decapar toda la pieza.",
+        "Ante corrosión extensa o pátina escamada, aplica un baño corto de vinagre blanco al 5 % diluido a partes iguales con agua a temperatura ambiente. El ácido acético disuelve el óxido en 20 a 30 minutos; no superes ese tiempo para evitar picaduras en el hierro. Tras neutralizar y enjuagar, deberás volver a curar la sartén de hierro fundido desde cero."
+      ]
+    },
+    {
+      "heading": "Consejos de secado, aceite y almacenaje",
+      "paragraphs": [
+        "Los mejores consejos para limpiar una sartén de hierro fundido fallan si omites el secado térmico. Coloca la sartén limpia sobre fuego medio-bajo o en la zona indirecta de la parrilla durante 3 a 5 minutos, hasta superar los 100 °C (212 °F) y evaporar cada rastro de humedad atrapada en los microporos del metal antes de aplicar grasa.",
+        "Con el hierro todavía caliente, unta media cucharadita de aceite de semilla de uva, canola o girasol alto oleico, y retira todo el exceso con un paño seco hasta que parezca mate. Nunca guardes aceite de oliva virgen extra ni grasa líquida acumulada porque se enrancian y vuelven pegajosos. Almacena en sitio ventilado con papel absorbente entre sartenes apiladas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Sí, en dosis mínimas. Los lavavajillas líquidos modernos no contienen lejía cáustica y no disuelven el aceite ya polimerizado. Usa una gota con agua caliente solo cuando cocines salsas densas o pescados, aclara rápido, seca al fuego durante 3 minutos y aplica una microcapa de aceite neutro.",
+      "question": "¿Puedo usar jabón para lavar una sartén de hierro fundido?"
+    },
+    {
+      "answer": "Ocurre por exceso de aceite sin polimerizar o por usar grasas con punto de humo bajo. Si queda película húmeda al guardarla, el aceite se oxida y forma resina pegajosa. Caliéntala a 230 °C (450 °F) durante 45 minutos boca abajo para endurecer esa capa o lávala con sal gruesa.",
+      "question": "¿Por qué la sartén queda pegajosa después de limpiarla y aceitarla?"
+    },
+    {
+      "answer": "Hervir una capa de 1 cm de agua durante 3 a 4 minutos ablanda el carbón adherido sin frotar fuerte. El problema surge si la dejas remojando horas después de apagar el fuego, pues el agua estancada oxida los poros expuestos y levanta escamas del curado.",
+      "question": "¿Qué pasa si hiervo agua en la sartén para despegar restos quemados?"
+    }
+  ],
+  "relatedSlugs": [
+    "como-curar-sarten-de-hierro-fundido",
+    "como-encender-carbon-sin-liquido-inflamable",
+    "fuego-directo-vs-indirecto-dos-zonas",
+    "pit-boss-navigator-850-analisis"
+  ]
+}
