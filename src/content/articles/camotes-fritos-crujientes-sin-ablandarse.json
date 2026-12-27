@@ -1,0 +1,161 @@
+{
+  "id": 120,
+  "slug": "camotes-fritos-crujientes-sin-ablandarse",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "salsas-guarniciones",
+  "title": "Truco para Camotes Fritos Crujientes por Fuera y Dulces por Dentro",
+  "metaDescription": "Guía completa sobre camotes fritos crujientes truco: técnica paso a paso, tiempos y temperaturas exactas, tabla práctica y recomendaciones para tu parrilla.",
+  "primaryKeyword": "camotes fritos crujientes truco",
+  "secondaryKeywords": [
+    "camotes fritos crujientes truco guia",
+    "camotes fritos crujientes truco trucos parrilla",
+    "camotes fritos crujientes truco consejos"
+  ],
+  "searchIntentSummary": "Guía informativa en español orientada a resolver camotes fritos crujientes truco con pasos prácticos, tabla y recomendación real.",
+  "amazonBrandsModels": [
+    "ThermoPro TP19H",
+    "OXO Good Grips Pinzas"
+  ],
+  "grillSpecBadge": {
+    "capacityOrSize": "Bastones uniformes de 8 a 10 mm",
+    "categoryFocus": "Guarnición crujiente de steakhouse y parrilla",
+    "fuelOrMaterial": "Aceite alto oleico + almidón de maíz",
+    "idealTemp": "145 °C (293 °F) / 190 °C (374 °F)",
+    "keyAlert": "Sin sal antes de freír ni amontonar en el cazo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1173,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El truco definitivo para conseguir unos camotes fritos crujientes consiste en cortar bastones uniformes de 8 mm, remojarlos 45 minutos en agua fría para retirar azúcares libres, rebozarlos con una fina película de maicena (15 g por cada 500 g) y aplicar doble fritura: primero a 145 °C (293 °F) y después a 190 °C (374 °F).",
+  "comparisonTable": {
+    "caption": "Parámetros técnicos de fritura según corte y recubrimiento del camote",
+    "headers": [
+      "Corte / Técnica",
+      "1.ª Fritura (Confitado)",
+      "2.ª Fritura (Sellado)",
+      "Resultado en boca"
+    ],
+    "rows": [
+      [
+        "Bastón 8 mm + maicena",
+        "145 °C (293 °F) / 4 min",
+        "190 °C (374 °F) / 90 seg",
+        "Corteza vítrea, centro tierno"
+      ],
+      [
+        "Bastón 12 mm sin maicena",
+        "150 °C (302 °F) / 5 min",
+        "185 °C (365 °F) / 2 min",
+        "Dorado rápido, se ablanda"
+      ],
+      [
+        "Chips 2 mm con mandolina",
+        "No requiere",
+        "165 °C (329 °F) / 2 min",
+        "Crujiente seco tipo snack"
+      ],
+      [
+        "Bastón 8 mm en asador",
+        "145 °C (293 °F) / 4 min",
+        "Plancha hierro 210 °C (410 °F)",
+        "Tostado firme con toque ahumado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "analysis": "En cualquier cocina de steakhouse, calcular la temperatura del aceite a ojo es la causa principal de unos camotes flácidos o quemados. El ThermoPro TP19H resuelve este margen de error gracias a su sonda fina de acero inoxidable 304, que registra variaciones térmicas en apenas 3 segundos hasta 300 °C (572 °F). Su pantalla retroiluminada giratoria facilita la lectura sobre la barbacoa o junto al fogón, evitando que el aceite baje de 175 °C (347 °F) entre tandas. Además, su cuerpo impermeable IP65 soporta limpieza rápida tras controlar aceite o cortes en el asador.",
+      "badge": "Control Térmico Preciso",
+      "bestFor": "Medir aceite caliente y puntos internos de carne en parrilla o asador",
+      "cons": [
+        "No está diseñado para dejarlo sumergido de forma continua en la freidora u horno.",
+        "Puede requerir verificación puntual en agua con hielo tras caídas fuertes."
+      ],
+      "dimensionsOrWeight": "Sonda 11 cm / 135 g aprox.",
+      "fuelOrPower": "Pila AAA incluida (apagado automático)",
+      "keySpecs": [
+        "Lectura en 2-3 segundos (precisión ±0,5 °C)",
+        "Rango de -50 °C a 300 °C (-58 °F a 572 °F)",
+        "Pantalla giratoria 180° y parte trasera magnética"
+      ],
+      "material": "Sonda acero inoxidable 304 y carcasa IP65 impermeable",
+      "name": "ThermoPro TP19H Termómetro Digital de Lectura Instantánea",
+      "priceRange": "18 € – 24 € / $18 – $25 USD",
+      "pros": [
+        "Detecta al instante la caída de temperatura del aceite al sumergir cada tanda.",
+        "Cuerpo resistente a salpicaduras de grasa, útil tanto en fritura como en cortes a la brasa."
+      ],
+      "queryES": "ThermoPro TP19H termometro digital cocina",
+      "queryUS": "ThermoPro TP19H digital meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué el camote se ablanda al freírlo y cómo evitarlo",
+      "paragraphs": [
+        "A diferencia de las papas amarillas fritas tradicionales, el camote —también llamado batata o boniato— contiene menos almidón estructural y una proporción mucho mayor de azúcares simples y agua. Cuando entra en aceite caliente sin preparación previa, esos azúcares caramelizan demasiado rápido por fuera mientras la humedad interna genera vapor, reblandeciendo la superficie apenas unos minutos después de salir del cazo.",
+        "El corte y el lavado inicial resuelven la mitad del problema. Corta bastones parejos de 8 mm de grosor (unos 12 a 15 g por pieza) para unificar la cocción y sumérgelos 45 minutos en agua fría a 10 °C (50 °F). Este remojo arrastra azúcares superficiales sueltos; luego, seca cada bastón con papel absorbente para evitar salpicaduras peligrosas."
+      ]
+    },
+    {
+      "callout": {
+        "label": "Consejo clave de salado",
+        "text": "No sales el camote antes o durante la fritura: la sal atrae humedad por ósmosis y arruina el crujiente. Espolvorea sal en escamas al sacarlo del aceite sobre una rejilla metálica aireada."
+      },
+      "heading": "El truco de la maicena y la doble fritura paso a paso",
+      "paragraphs": [
+        "Con los bastones bien secos, aplica este truco práctico para camotes fritos crujientes: espolvorea 15 g de maicena por cada 500 g de camote y sacude el exceso en un colador de malla fina. Para manipular tandas en aceite o sobre la parrilla sin rasgar la capa de almidón, unas pinzas OXO Good Grips de acero inoxidable 430 con punta de silicona ofrecen agarre firme y seguro.",
+        "Utiliza aceite de girasol alto oleico o cacahuete, cuyo punto de humo supera los 225 °C (437 °F). Realiza una primera fritura a 145 °C (293 °F) durante 4 minutos para cocer el interior sin dorar, deja reposar 15 minutos sobre rejilla y finaliza a 190 °C (374 °F) durante 90 segundos hasta lograr una corteza vítrea y firme."
+      ]
+    },
+    {
+      "bullets": [
+        "No superes 250 g de camote por cada litro de aceite para evitar caídas térmicas.",
+        "Escurre en rejilla de acero inoxidable 304, nunca sobre servilletas que atrapan vapor.",
+        "Verifica con termómetro digital que el aceite recupere 190 °C (374 °F) entre tandas.",
+        "Sirve al instante sin tapar el plato para conservar la película de maicena intacta."
+      ],
+      "heading": "Trucos de parrilla, barbacoa y asador para un servicio impecable",
+      "paragraphs": [
+        "En un asado serio, sincronizar guarnición y carne marca la diferencia. Si preparas cortes Angus o Hereford con 21 días de maduración seca al carbón o en parrillas eléctricas sin humo, ejecuta la primera fritura a 145 °C (293 °F) hasta dos horas antes. Mantén los bastones extendidos en bandeja perforada mientras la carne sella y reposa de 8 a 10 minutos.",
+        "Justo durante el reposo del corte, realiza el golpe térmico final de 90 segundos a 190 °C (374 °F), o termina los camotes en una sartén de hierro fundido precalentada a 210 °C (410 °F) sobre las brasas del asador. Su dulzor natural contrasta de maravilla con un chimichurri argentino auténtico o una mantequilla compuesta de ajo asado y hierbas sobre el bife."
+      ]
+    },
+    {
+      "heading": "Errores técnicos que arruinan la textura de tu guía",
+      "paragraphs": [
+        "El fallo más repetido al seguir cualquier guía de fritura es sobrecargar la olla o la barbacoa. Introducir camote frío en exceso desploma el aceite entre 25 °C y 35 °C en segundos, convirtiendo una fritura seca en un pochado grasiento. Medir la recuperación térmica con sonda antes de cada tanda asegura la misma crocancia del primer al último bastón.",
+        "Otro error frecuente consiste en elegir aceites de bajo punto de humo o mantequilla sin clarificar, que queman los azúcares desde los 175 °C (347 °F) y dejan amargor. Saltarse el enfriamiento intermedio también impide que el vapor superficial escape por completo, haciendo que los camotes pierdan firmeza y queden lánguidos tras tres minutos en la mesa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Sí, aunque el exterior queda algo más seco que en inmersión. Tras remojar y secar los bastones de 8 mm, mézclalos con 15 g de maicena y 15 ml de aceite por cada 500 g. Cocina sin amontonar a 195 °C (383 °F) durante 16 minutos, volteando a mitad.",
+      "question": "¿Se puede aplicar este truco de camotes fritos crujientes en freidora de aire?"
+    },
+    {
+      "answer": "Sobre una rejilla elevada y sin tapar conservan su corteza firme entre 15 y 20 minutos, margen suficiente para trinchar un corte de parrilla tras el reposo. Si los amontonas en un bol o sobre papel absorbente, el vapor residual los ablanda en menos de 5 minutos.",
+      "question": "¿Cuánto tiempo aguantan crujientes los camotes después de la segunda fritura?"
+    },
+    {
+      "answer": "No ofrece el mismo resultado. La harina de trigo contiene gluten y proteínas que absorben más grasa, crean una costra pesada y se queman rápido. La maicena (almidón puro de maíz) o la fécula de papa forman una capa fina y rígida al deshidratarse a 190 °C (374 °F).",
+      "question": "¿Sirve harina de trigo común en lugar de maicena para el recubrimiento?"
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-papas-amarillas-fritas-crujientes",
+    "mantequilla-compuesta-ajo-asado-hierbas-bife",
+    "receta-chimichurri-argentino-autentico",
+    "mejores-parrillas-electricas-sin-humo"
+  ]
+}

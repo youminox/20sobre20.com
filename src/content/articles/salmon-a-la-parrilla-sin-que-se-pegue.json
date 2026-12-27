@@ -1,0 +1,160 @@
+{
+  "id": 151,
+  "slug": "salmon-a-la-parrilla-sin-que-se-pegue",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cocina-peruana-fuego",
+  "title": "Cómo Asar Salmón a la Parrilla con Piel Crujiente Sin Que Se Pegue",
+  "metaDescription": "Guía completa sobre salmón a la parrilla sin pegarse: técnica paso a paso, tiempos y temperaturas exactas, tabla práctica y recomendaciones para tu parrilla.",
+  "primaryKeyword": "salmón a la parrilla sin pegarse",
+  "secondaryKeywords": [
+    "salmón a la parrilla sin pegarse guia",
+    "salmón a la parrilla sin pegarse trucos parrilla",
+    "salmón a la parrilla sin pegarse consejos"
+  ],
+  "searchIntentSummary": "Guía informativa en español orientada a resolver salmón a la parrilla sin pegarse con pasos prácticos, tabla y recomendación real.",
+  "amazonBrandsModels": [
+    "Lodge LDP3 Reversible",
+    "ThermoPro TP19H"
+  ],
+  "grillSpecBadge": {
+    "capacityOrSize": "Lomos de 2,5 a 3 cm (180-220 g)",
+    "categoryFocus": "Técnica de Pescado al Fuego",
+    "fuelOrMaterial": "Hierro fundido o acero 8 mm",
+    "idealTemp": "220-245 °C (430-475 °F) en rejilla; 52 °C (125 °F) núcleo",
+    "keyAlert": "Nunca muevas el filete en los primeros 3 minutos; espera a que la piel cristalice."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-06",
+  "publishedAt": "2027-02-06",
+  "updatedAt": "2027-02-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1154,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para conseguir salmón a la parrilla sin pegarse y con piel crujiente, seca bien la superficie, barniza el filete con aceite de alto punto de humeo y precalienta la parrilla a 230 °C (450 °F). Coloca la piel abajo sin moverla hasta que se despegue sola y retira a 52 °C (125 °F) internos.",
+  "comparisonTable": {
+    "caption": "Superficies y puntos térmicos para asar salmón sin que se pegue",
+    "headers": [
+      "Superficie",
+      "Temp. de rejilla",
+      "Riesgo de adherencia",
+      "Resultado en piel"
+    ],
+    "rows": [
+      [
+        "Plancha hierro fundido",
+        "230-245 °C (450-475 °F)",
+        "Muy bajo",
+        "Crujiente uniforme"
+      ],
+      [
+        "Acero inoxidable 8 mm",
+        "220-235 °C (430-455 °F)",
+        "Medio (exige aceite)",
+        "Marcado limpio"
+      ],
+      [
+        "Hierro fundido vitrificado",
+        "215-230 °C (420-445 °F)",
+        "Bajo-medio",
+        "Sellado parejo"
+      ],
+      [
+        "Rejilla fina (<5 mm)",
+        "200-215 °C (390-420 °F)",
+        "Alto (enfría rápido)",
+        "Irregular"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "analysis": "Cuando colocas salmón sobre barrotes delgados, la piel pierde apoyo y tiende a desgarrarse al primer giro. La Lodge LDP3 resuelve este problema mediante una superficie continua de hierro fundido de 4,3 kg que actúa como escudo térmico sobre la parrilla o barbacoa. Su lado liso maximiza la reacción de Maillard en toda la piel, logrando una textura vitrificada sin zonas quemadas. Al combinarla con un termómetro rápido como el ThermoPro TP19H, controlas el núcleo a 52 °C (125 °F) exactos mientras la grasa del salmón refuerza de forma progresiva el curado natural.",
+      "badge": "Antiadherencia natural al fuego",
+      "bestFor": "Filetes de salmón con piel extragruesa y pescados delicados en barbacoa o asador",
+      "cons": [
+        "Peso elevado (4,3 kg) y requiere secado más aceite tras cada uso"
+      ],
+      "dimensionsOrWeight": "42,5 x 24,1 cm | 4,3 kg",
+      "fuelOrPower": "Carbón, leña, gas y cocina directa",
+      "keySpecs": [
+        "Doble cara: superficie lisa para piel crujiente y estriada para sellar",
+        "Masa térmica de 4,3 kg que evita caídas bruscas de temperatura",
+        "Asas integradas y canal perimetral para recoger grasa de salmón"
+      ],
+      "material": "Hierro fundido precurado con aceite vegetal",
+      "name": "Lodge LDP3 Plancha Reversible de Hierro Fundido",
+      "priceRange": "40 € - 55 € / $35 - $50 USD",
+      "pros": [
+        "Contacto total del filete sin huecos donde la piel se rompa",
+        "Retiene el calor de forma estable incluso en parrillas abiertas"
+      ],
+      "queryES": "Lodge LDP3 plancha reversible hierro fundido",
+      "queryUS": "Lodge LDP3 reversible cast iron griddle"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué se pega el salmón a la parrilla y cómo evitarlo",
+      "paragraphs": [
+        "El pescado se adhiere al metal cuando las proteínas musculares, ricas en miosina, forman enlaces químicos con los poros microscópicos de una rejilla fría o sucia. Si el acero no supera los 220 °C (430 °F) al contacto, el agua superficial no genera suficiente presión de vapor para levantar el filete. En esta guía técnica de salmón a la parrilla sin pegarse, la clave empieza antes de encender el fuego.",
+        "Elige lomos centrales de 2,5 a 3 cm de grosor y entre 180 y 220 g por ración; las colas delgadas se sobrecocinan antes de que la piel tueste. Aplica una capa fina de sal 15 minutos antes y seca por completo con papel absorbente. Al igual que ocurre al sellar pulpo a la parrilla o trabajar con fuego alto en wok, la humedad residual roba energía térmica y arruina el sellado."
+      ]
+    },
+    {
+      "bullets": [
+        "Precalienta con tapa cerrada durante 12-15 minutos hasta estabilizar el metal.",
+        "Saca el salmón de la nevera 20 minutos antes para templar el centro.",
+        "Aplica 1 cucharadita de aceite por ración masajeando bien escamas y carne.",
+        "Usa espátula biselada y flexible para pescado, nunca pinzas estrechas."
+      ],
+      "heading": "Trucos de parrilla: temperatura de brasa, aceite y limpieza del metal",
+      "paragraphs": [
+        "Entre los trucos de parrilla más eficaces destaca engrasar el filete y no los barrotes. Si viertes aceite sobre una rejilla ardiente, se polimeriza mal o provoca llamaradas que ahúman con hollín amargo. Usa aceites neutros de alto punto de humeo, como aguacate (270 °C / 520 °F) o girasol alto oleico (230 °C / 450 °F), dejando el oliva virgen extra para el emplatado final.",
+        "Configura tu barbacoa o asador en dos zonas: fuego directo con brasa blanca de carbón vegetal o encina a 230-245 °C (450-475 °F) y un área indirecta más templada a 160 °C (320 °F). Cepilla la rejilla en caliente con cerdas de acero inoxidable y pasa un paño ligeramente engrasado con pinzas justo diez segundos antes de apoyar el salmón."
+      ]
+    },
+    {
+      "callout": {
+        "label": "Control térmico con sonda rápida",
+        "text": "Pincha el centro con un termómetro instantáneo como el ThermoPro TP19H: retira a 50-52 °C (122-125 °F) para textura jugosa de steakhouse o a 55 °C (131 °F) si prefieres lasca firme."
+      },
+      "heading": "El método de la piel abajo y el momento exacto del giro",
+      "paragraphs": [
+        "Apoya el filete con la piel hacia abajo en ángulo de 45 grados respecto a los barrotes, presionando suavemente con la espátula durante 10 segundos para evitar que se arquee por contracción del colágeno. Durante los primeros 3 o 4 minutos no lo toques: la piel necesita deshidratarse y endurecerse hasta que las fibras se liberen de forma natural del hierro o el acero.",
+        "Comprueba el punto levantando apenas una esquina con la espátula biselada; si ofrece resistencia, dale 30 segundos más. Cuando el cambio de color translúcido a opaco suba tres cuartos del lateral del lomo, gira una sola vez sobre la cara opuesta o traslada a zona indirecta para rematar 60-90 segundos. Así aplicas los mejores consejos de salmón a la parrilla sin pegarse ni resecarse."
+      ]
+    },
+    {
+      "heading": "Errores comunes, uso de plancha de hierro y reposo final",
+      "paragraphs": [
+        "El fallo más frecuente es marinar el pescado con miel, salsa teriyaki o azúcar antes de pasarlo por las brasas: los azúcares caramelizan a 160 °C (320 °F) y se pegan como pegamento antes de que el interior se cocine. Si buscas glaseados intensos de cocina peruana al fuego, pincela la reducción en el último minuto sobre la zona indirecta o fuera del asador.",
+        "Si tu parrilla tiene barrotes finos de menos de 5 mm o estás al aire libre con viento, coloca una plancha de hierro fundido como la Lodge LDP3 Reversible encima de la rejilla. El calor por conducción directa dora la piel por completo sin riesgo de rotura. Deja reposar 3 minutos sobre tabla tibia para que la temperatura suba 2 °C residuales antes de servir."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "No. La piel actúa como barrera térmica que protege la carne delicada del calor directo de 230 °C (450 °F) y concentra grasas subcutáneas que aportan jugosidad. Si secas bien la piel y la asas primero sin moverla, quedará crujiente como un chicharrón fino y podrás retirarla entera al servir.",
+      "question": "¿Se debe quitar la piel del salmón antes de ponerlo en la parrilla?"
+    },
+    {
+      "answer": "Retíralo del fuego cuando un termómetro rápido como el ThermoPro TP19H marque 50-52 °C (122-125 °F) en el punto más grueso. Con el calor residual alcanzará 54 °C (129 °F) en reposo. Superar los 60 °C (140 °F) expulsa la albúmina blanca y reseca las lascas por completo.",
+      "question": "¿A qué temperatura interna debe quedar el salmón para que no quede seco?"
+    },
+    {
+      "answer": "La plancha de hierro fundido, como la Lodge LDP3 Reversible, supera ampliamente al aluminio porque almacena masa térmica y dora la piel por conducción sin cocer el pescado al vapor. El papel de aluminio evita que se pegue, pero ablanda la piel e impide cualquier textura crujiente o aroma de brasa.",
+      "question": "¿Es mejor usar papel de aluminio o plancha de hierro fundido en la barbacoa?"
+    }
+  ],
+  "relatedSlugs": [
+    "costillar-angus-salsa-de-seco-coccion-lenta",
+    "lomo-saltado-flambeado-secreto-wok",
+    "pulpo-a-la-parrilla-tierno-sin-quedar-duro",
+    "meater-plus-analisis-opiniones"
+  ]
+}

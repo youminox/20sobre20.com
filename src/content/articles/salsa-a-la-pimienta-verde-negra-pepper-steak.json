@@ -1,0 +1,161 @@
+{
+  "id": 137,
+  "slug": "salsa-a-la-pimienta-verde-negra-pepper-steak",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "salsas-guarniciones",
+  "title": "Salsa a la Pimienta Negra Machacada para Pepper Steak de Restaurante",
+  "metaDescription": "Guía completa sobre salsa a la pimienta para carne: técnica paso a paso, tiempos y temperaturas exactas, tabla práctica y recomendaciones para tu parrilla.",
+  "primaryKeyword": "salsa a la pimienta para carne",
+  "secondaryKeywords": [
+    "salsa a la pimienta para carne guia",
+    "salsa a la pimienta para carne trucos parrilla",
+    "salsa a la pimienta para carne consejos"
+  ],
+  "searchIntentSummary": "Guía informativa en español orientada a resolver salsa a la pimienta para carne con pasos prácticos, tabla y recomendación real.",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Le Creuset Signature Skillet"
+  ],
+  "grillSpecBadge": {
+    "capacityOrSize": "300 ml de salsa (4 raciones)",
+    "categoryFocus": "Salsas de Steakhouse y Parrilla",
+    "fuelOrMaterial": "Hierro fundido 5 mm / Pimienta Tellicherry y verde",
+    "idealTemp": "Sellado 245 °C (473 °F) | Emulsión 82 °C (180 °F)",
+    "keyAlert": "No uses molinillo fino: la pimienta en polvo se quema al sellar y amarga la emulsión."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1158,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mejor salsa a la pimienta para carne nace en la misma sartén donde sellaste el corte. Machaca pimienta negra Tellicherry en grano grueso, sella un bife madurado, desglasa los jugos caramelizados a 180 °C (356 °F) con coñac y fondo de res reducido, y emulsiona fuera del fuego con crema al 35% de grasa.",
+  "comparisonTable": {
+    "caption": "Parámetros técnicos de pimientas y líquidos para salsa a la pimienta",
+    "headers": [
+      "Ingrediente",
+      "Calibre o Concentración",
+      "Temperatura Crítica",
+      "Aporte en Boca"
+    ],
+    "rows": [
+      [
+        "Pimienta negra Tellicherry",
+        "Grano partido 1,5-2 mm",
+        "Tostar 45 s a 160 °C (320 °F)",
+        "Calor seco y notas cítricas"
+      ],
+      [
+        "Pimienta verde en salmuera",
+        "Grano entero escurrido",
+        "Añadir a 85 °C (185 °F)",
+        "Frescor herbal y picor suave"
+      ],
+      [
+        "Fondo oscuro de res",
+        "Reducido al 50% (gelatina)",
+        "Hervor suave 98 °C (208 °F)",
+        "Cuerpo, umami y brillo"
+      ],
+      [
+        "Crema espesa (nata)",
+        "35% materia grasa mínima",
+        "Emulsionar bajo 85 °C (185 °F)",
+        "Seda que doma la piperina"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "analysis": "La Lodge L10SK3 ofrece una masa térmica de 3,6 kg que evita caídas bruscas de temperatura cuando apoyas dos bifes Angus de 350 g sobre la parrilla o el asador. A diferencia de una sartén fina de aluminio, su base de 5 mm carameliza la costra de pimienta negra sin quemar los aceites esenciales de forma desigual. Frente a alternativas esmaltadas como la Le Creuset Signature Skillet —más suave para desglasados ácidos diarios—, la Lodge resulta imbatible por precio y resistencia directa sobre brasas vivas de quebracho o encina, generando un fondo perfecto para la salsa.",
+      "badge": "Estándar de Steakhouse",
+      "bestFor": "Sellar pepper steak con costra uniforme y desglasar salsas",
+      "cons": [
+        "Pesa 3,6 kg y requiere secado inmediato tras el lavado",
+        "Su hierro poroso exige evitar reducciones muy ácidas prolongadas"
+      ],
+      "dimensionsOrWeight": "30,5 cm diámetro / 3,6 kg",
+      "fuelOrPower": "Brasa directa, parrilla de gas, inducción y horno",
+      "keySpecs": [
+        "Base gruesa de 5 mm con alta retención térmica",
+        "Superficie precurada apta para desglasar a 245 °C (473 °F)",
+        "Doble vertedor lateral para servir la salsa sin goteos"
+      ],
+      "material": "Hierro fundido curado de fábrica (espesor ~5 mm)",
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido 12 Pulgadas",
+      "priceRange": "45 € – 60 € / $30 – $45 USD",
+      "pros": [
+        "Mantiene el calor al apoyar cortes fríos sin hervir la carne",
+        "Crea un fondo de reacción de Maillard uniforme para desglasar"
+      ],
+      "queryES": "Lodge L10SK3 sarten",
+      "queryUS": "Lodge L10SK3 skillet"
+    }
+  ],
+  "sections": [
+    {
+      "callout": {
+        "label": "Truco de Steakhouse",
+        "text": "Tamiza los granos machacados durante 5 segundos en un colador fino antes de empanizar la carne. Eliminar el polvo residual evita chispas de humo acre al tocar el hierro caliente."
+      },
+      "heading": "Por qué el calibre de la pimienta define tu salsa a la pimienta para carne",
+      "paragraphs": [
+        "Esta guía de salsa a la pimienta para carne parte de una regla física: el molinillo de mesa destruye el plato. La pimienta fina en polvo se carboniza en segundos a 230 °C (446 °F) durante el sellado, liberando amargor. En cambio, aplastar granos de pimienta negra Tellicherry con el fondo de una cacerola pesada produce trozos irregulares de 1,5 a 2 mm que liberan aroma progresivamente.",
+        "Combinar dos variedades equilibra el picor. La pimienta negra aporta piperina punzante y notas amaderadas, mientras que la pimienta verde en salmuera añade frescor herbal y textura tierna al morder. Para cortes con carácter como un bife de chorizo o lomo alto Angus y Hereford con maduración seca de 21 días, esta dupla realza la grasa infiltrada sin tapar el sabor cárnico."
+      ]
+    },
+    {
+      "heading": "Sellado perfecto en sartén de hierro sobre parrilla, barbacoa o fogón",
+      "paragraphs": [
+        "Precalienta una sartén de hierro fundido como la Lodge L10SK3 o la Le Creuset Signature Skillet hasta alcanzar 240 °C (464 °F). Seca muy bien un corte de al menos 3,5 cm de grosor, úntalo apenas con aceite de girasol alto oleico y presiona la pimienta machacada sobre ambas caras. Si cocinaste el corte al vacío previamente en tu equipo de inmersión, seca la superficie al máximo.",
+        "Entre los trucos para salsa a la pimienta para carne en parrilla o barbacoa, destaca añadir 20 g de mantequilla clarificada y dos dientes de ajo machacados solo en el último minuto de sellado. Así evitas quemar los sólidos lácteos y transfieres aroma tostado al fondo de cocción antes de retirar la pieza a reposar sobre una rejilla tibia a 54 °C (129 °F)."
+      ]
+    },
+    {
+      "bullets": [
+        "Alcohol: coñac VSOP o bourbon seco para aportar notas de roble.",
+        "Grasa láctea: usa nata o crema para batir (35% MG), nunca leche ligera.",
+        "Salado final: ajusta la sal en escamas al terminar, pues el fondo concentra sodio.",
+        "Acidez opcional: dos gotas de salsa Worcestershire equilibran la untuosidad final."
+      ],
+      "heading": "Cómo desglasar y emulsionar sin que la crema se corte",
+      "paragraphs": [
+        "Retira el exceso de grasa quemada dejando apenas una cucharada en la sartén y baja la intensidad a fuego medio-bajo, alrededor de 165 °C (329 °F). Incorpora chalota picada muy fina durante 90 segundos hasta que transparenten los bordes. Vierte 60 ml de coñac o brandy y raspa con espátula de madera todo el fondo adherido para disolver los azúcares caramelizados de la carne.",
+        "Cuando el alcohol evapore casi por completo, suma 180 ml de fondo oscuro de res sin sal añadida y reduce a la mitad hasta lograr textura napa. Retira la sartén de las brasas o apaga el quemador para añadir 120 ml de crema con 35% de materia grasa y la pimienta verde escurrida. Mantén la emulsión debajo de 85 °C (185 °F) para conservar el brillo."
+      ]
+    },
+    {
+      "heading": "Consejos de servicio, punto del corte y guarniciones ideales",
+      "paragraphs": [
+        "Estos consejos de salsa a la pimienta para carne marcan la diferencia al emplatar. Sirve la salsa napando solo la mitad del bife y el resto en salsera tibia, preservando la costra crujiente recién sellada. Si prefieres alternar perfiles en un asado largo entre amigos, acompáñala en mesa junto a una mantequilla compuesta de ajo asado o un chimichurri tradicional.",
+        "Como guarnición de restaurante, unas papas amarillas fritas en doble cocción recogen la emulsión cremosa sin reblandecerse al instante. El contraste entre el exterior crocante de la papa, el picor aromático de la pimienta Tellicherry y un corte término medio a 55 °C (131 °F) internos convierte una preparación clásica francesa en un plato imbatible tanto en cocina doméstica como en asador."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Sí. Sustituye los 60 ml de coñac por 50 ml de fondo de res adicional mezclado con una cucharadita de vinagre de Jerez o jugo de manzana sin azúcar. Esta acidez suave levanta igualmente el fondo caramelizado adherido al hierro fundido sin alterar la emulsión cremosa.",
+      "question": "¿Se puede hacer salsa a la pimienta para carne sin alcohol ni coñac?"
+    },
+    {
+      "answer": "La crema se separa cuando hierve vigorosamente tras incorporarla o cuando usas nata ligera con menos del 30% de grasa. Retira la sartén del fuego directo antes de verter la crema al 35% MG y mantén la mezcla por debajo de 85 °C (185 °F) mientras ligas suavemente.",
+      "question": "¿Por qué se corta la crema al preparar salsa a la pimienta?"
+    },
+    {
+      "answer": "Para el pepper steak clásico es mejor apoyar una sartén de hierro fundido sobre las brasas de la parrilla o barbacoa. Sobre la rejilla abierta, gran parte de la pimienta machacada cae al carbón y pierdes los jugos esenciales para desglasar la salsa en el mismo recipiente.",
+      "question": "¿Conviene cocinar el pepper steak directo sobre la rejilla de la parrilla?"
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-papas-amarillas-fritas-crujientes",
+    "mantequilla-compuesta-ajo-asado-hierbas-bife",
+    "receta-chimichurri-argentino-autentico",
+    "mejores-maquinas-sous-vide"
+  ]
+}

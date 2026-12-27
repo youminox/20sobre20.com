@@ -1,0 +1,161 @@
+{
+  "id": 139,
+  "slug": "vino-para-lomo-saltado-y-costillar-en-seco",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maridaje-bebidas",
+  "title": "Qué Vino Acompaña Mejor al Lomo Saltado y al Costillar en Salsa de Seco",
+  "metaDescription": "Guía completa sobre vino para lomo saltado: técnica paso a paso, tiempos y temperaturas exactas, tabla práctica y recomendaciones para tu parrilla.",
+  "primaryKeyword": "vino para lomo saltado",
+  "secondaryKeywords": [
+    "vino para lomo saltado guia",
+    "vino para lomo saltado trucos parrilla",
+    "vino para lomo saltado consejos"
+  ],
+  "searchIntentSummary": "Guía informativa en español orientada a resolver vino para lomo saltado con pasos prácticos, tabla y recomendación real.",
+  "amazonBrandsModels": [
+    "De Buyer Mineral B",
+    "Le Creuset Cocotte 24 cm"
+  ],
+  "grillSpecBadge": {
+    "capacityOrSize": "Cortes de 200 g a 1,8 kg (costillar con hueso)",
+    "categoryFocus": "Maridaje para salteados a la brasa y estofados en salsa",
+    "fuelOrMaterial": "Carbón de quebracho/encina y cocción en hierro",
+    "idealTemp": "Servicio de tintos: 14-17 °C (57-63 °F) | Sellado: 280 °C (536 °F)",
+    "keyAlert": "Evita robles muy tostados con el sillao y el cilantro"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-31",
+  "publishedAt": "2027-01-31",
+  "updatedAt": "2027-01-31",
+  "readTime": "6 min de lectura",
+  "wordCount": 1154,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mejor vino para lomo saltado es un Pinot Noir fresco o una Garnacha joven de taninos suaves a 14-15 °C (57-59 °F), capaces de equilibrar sillao y vinagre sin amargar. Para costillar en salsa de seco, apuesta por un Carmenère o Syrah a 16-17 °C (61-63 °F) que abrace el cilantro y limpie la grasa.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de vinos para lomo saltado y costillar en seco",
+    "headers": [
+      "Plato y Corte",
+      "Vino Recomendado",
+      "Temperatura Servicio",
+      "Clave de Maridaje"
+    ],
+    "rows": [
+      [
+        "Lomo saltado tradicional (lomo fino)",
+        "Pinot Noir costero",
+        "14-15 °C (57-59 °F)",
+        "Acidez alta frente al vinagre"
+      ],
+      [
+        "Lomo saltado a la parrilla (bife 21 días)",
+        "Garnacha o Malbec joven",
+        "15-16 °C (59-61 °F)",
+        "Fruta roja sin tanino secante"
+      ],
+      [
+        "Costillar en seco (asado de tira)",
+        "Carmenère reserva",
+        "16-17 °C (61-63 °F)",
+        "Pirazinas afines al cilantro"
+      ],
+      [
+        "Costillar en seco ahumado",
+        "Syrah o Rioja Reserva",
+        "16-18 °C (61-64 °F)",
+        "Especia y cuerpo para colágeno"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "analysis": "Para que el vino para lomo saltado brille en copa, la carne debe llegar sellada y jugosa, nunca cocida en su propio jugo. La De Buyer Mineral B de 28 cm, fabricada en acero al carbono de 3 mm, almacena inercia térmica suficiente para trabajar a 280-300 °C (536-572 °F) sobre las brasas de la barbacoa o en hornillo de alta potencia. Al carecer de teflón, no libera vapores tóxicos al flambear con pisco o vinagre. Su antiadherencia natural mejora con cada uso y entrega ese tono ahumado que pide un Pinot Noir o Garnacha fresca.",
+      "badge": "Aliada del Salteado en Parrilla",
+      "bestFor": "Sellar lomo saltado sobre brasas o fuego vivo",
+      "cons": [
+        "Requiere curado inicial y secado inmediato tras lavar",
+        "Su peso de 2,18 kg cansa al saltear a una mano"
+      ],
+      "dimensionsOrWeight": "28 cm diámetro | 2,18 kg",
+      "fuelOrPower": "Parrilla de carbón, gas, inducción y horno",
+      "keySpecs": [
+        "Espesor de 3 mm que retiene calor extremo",
+        "Soporta más de 300 °C (572 °F) sin antiadherentes",
+        "Acabado protector natural con cera de abeja"
+      ],
+      "material": "Acero al carbono 99 % (3 mm espesor)",
+      "name": "De Buyer Mineral B Sartén de Hierro 28 cm",
+      "priceRange": "55 € - 75 € / $70 - $90",
+      "pros": [
+        "Genera reacción de Maillard rápida sin hervir la carne",
+        "Apta para colocar directo sobre rejilla de asador"
+      ],
+      "queryES": "De Buyer Mineral B sarten hierro 28 cm",
+      "queryUS": "De Buyer Mineral B carbon steel 11 inch"
+    }
+  ],
+  "sections": [
+    {
+      "bullets": [
+        "Pinot Noir (pH 3,3-3,5): acidez cítrica que equilibra el vinagre tinto.",
+        "Garnacha joven: tanino bajo y fruta fresca que suaviza el ají amarillo.",
+        "Malbec sin roble: ideal si añades trozos de bife sellados al carbón.",
+        "Evita Cabernet joven: su pirazina y tanino secan la boca con sillao."
+      ],
+      "heading": "Cómo elegir vino para lomo saltado sin chocar con el sillao",
+      "paragraphs": [
+        "El lomo saltado combina terneza bovina con un golpe salino y ácido de salsa de soya, vinagre tinto y ají amarillo. Esta mezcla dispara el umami en boca y vuelve agresivos a los vinos con taninos duros o barrica nueva muy tostada, que saben metálicos frente al sillao. Nuestra guía de vino para lomo saltado prioriza tintos de piel fina, acidez viva y fruta roja limpia.",
+        "Un Pinot Noir de valle costero o una Garnacha joven sin exceso de madera funcionan como un bálsamo sobre el paladar. Sirve la botella entre 14 y 15 °C (57-59 °F) para reforzar la sensación refrescante ante el picor moderado del ají. Si prefieres opciones blancas con cuerpo, un Chardonnay fermentado en acero o un Albariño de lías también limpian el salteado con precisión."
+      ]
+    },
+    {
+      "heading": "Trucos de parrilla para lomo saltado y cortes madurados",
+      "paragraphs": [
+        "En parrillas de carbón de alta temperatura —como las que usamos en asadores frente al mar en Punta Hermosa—, llevar el salteado a la brasa transforma el maridaje. Cortar dados de 3 cm de lomo vetado Angus o Hereford con maduración seca de 21 días aporta grasa intramuscular y notas a nuez que permiten subir un peldaño la estructura del tinto en mesa.",
+        "Para dominar estos trucos de parrilla, coloca la sartén de acero al carbono directo sobre brasas blancas a 280 °C (536 °F) y sella la carne en tandas de 200 g durante 45 segundos por lado. Ese ahumado real acerca el plato al perfil del maridaje de picaña y entraña con vinos tintos, abriendo espacio para un Malbec de altura o un Tempranillo crianza."
+      ]
+    },
+    {
+      "callout": {
+        "label": "Consejo de Asador",
+        "text": "Si asas el costillar 15 minutos sobre brasas de encina a 220 °C (428 °F) antes de pasarlo a la cocotte, el tostado exterior pide automáticamente un Syrah con leve paso por roble."
+      },
+      "heading": "Costillar en salsa de seco: Carmenère y cocción lenta en cocotte",
+      "paragraphs": [
+        "A diferencia del salteado rápido, el costillar de res en salsa de seco exige horas de fuego suave para disolver tejido conectivo y colágeno. Trabajando un asado de tira con hueso de 4,5 cm de grosor en una Le Creuset Cocotte 24 cm de hierro fundido esmaltado (4,2 litros y 4,3 kg), mantienes 155 °C (311 °F) estables durante tres horas sin evaporar el cilantro.",
+        "Ese fondo intenso de culantro, chicha de jora y ají mirasol pide tintos con carácter herbal y buena espina dorsal. El Carmenère encaja de forma natural porque sus pirazinas vegetales dialogan con el cilantro en lugar de competir. Como alternativa, un Syrah de clima fresco o un Rioja Reserva aportan pimienta y acidez suficiente para aligerar la textura gelatinosa del hueso."
+      ]
+    },
+    {
+      "heading": "Consejos de servicio, temperatura y alternativas fuera del tinto",
+      "paragraphs": [
+        "Aplicar bien estos consejos de vino para lomo saltado depende tanto de la temperatura como de la uva. En terrazas cálidas o junto a la barbacoa, una botella a 22 °C (72 °F) dispara el alcohol y arruina el equilibrio con el ají. Sumerge la botella en cubitera con agua y hielo durante 12 minutos antes de descorchar para clavarla en 15 °C (59 °F).",
+        "Cuando la mesa incluye cortes aún más grasos o prefieres variar de bebida, la cerveza también brilla en la parrilla. Una Amber Ale tostada funciona igual que en el maridaje de cervezas con carnes a la parrilla frente al costillar, mientras que un espumoso Brut Nature replica la limpieza de paladar que se busca al beber con Wagyu de alta infiltración."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Sí, un blanco con buena acidez y peso en boca, como un Albariño sobre lías, un Chenin Blanc seco o un Chardonnay sin demasiada madera a 10-12 °C (50-54 °F), funciona muy bien. Corta la grasa del aceite, armoniza con el tomate y evita cualquier choque metálico con el sillao.",
+      "question": "¿Se puede servir vino blanco con el lomo saltado?"
+    },
+    {
+      "answer": "Un Cabernet Sauvignon joven con mucho roble nuevo chocará con el ají mirasol y la densidad herbal del cilantro, dejando un final amargo y secante. Si te encanta esa uva, elige un ejemplar con al menos seis años de botella o mezcla bordelesa donde el Merlot suavice los taninos.",
+      "question": "¿Qué pasa si acompaño el costillar en seco con un Cabernet Sauvignon muy tánico?"
+    },
+    {
+      "answer": "Aunque el seco clásico usa chicha de jora o cerveza negra, añadir 150 ml de Carmenère o Syrah joven al sofrito aporta profundidad frutal sin disparar la acidez. Usa exactamente el mismo vino que servirás en copa a 16-17 °C (61-63 °F) para lograr una continuidad aromática impecable en el plato.",
+      "question": "¿Cuál es el mismo vino que mejor funciona para cocinar y servir el seco?"
+    }
+  ],
+  "relatedSlugs": [
+    "maridaje-de-cervezas-con-carnes-a-la-parrilla",
+    "maridaje-picana-y-entrana-vinos-tintos",
+    "que-beber-con-wagyu-bms-8-9-para-limpiar-paladar",
+    "mejores-parrillas-de-carbon"
+  ]
+}

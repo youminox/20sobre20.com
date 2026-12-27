@@ -1,0 +1,161 @@
+{
+  "id": 114,
+  "slug": "metodo-basting-mantequilla-ajo-romero",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "punto-coccion-tecnicas",
+  "title": "Técnica Basting con Mantequilla, Ajo y Romero para Bifes Gruesos",
+  "metaDescription": "Guía completa sobre basting mantequilla carne: técnica paso a paso, tiempos y temperaturas exactas, tabla práctica y recomendaciones para tu parrilla.",
+  "primaryKeyword": "basting mantequilla carne",
+  "secondaryKeywords": [
+    "basting mantequilla carne guia",
+    "basting mantequilla carne trucos parrilla",
+    "basting mantequilla carne consejos"
+  ],
+  "searchIntentSummary": "Guía informativa en español orientada a resolver basting mantequilla carne con pasos prácticos, tabla y recomendación real.",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Le Creuset Signature Skillet"
+  ],
+  "grillSpecBadge": {
+    "capacityOrSize": "Bifes de 4–5 cm (450–600 g)",
+    "categoryFocus": "Basting en sartén (arroser)",
+    "fuelOrMaterial": "Hierro fundido + mantequilla sin sal",
+    "idealTemp": "Sellado 250 °C / Basting 150 °C",
+    "keyAlert": "Añade la mantequilla tras bajar el fuego para no quemar los sólidos lácteos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1154,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El basting con mantequilla para carne (arroser) consiste en bañar continuamente un bife grueso (4–5 cm) con mantequilla espumosa, ajo y romero durante los últimos 60 a 90 segundos de cocción. Esta técnica transfiere calor por convección líquida, dora los sólidos lácteos sobre la costra Maillard e infunde aromas herbales sin quemar la pieza.",
+  "comparisonTable": {
+    "caption": "Parámetros técnicos del basting con mantequilla según fase y grasa",
+    "headers": [
+      "Fase o ingrediente",
+      "Temperatura óptima",
+      "Tiempo de acción",
+      "Objetivo técnico"
+    ],
+    "rows": [
+      [
+        "Sellado con aceite neutro",
+        "230–260 °C (450–500 °F)",
+        "90–120 s por lado",
+        "Costra Maillard uniforme sin humo"
+      ],
+      [
+        "Mantequilla sin sal + aromáticos",
+        "145–165 °C (293–330 °F)",
+        "60–90 s finales",
+        "Espuma avellanada e infusión herbal"
+      ],
+      [
+        "Retiro (punto medio-jugoso)",
+        "50–52 °C (122–125 °F)",
+        "Al final del baño",
+        "Evitar sobrecocción en el centro"
+      ],
+      [
+        "Reposo sobre rejilla",
+        "Sube a 55–57 °C (131–135 °F)",
+        "8–10 minutos",
+        "Estabilizar jugos internos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "analysis": "La Lodge L10SK3 de 30,5 cm destaca para el basting con mantequilla sobre carne por su masa de 3,6 kg, capaz de ceder calor constante al bife sin caer por debajo de los 220 °C durante el sellado. Su fondo amplio aloja cortes gruesos con espacio libre para inclinar la sartén y recoger la mantequilla espumosa con cuchara sin salpicaduras. Frente a modelos esmaltados como la Le Creuset Signature Skillet —más cómoda para limpiar en cocina interior—, el hierro desnudo de Lodge tolera brasas vivas de parrilla y choques térmicos intensos sin riesgo de agrietar vitrificados.",
+      "badge": "Estándar de Steakhouse",
+      "bestFor": "Sellado extremo y basting directo en cocina, barbacoa o kamado",
+      "cons": [
+        "Pesa 3,6 kg y exige secado inmediato para evitar óxido",
+        "El mango alcanza temperaturas altas y requiere protector"
+      ],
+      "dimensionsOrWeight": "30,5 cm diámetro / 3,6 kg (7,9 lb)",
+      "fuelOrPower": "Gas, inducción, horno, brasas y parrilla",
+      "keySpecs": [
+        "Paredes de 4–5 mm de alta inercia térmica",
+        "Asa auxiliar y doble pico vertedor para cuchareo",
+        "Soporta más de 260 °C sin deformarse"
+      ],
+      "material": "Hierro fundido precurado con aceite vegetal",
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido (30,5 cm / 12\")",
+      "priceRange": "35–55 € / 30–45 USD",
+      "pros": [
+        "Mantiene la temperatura al apoyar un bife frío de 500 g",
+        "Apta para usar directamente sobre rejillas de carbón o asador"
+      ],
+      "queryES": "Lodge L10SK3 sarten hierro fundido 30 cm",
+      "queryUS": "Lodge L10SK3 12 inch cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué el basting con mantequilla transforma un bife grueso",
+      "paragraphs": [
+        "Un corte de 4 a 5 cm —como un bife ancho Angus o Hereford con maduración seca de 21 días— pierde humedad superficial si intenta cocinarse solo por conducción contra la plancha. Al añadir mantequilla en el tramo final, el líquido caliente envuelve cada grieta irregular de la carne, acelera el dorado uniforme y aporta notas de avellana tostada (beurre noisette) imposibles de lograr en seco.",
+        "Esta guía práctica funciona tanto en cocina sobre hierro fundido como en parrilla, barbacoa de carbón o asador kamado apoyando la sartén sobre la rejilla. La clave térmica está en separar funciones: primero sellas con aceite de alto punto de humo a 250 °C y después bajas el fuego antes de incorporar la grasa láctea, evitando así sabores amargos por caseína quemada."
+      ]
+    },
+    {
+      "bullets": [
+        "Corte ideal: ojo de bife, ribeye o bife de chorizo de 4–5 cm (450–600 g).",
+        "Aceite inicial: 1 cucharada de aguacate o canola (punto de humo >230 °C).",
+        "Aromáticos: ajo machacado con camisa (protege de quemarse) y romero seco al tacto.",
+        "Utensilios: cuchara sopera honda, pinzas largas y termómetro digital de lectura instantánea."
+      ],
+      "heading": "Preparación del corte, sartén y aromáticos antes del fuego",
+      "paragraphs": [
+        "El éxito del sellado empieza fuera del fuego. Seca el bife con papel absorbente y aplícale sal gruesa —ya sea con horas de antelación para deshidratar la película externa o justo al momento de cocinar, según cuándo prefieras salar la carne—. Deja atemperar 30 minutos fuera del frío para evitar gradientes grises bajo la costra y prepara todos los ingredientes al alcance de la mano.",
+        "Elige una sartén gruesa de hierro fundido como la Lodge L10SK3 para brasas o una Le Creuset Signature Skillet en inducción o gas. Evita sartenes finas de aluminio que pierden temperatura al instante. Ten listos 50 g de mantequilla sin sal fría en cubos, tres o cuatro dientes de ajo enteros aplastados con piel y tres ramas frescas de romero."
+      ]
+    },
+    {
+      "callout": {
+        "label": "Truco de parrilla y steakhouse",
+        "text": "Si la mantequilla oscurece demasiado rápido y huele acre, retira la sartén del fuego directo 15 segundos y añade un cubo extra de mantequilla fría para frenar la temperatura al instante."
+      },
+      "heading": "Paso a paso: sellado inicial y baño espumoso sin quemar",
+      "paragraphs": [
+        "Precalienta la sartén hasta alcanzar 240–260 °C (465–500 °F) y añade el aceite neutro justo antes de apoyar la carne. Sella cada lado de 90 a 120 segundos sin arrastrar la pieza, volteando si buscas una costra uniforme. Si vienes de un sellado inverso previo en barbacoa kettle o kamado hasta 45 °C internos, acorta este primer contacto a 45 segundos por cara.",
+        "Reduce el quemador a mínimo o desliza la sartén a la zona indirecta de la parrilla para bajar a unos 150 °C (302 °F). Agrega la mantequilla fría, el ajo y el romero: en diez segundos formará espuma densa y fragante. Inclina la sartén 20 grados, sitúa el bife en la parte alta y cucharea la mantequilla caliente continuamente durante 60 a 90 segundos mientras dora los cantos."
+      ]
+    },
+    {
+      "heading": "Errores frecuentes, control del punto y reposo final",
+      "paragraphs": [
+        "El fallo más repetido en los consejos para basting de carne con mantequilla es arrojar la mantequilla al inicio sobre el metal ardiente. Sus sólidos lácteos se carbonizan por encima de 175 °C (347 °F) en menos de medio minuto, tiñendo el bife de amargor. Tampoco uses ajo picado fino ni mantequilla salada, porque concentran exceso de sodio y se queman antes de perfumar la grasa.",
+        "Mide el corazón del bife con termómetro antes de apagar el baño: retíralo a 50–52 °C (122–125 °F) para un punto medio-jugoso (medium-rare). Pasa la carne a una rejilla tibia durante 8 a 10 minutos para que el calor residual complete la cocción y los jugos se redistribuyan; al servir, vierte una cucharada de la mantequilla infusionada filtrada sobre las láminas recién cortadas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Directamente sobre la rejilla abierta la mantequilla gotea al carbón y provoca llamaradas amargas. Para replicar la técnica en asador o barbacoa, coloca una sartén de hierro fundido como la Lodge L10SK3 sobre las brasas, sella el bife y muévela a la zona sin carbón para cucharear sin riesgo.",
+      "question": "¿Se puede hacer basting con mantequilla directamente sobre las brasas de la parrilla?"
+    },
+    {
+      "answer": "La mantequilla clarificada soporta hasta 250 °C (482 °F) porque carece de agua y proteínas lácteas, así que no se quema fácil. Sin embargo, tampoco crea la espuma blanca ni las notas tostadas de beurre noisette; lo ideal es sellar con aceite neutro y terminar con mantequilla entera.",
+      "question": "¿Qué pasa si uso mantequilla clarificada o ghee en lugar de mantequilla entera?"
+    },
+    {
+      "answer": "Los dientes aplastados con piel y las ramas enteras de romero liberan sus aceites esenciales de forma gradual dentro de la grasa tibia sin quemarse en segundos. Si los picas finos o los echas al aceite de 250 °C del sellado inicial, se carbonizan y arruinan toda la salsa.",
+      "question": "¿Por qué el ajo y el romero se añaden enteros y al mismo tiempo que la mantequilla?"
+    }
+  ],
+  "relatedSlugs": [
+    "cuando-salar-la-carne-antes-o-despues",
+    "por-que-reposar-la-carne-despues-de-asar",
+    "que-es-el-reverse-sear-sellado-inverso",
+    "weber-kettle-vs-kamado-joe-comparativa"
+  ]
+}

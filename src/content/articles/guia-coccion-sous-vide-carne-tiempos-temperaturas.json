@@ -1,0 +1,160 @@
+{
+  "id": 129,
+  "slug": "guia-coccion-sous-vide-carne-tiempos-temperaturas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "punto-coccion-tecnicas",
+  "title": "Guía de Tiempos y Temperaturas Sous Vide para Bifes, Ribeye y Costillar",
+  "metaDescription": "Guía completa sobre tiempos y temperaturas sous vide carne: técnica paso a paso, tiempos y temperaturas exactas, tabla práctica y recomendaciones para tu parrilla.",
+  "primaryKeyword": "tiempos y temperaturas sous vide carne",
+  "secondaryKeywords": [
+    "tiempos y temperaturas sous vide carne guia",
+    "tiempos y temperaturas sous vide carne trucos parrilla",
+    "tiempos y temperaturas sous vide carne consejos"
+  ],
+  "searchIntentSummary": "Guía informativa en español orientada a resolver tiempos y temperaturas sous vide carne con pasos prácticos, tabla y recomendación real.",
+  "amazonBrandsModels": [
+    "Anova Precision Cooker 3.0",
+    "FoodSaver VS3190"
+  ],
+  "grillSpecBadge": {
+    "capacityOrSize": "Cortes de 3,5 a 8 cm de grosor (400 g a 2,5 kg)",
+    "categoryFocus": "Bifes, Ribeye y Costillar Sous Vide",
+    "fuelOrMaterial": "Baño de agua circulante + sellado en hierro fundido o brasa",
+    "idealTemp": "54 °C–57 °C (129 °F–135 °F) en bifes; 62 °C (144 °F) en costillar",
+    "keyAlert": "No superes 4 horas en cortes tiernos o la textura se volverá pastosa; seca siempre con papel antes de sellar."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-27",
+  "publishedAt": "2027-01-27",
+  "updatedAt": "2027-01-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1146,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para dominar los tiempos y temperaturas sous vide en carne, cocina bifes de 4 cm a 54 °C (129 °F) durante 2 horas para punto medio, y ribeye a 57 °C (135 °F) por 3 horas. Un costillar entero exige 62 °C (144 °F) durante 24 a 36 horas antes de pasar por la parrilla.",
+  "comparisonTable": {
+    "caption": "Tabla de tiempos y temperaturas sous vide para cortes de res",
+    "headers": [
+      "Corte y grosor",
+      "Temperatura (°C / °F)",
+      "Tiempo óptimo",
+      "Punto y textura"
+    ],
+    "rows": [
+      [
+        "Bife angosto / lomo (4 cm)",
+        "54 °C / 129 °F",
+        "1,5 a 3 horas",
+        "Medio jugoso, centro uniforme"
+      ],
+      [
+        "Ribeye / ojo de bife (4,5 cm)",
+        "57 °C / 135 °F",
+        "2 a 4 horas",
+        "Grasa intramuscular fundida"
+      ],
+      [
+        "Picaña o entraña gruesa (3,5 cm)",
+        "55 °C / 131 °F",
+        "2 a 3,5 horas",
+        "Tierna y firme al corte"
+      ],
+      [
+        "Costillar / short ribs (6 cm)",
+        "62 °C / 144 °F",
+        "24 a 36 horas",
+        "Colágeno gelatinizado, corte jugoso"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "analysis": "El Anova Precision Cooker 3.0 destaca frente a circuladores económicos por sus 1100 W de potencia y una precisión de ±0,1 °C sostenida incluso en recipientes de 20 litros. En pruebas con ribeye de ganadería Angus madurado 21 días y costillares de 2 kg, mantiene el agua estable sin caídas térmicas al sumergir piezas frías. Su faldón de acero inoxidable resiste la cal del agua y la pinza roscada sujeta firme tanto en ollas altas como en cubetas de policarbonato. Combinado con una selladora fiable como la FoodSaver VS3190, automatiza cocciones largas con resultados repetibles de steakhouse.",
+      "badge": "Circulador Más Fiable",
+      "bestFor": "Control térmico preciso en baños largos para bifes y costillares",
+      "cons": [
+        "Emite un zumbido perceptible en recipientes pequeños sin tapa",
+        "No incluye cubeta térmica ni bolsas de vacío"
+      ],
+      "dimensionsOrWeight": "32,5 cm alto / 0,88 kg",
+      "fuelOrPower": "Eléctrico 1100 W con Wi-Fi de doble banda",
+      "keySpecs": [
+        "Potencia de 1100 W con caudal de 8 L/min",
+        "Rango térmico de 0 °C a 92 °C (±0,1 °C)",
+        "Pantalla táctil dual y pinza metálica ajustable"
+      ],
+      "material": "Acero inoxidable 304 y policarbonato sellado IPX7",
+      "name": "Anova Precision Cooker 3.0",
+      "priceRange": "170 € – 200 € / $180 – $200 USD",
+      "pros": [
+        "Estabilidad térmica exacta en cocciones de hasta 36 horas",
+        "Faldón desmontable de acero fácil de limpiar tras sesiones largas"
+      ],
+      "queryES": "Anova Precision Cooker 3.0",
+      "queryUS": "Anova Precision Cooker 3.0"
+    }
+  ],
+  "sections": [
+    {
+      "callout": {
+        "label": "Regla de oro del marmoleado",
+        "text": "En cortes grasos como el ribeye o el asado de tira, sube siempre 2 a 3 °C respecto al lomo magro; la grasa empieza a fundir con claridad a partir de los 56 °C (133 °F)."
+      },
+      "heading": "Por qué la temperatura y el grosor mandan en el baño térmico",
+      "paragraphs": [
+        "Esta guía de tiempos y temperaturas sous vide para carne parte de un principio físico: el agua estabilizada lleva el corazón del corte al grado exacto sin cocinar de más el borde. En piezas de 4 cm, como un bife angosto Angus madurado 21 días, bastan 54 °C (129 °F) para lograr fibras tiernas y un color rosado uniforme.",
+        "El tiempo depende del grosor, no del peso, aunque cada corte tiene un límite antes de perder mordida. Si mantienes un bife tierno por encima de 4 horas, las enzimas ablandan demasiado la fibra muscular. En cambio, un ribeye de 4,5 cm con abundante marmoleado agradece subir a 57 °C (135 °F) entre 2 y 4 horas para fundir la grasa."
+      ]
+    },
+    {
+      "heading": "Bifes y ribeye frente al costillar: tiempos cortos contra cocción lenta",
+      "paragraphs": [
+        "La diferencia entre cocinar bifes o un costillar de res radica en el tejido conectivo. Los cortes nobles de lomo de ganadería Hereford o Angus apenas tienen colágeno duro y solo necesitan alcanzar la temperatura objetivo, más unos minutos de pasteurización superficial. Un bife de 3,5 a 5 cm queda óptimo entre 1,5 y 3 horas a 54–57 °C, conservando toda su jugosidad natural.",
+        "El costillar y las costillas cargadas (short ribs) requieren otra estrategia térmica porque concentran colágeno denso. A 62 °C (144 °F) durante 24 a 36 horas, ese tejido se transforma en gelatina sedosa manteniendo una textura firme de corte de asador, no deshebrada como en olla lenta. Si buscas un desmenuzado tipo barbacoa texana, sube el baño a 74 °C (165 °F) durante 24 horas."
+      ]
+    },
+    {
+      "bullets": [
+        "Usa sal kosher al 1 % del peso antes de sellar; evita excederte en cocciones mayores a 12 horas.",
+        "Aplica doble sellado térmico en costillares largos para contener jugos.",
+        "Cubre huesos afilados con doble bolsa para evitar pinchazos."
+      ],
+      "heading": "Consejos de sellado al vacío y sazonado antes del baño",
+      "paragraphs": [
+        "Para aplicar buenos consejos de tiempos y temperaturas sous vide en carne, cuida la preparación previa antes de sellar la bolsa. Equipos domésticos con bandeja de líquidos como la FoodSaver VS3190 evitan que la humedad arruine la soldadura plástica, impidiendo que entre agua durante baños de 36 horas. Además, decidir cuándo salar la carne importa: la sal seca dentro de la bolsa penetra de forma homogénea.",
+        "Evita añadir mantequilla o grandes cantidades de aceite dentro de la bolsa en cocciones medias, ya que diluyen los compuestos aromáticos liposolubles de la res en lugar de enriquecerla. Reserva las grasas para el golpe final de calor y aplica especias secas con moderación: el ajo crudo envasado al vacío puede amargar por falta de cocción alta, por lo que conviene usar ajo en polvo."
+      ]
+    },
+    {
+      "heading": "Trucos de parrilla y sellado final para una costra perfecta",
+      "paragraphs": [
+        "Aplicar trucos de parrilla sobre los tiempos y temperaturas sous vide para carne convierte un bloque cocido en un plato de steakhouse. El concepto funciona igual que el sellado inverso o reverse sear: primero cocinas a baja temperatura y luego buscas la reacción de Maillard a fuego vivo. Antes de tocar la parrilla o el hierro, seca el corte a conciencia con papel absorbente.",
+        "Cualquier gota de humedad superficial consume calor en evaporarse y frena el dorado. Tras secar y enfriar 10 minutos sobre rejilla para evitar sobrecocción interna, sella 45 a 60 segundos por cara en una sartén de hierro fundido pesada a 260 °C (500 °F) o directamente sobre brasa blanca de carbón vegetal. Como la temperatura ya es uniforme, no necesitas reposar la carne después de asar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Sí, siempre que no superes las 2,5 a 3 horas por debajo de 54,4 °C (130 °F). A partir de 55 °C la mayoría de patógenos se inactivan progresivamente, mientras que temperaturas inferiores entran en zona tibia de riesgo bacteriano si se prolongan en baños largos.",
+      "question": "¿Es seguro cocinar carne por debajo de 55 °C durante varias horas?"
+    },
+    {
+      "answer": "Para bifes o ribeyes de 4 cm congelados al vacío, suma exactamente un 50 % adicional al tiempo mínimo del corte fresco (unos 45 a 60 minutos extra). No modifiques la temperatura del circulador y asegúrate de que la bolsa no flote con aire atrapado.",
+      "question": "¿Cuánto tiempo extra hay que sumar si el bife entra congelado al baño sous vide?"
+    },
+    {
+      "answer": "Saca el corte de la bolsa, sécalo muy bien y déjalo destapado 10 minutos a temperatura ambiente (o 5 minutos en nevera) para bajar ligeramente su superficie. Luego sella 45 segundos por lado sobre hierro fundido humeante o brasa fuerte sin moverlo.",
+      "question": "¿Cómo evitar que la carne se pase de punto al sellarla en la parrilla?"
+    }
+  ],
+  "relatedSlugs": [
+    "cuando-salar-la-carne-antes-o-despues",
+    "por-que-reposar-la-carne-despues-de-asar",
+    "que-es-el-reverse-sear-sellado-inverso",
+    "lodge-l10sk3-sarten-hierro-fundido-analisis"
+  ]
+}
