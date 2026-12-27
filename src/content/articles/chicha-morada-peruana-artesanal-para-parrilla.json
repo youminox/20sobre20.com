@@ -1,0 +1,162 @@
+{
+  "id": 80,
+  "slug": "chicha-morada-peruana-artesanal-para-parrilla",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maridaje-bebidas",
+  "title": "Chicha Morada Peruana Artesanal: Por Qué Refresca Tan Bien la Parrilla",
+  "metaDescription": "Guía completa sobre chicha morada artesanal receta: técnica paso a paso, tiempos y temperaturas exactas, tabla práctica y recomendaciones para tu parrilla.",
+  "primaryKeyword": "chicha morada artesanal receta",
+  "secondaryKeywords": [
+    "chicha morada artesanal receta guia",
+    "chicha morada artesanal receta trucos parrilla",
+    "chicha morada artesanal receta consejos"
+  ],
+  "searchIntentSummary": "Guía informativa en español orientada a resolver chicha morada artesanal receta con pasos prácticos, tabla y recomendación real.",
+  "amazonBrandsModels": [
+    "Lodge EC6D43 Esmaltada",
+    "Teakhaus End Grain"
+  ],
+  "grillSpecBadge": {
+    "capacityOrSize": "Rendimiento: 3,8 L (1 galón)",
+    "categoryFocus": "Maridaje sin alcohol para parrilla",
+    "fuelOrMaterial": "Maíz morado, piña, cítricos y hierro esmaltado",
+    "idealTemp": "Infusión 93 °C (200 °F) | Servicio 4 °C (39 °F)",
+    "keyAlert": "Añade el limón solo en frío para no amargar las antocianinas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1131,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La chicha morada artesanal refresca la parrilla porque combina acidez cítrica (pH 2,3), antocianinas del maíz morado y especias cálidas que disuelven la grasa intramuscular de cortes madurados. Servida a 4 °C (39 °F), esta receta limpia el paladar entre bocados de asado, barbacoa o costillas ahumadas sin aportar pesadez alcohólica.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de limpieza de paladar frente a cortes a la parrilla",
+    "headers": [
+      "Bebida",
+      "Temp. servicio",
+      "Agente limpiador",
+      "Corte ideal en asador"
+    ],
+    "rows": [
+      [
+        "Chicha morada artesanal",
+        "4 °C (39 °F)",
+        "Ácido cítrico y málico",
+        "Entraña, picaña y Wagyu"
+      ],
+      [
+        "Cerveza Pilsner / Lager",
+        "3-5 °C (37-41 °F)",
+        "Carbonatación y lúpulo",
+        "Chorizo y costilla de cerdo"
+      ],
+      [
+        "Tinto Malbec / Syrah",
+        "16 °C (61 °F)",
+        "Taninos y acidez media",
+        "Ojo de bife Angus 21 días"
+      ],
+      [
+        "Limonada con hierbabuena",
+        "4 °C (39 °F)",
+        "Ácido cítrico directo",
+        "Pollo y vegetales a la brasa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "analysis": "La Lodge EC6D43 resuelve el mayor fallo técnico al preparar una receta de chicha morada artesanal: la reactividad de la olla. El maíz morado es rico en antocianinas que viran a tonos grisáceos y metálicos en aluminio desnudo. Su recubrimiento vítreo interno actúa como vidrio sellado sobre hierro de 4,5 mm de espesor, manteniendo una extracción estable a 93 °C (200 °F) durante 45 minutos sin evaporación excesiva. Sus 5,68 L admiten un kilo completo de mazorcas, cáscaras de piña y especias con holgura, pasando de la cocina interior a las brasas laterales de la barbacoa.",
+      "badge": "Mejor Olla para Infusión Ácida",
+      "bestFor": "Hervir maíz morado y fruta sin reacción metálica",
+      "cons": [
+        "Peso elevado de 6,1 kg al manipularla llena para colar",
+        "Requiere evitar choques térmicos bruscos tras el hervor"
+      ],
+      "dimensionsOrWeight": "5,68 L (6 qt) | 27,3 cm diámetro | 6,1 kg (13.4 lb)",
+      "fuelOrPower": "Inducción, gas, vitrocerámica y horno hasta 260 °C (500 °F)",
+      "keySpecs": [
+        "Capacidad real de 5,68 L para 1 kg de maíz morado",
+        "Esmalte vítreo resistente a ácidos cítricos y antocianinas",
+        "Paredes de 4,5 mm con retención térmica uniforme"
+      ],
+      "material": "Hierro fundido con esmalte vítreo inerte",
+      "name": "Lodge EC6D43 Olla Holandesa Esmaltada 6 Qt",
+      "priceRange": "80 € - 110 € / $75 - $95",
+      "pros": [
+        "No altera el color violáceo ni aporta sabor metálico al caldo",
+        "Mantiene hervor suave constante de 93 °C (200 °F) con mínimo gas"
+      ],
+      "queryES": "Lodge EC6D43 olla esmaltada 6 cuartos",
+      "queryUS": "Lodge EC6D43 enameled cast iron dutch oven 6 quart"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Química del paladar: por qué corta la grasa y el humo",
+      "paragraphs": [
+        "En una sesión de parrilla con cortes de ganadería Angus o Hereford de maduración seca de 21 días, la grasa intramuscular y la costra de reacción de Maillard saturan rápido las papilas gustativas. La chicha morada aporta ácido cítrico del limón recién exprimido y ácido málico de la manzana verde, que emulsionan y barren los lípidos fundidos en boca tras cada bocado a 55 °C (131 °F).",
+        "Frente a opciones clásicas como las cervezas para carnes a la parrilla o los tintos con taninos para picaña y entraña, esta infusión cero alcohol aporta polifenoles suaves de la coronta morada y eugenol del clavo. En cortes de marmoleo extremo como Wagyu BMS 8-9 o largas jornadas de humo en pellet a 107 °C (225 °F), refresca sin competir con el sabor cárnico."
+      ]
+    },
+    {
+      "bullets": [
+        "1 kg (2,2 lb) de maíz morado seco desgranado con sus corontas partidas",
+        "350 g de cáscara y corazón de piña madura bien lavados",
+        "2 manzanas verdes o membrillos cortados en cuartos con piel",
+        "3 ramas de canela entera y 6 clavos de olor tostados",
+        "120 ml de zumo de limón sutil y 260 g de azúcar rubia"
+      ],
+      "heading": "Proporciones exactas y receta base de chicha morada artesanal",
+      "paragraphs": [
+        "Para esta guía de receta de chicha morada artesanal necesitas precisión de peso: el equilibrio entre pigmento, fruta y especia define la astringencia final en el asador. Trabaja sobre una base de 4,5 litros de agua filtrada para obtener unos 3,8 litros finales tras la reducción, logrando cuerpo suficiente para aguantar hielo grueso sin aguarse junto al calor de las brasas.",
+        "Prepara las frutas sobre una tabla densa como la Teakhaus End Grain de 3,8 cm de grosor: la fibra vertical protege el filo al cortar cáscaras duras de piña y limones sutiles sin transferir olores. Lava el maíz morado en grano y coronta antes de llevarlo al fuego, evitando restregar en exceso para no perder antocianinas superficiales."
+      ]
+    },
+    {
+      "callout": {
+        "label": "Truco de cocción",
+        "text": "Nunca hiervas el azúcar ni el limón junto al maíz morado. El calor prolongado carameliza el dulce, apaga la frescura cítrica y degrada la vitamina C, restando capacidad limpiadora frente a la grasa del asado."
+      },
+      "heading": "Control térmico: del hervor en hierro esmaltado al enfriado rápido",
+      "paragraphs": [
+        "Arranca la infusión en frío dentro de una olla esmaltada Lodge EC6D43 hasta alcanzar 100 °C (212 °F) con el maíz, la fruta y las especias sumergidos. En cuanto rompa el hervor, baja la potencia para sostener 93 °C (200 °F) tapado durante 45 minutos: un borbotón violento oxida los aromas de la canela y extrae taninos amargos de las semillas de piña.",
+        "Retira del fuego, cuela por malla fina y realiza un choque térmico sumergiendo la jarra en baño de agua con hielo antes de endulzar. Solo cuando el líquido baje de 15 °C (59 °F) incorpora el zumo de limón recién prensado. Así conservas el aroma volátil cítrico y el tono púrpura brillante para servirlo a 4 °C (39 °F) durante toda la barbacoa."
+      ]
+    },
+    {
+      "heading": "Consejos de servicio y trucos prácticos junto al asador",
+      "paragraphs": [
+        "Entre los mejores trucos de parrilla destaca congelar cubos del propio concentrado de maíz sin azúcar ni limón en bandejas de silicona. Al añadirlos en la jarra de servicio al lado del asador, la bebida se mantiene por debajo de 5 °C (41 °F) bajo el sol de verano sin diluirse ni perder densidad aromática mientras salen los cortes.",
+        "Como consejos finales de presentación, sirve en vaso ancho con media rodaja de limón y daditos de manzana verde crujiente justo al emplatar la carne reposada. Si preparas una versión de sobremesa para adultos o un asado nocturno largo, un toque de pisco quebranta de 40 % vol. a razón de 30 ml por copa respeta la fruta y prolonga el frescor."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Conservada en botella de vidrio hermética a 3-4 °C (37-39 °F), mantiene su frescor entre 3 y 4 días. Para conservar el golpe cítrico óptimo en una barbacoa, guarda la base hervida sin azúcar ni limón y mézclalos justo al momento de servir.",
+      "question": "¿Cuántos días dura la chicha morada artesanal en nevera antes de perder frescor?"
+    },
+    {
+      "answer": "Sí, puedes hervir la olla Lodge esmaltada sobre el quemador lateral de gas o la zona de brasas indirectas a 180-200 °C (356-392 °F). Mantén la tapa puesta para evitar que el humo del carbón invada la infusión dulce y controlar el hervor suave sin salpicaduras.",
+      "question": "¿Se puede preparar chicha morada usando la parrilla o el quemador lateral?"
+    },
+    {
+      "answer": "El limón sutil peruano o lima verde pequeña ofrece mayor acidez punzante y aceites esenciales florales que el limón amarillo grande. Con 120 ml por cada 3,8 litros consigues el pH necesario para cortar grasa de entraña, costillar o picaña sin tapar las notas de canela.",
+      "question": "¿Qué tipo de limón funciona mejor para equilibrar carnes grasas a la brasa?"
+    }
+  ],
+  "relatedSlugs": [
+    "maridaje-de-cervezas-con-carnes-a-la-parrilla",
+    "maridaje-picana-y-entrana-vinos-tintos",
+    "que-beber-con-wagyu-bms-8-9-para-limpiar-paladar",
+    "traeger-pro-575-analisis"
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "id": 58,
+  "slug": "tabla-temperaturas-internas-carne-res",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "punto-coccion-tecnicas",
+  "title": "Tabla de Temperaturas Internas de la Carne: Azul, Jugoso y Medio",
+  "metaDescription": "Guía completa sobre temperaturas internas carne de res: técnica paso a paso, tiempos y temperaturas exactas, tabla práctica y recomendaciones para tu parrilla.",
+  "primaryKeyword": "temperaturas internas carne de res",
+  "secondaryKeywords": [
+    "temperaturas internas carne de res guia",
+    "temperaturas internas carne de res trucos parrilla",
+    "temperaturas internas carne de res consejos"
+  ],
+  "searchIntentSummary": "Guía informativa en español orientada a resolver temperaturas internas carne de res con pasos prácticos, tabla y recomendación real.",
+  "amazonBrandsModels": [
+    "ThermoWorks Thermapen ONE",
+    "ThermoPro TP19H"
+  ],
+  "grillSpecBadge": {
+    "capacityOrSize": "Piezas de 2,5 a 5 cm",
+    "categoryFocus": "Puntos de Cocción en Res",
+    "fuelOrMaterial": "Cortes Angus/Hereford (Carbón, Gas o Pellet)",
+    "idealTemp": "49 °C a 60 °C al retirar",
+    "keyAlert": "Descontar 3–5 °C por calor residual"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1073,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para controlar las temperaturas internas carne de res en parrilla o barbacoa, retira el corte a 49 °C (120 °F) en azul, 52 °C (125 °F) jugoso, 55 °C (131 °F) punto menos y 60 °C (140 °F) término medio. El reposo elevará el centro entre 3 y 4 °C.",
+  "comparisonTable": {
+    "caption": "Tabla de temperaturas internas de carne de res (retirada y reposo)",
+    "headers": [
+      "Punto de cocción",
+      "Temp. al retirar",
+      "Temp. tras reposo",
+      "Color y textura"
+    ],
+    "rows": [
+      [
+        "Azul (Blue)",
+        "46–49 °C (115–120 °F)",
+        "49–52 °C (120–125 °F)",
+        "Centro frío, rojo vivo"
+      ],
+      [
+        "Jugoso (Rare)",
+        "50–52 °C (122–125 °F)",
+        "53–55 °C (127–131 °F)",
+        "Centro tibio, rojo intenso"
+      ],
+      [
+        "Punto menos (Med. Rare)",
+        "54–56 °C (129–133 °F)",
+        "57–59 °C (135–138 °F)",
+        "Centro rosado, grasa fundida"
+      ],
+      [
+        "Medio (Medium)",
+        "59–61 °C (138–142 °F)",
+        "63–65 °C (145–149 °F)",
+        "Rosa pálido, mordida firme"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "analysis": "El ThermoPro TP19H destaca en cualquier parrilla o barbacoa por ofrecer una velocidad de 2 a 3 segundos sin pagar el sobreprecio de gamas profesionales. Su sonda de acero inoxidable 304 con punta fina penetra lomos altos y chuletones de 4 cm sin abrir brechas por donde escape el jugo. La pantalla gira automáticamente 180 grados para leer cómodamente con la mano izquierda o derecha sobre brasas calientes. Además, su cuerpo sellado IP65 soporta lluvia ligera y lavado rápido, mientras el imán integrado permite tenerlo siempre a mano en la mesa lateral del asador.",
+      "badge": "Lectura Instantánea",
+      "bestFor": "Control térmico rápido en parrilla y asador",
+      "cons": [
+        "Bisagra algo rígida al abrir con una mano",
+        "No es apto para dejar dentro del asador cerrado"
+      ],
+      "dimensionsOrWeight": "Sonda 11 cm / 95 g",
+      "fuelOrPower": "1 pila AAA (incluida)",
+      "keySpecs": [
+        "Respuesta térmica en 2 a 3 segundos",
+        "Precisión ±0,5 °C (-50 a 300 °C)",
+        "Pantalla retroiluminada rotatoria 180° e imán trasero"
+      ],
+      "material": "Sonda de acero inoxidable 304 y carcasa ABS IP65",
+      "name": "ThermoPro TP19H",
+      "priceRange": "22–30 € / $20–$28",
+      "pros": [
+        "Punta estrecha que evita pérdida de jugos",
+        "Resistente a salpicaduras bajo el grifo (IP65)"
+      ],
+      "queryES": "ThermoPro TP19H termometro carne",
+      "queryUS": "ThermoPro TP19H meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "callout": {
+        "label": "Dato de parrilla",
+        "text": "El líquido rojo que ves en el plato al cortar un bife a 54 °C no es sangre, sino agua mezclada con mioglobina liberada tras la cocción."
+      },
+      "heading": "Qué sucede en la carne según su temperatura interna",
+      "paragraphs": [
+        "Dominar las temperaturas internas carne de res guia la textura final mucho mejor que contar minutos por lado. Entre 49 °C y 54 °C (120–129 °F), las proteínas miofibrilares conservan casi toda su agua ligada y la mioglobina mantiene un tono rojo vivo. A partir de 57 °C (135 °F), la grasa intramuscular de cortes Angus o Hereford empieza a fundirse por completo, aportando sedosidad en boca.",
+        "Cuando la pieza supera los 63 °C (145 °F), las fibras musculares se contraen con fuerza y expulsan humedad hacia la superficie. En cortes con maduración seca de 21 días, la menor presencia de agua libre acelera la subida térmica respecto a carne fresca. Por eso conviene vigilar el núcleo grado a grado si buscas un punto medio jugoso y nunca pasar accidentalmente a tres cuartos."
+      ]
+    },
+    {
+      "bullets": [
+        "Espera a que la pieza tenga al menos 2,5 cm de grosor para medir con fiabilidad.",
+        "Evita apoyar la punta metálica contra huesos o vetas gruesas de grasa.",
+        "Limpia el vástago de acero entre mediciones en cortes distintos."
+      ],
+      "heading": "Cómo medir bien y qué termómetro elegir en el asador",
+      "paragraphs": [
+        "Acertar con la sonda requiere técnica antes que fuerza. En cortes de 3 a 5 cm, como un ribeye de 450 g o un chuletón de 1 kg, inserta la aguja horizontalmente por el lateral hasta alcanzar el centro geométrico. Si pinchas desde arriba, la punta puede tocar la rejilla de hierro o atravesar bolsas de grasa que alteran la lectura real.",
+        "Entre los trucos parrilla más fiables para clavar temperaturas internas carne de res destaca usar sondas digitales rápidas. Referentes como el ThermoWorks Thermapen ONE registran en 1 segundo (±0,3 °C), mientras el ThermoPro TP19H responde en 2–3 segundos. En métodos como el sellado inverso o en asadores de pellets, vigilar la subida térmica evita arruinar la costra durante el marcado final."
+      ]
+    },
+    {
+      "heading": "El calor residual y el reposo obligatorio",
+      "paragraphs": [
+        "Un error habitual en la barbacoa es retirar el corte justo cuando la pantalla muestra la temperatura objetivo final. Por conducción térmica, el calor acumulado en los milímetros exteriores sigue viajando hacia el centro durante varios minutos tras apartar la carne de las brasas en la parrilla. En bifes de 350 a 500 g la subida oscila entre 2 y 3 °C.",
+        "En piezas gruesas con hueso de 1 a 1,4 kg, ese incremento térmico alcanza fácilmente 4 o 5 °C si cubres sin apretar. Por ello, entender por qué reposar la carne después de asar es inseparable del termómetro: cinco a diez minutos sobre tabla templada estabilizan los jugos y permiten equilibrar el punto desde antes incluso de decidir cuándo salar la pieza."
+      ]
+    },
+    {
+      "heading": "Consejos prácticos según grosor, corte y calibración",
+      "paragraphs": [
+        "Aplicar bien estos consejos de temperaturas internas carne de res exige adaptar la lectura al formato del corte. Un entrecot fino de 1,5 cm se cocina tan rápido que apenas admite sonda; resérvala para piezas de 3 cm en adelante. En cortes magros como el solomillo o lomo liso, mantén el centro en 52–54 °C para compensar la menor grasa infiltrada.",
+        "Para conservar precisión temporada tras temporada, comprueba la calibración de tu termómetro dos veces al año en un vaso con hielo picado y agua fría: la sonda debe marcar exactamente 0 °C (32 °F) tras diez segundos. Si buscas cortes con seguridad alimentaria estricta para embarazadas o niños, lleva el centro hasta 63 °C (145 °F) antes de reposar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Retira el chuletón o ribeye del asador cuando el núcleo marque entre 52 °C y 54 °C (125–129 °F). Durante los ocho minutos de reposo posteriores, el calor residual elevará el centro hasta 55–57 °C, logrando un punto menos tierno con toda la grasa intramuscular fundida.",
+      "question": "¿Cuál es la temperatura interna ideal para un chuletón o ribeye jugoso?"
+    },
+    {
+      "answer": "Sí, los rangos de cocción son idénticos, pero la carne madurada en seco durante 21 días pierde entre un 15 % y un 20 % de humedad. Al contener menos agua libre, la temperatura interna sube más rápido, así que conviene medir antes y retirar 1 °C previo.",
+      "question": "¿Sirve la misma tabla para carne madurada en seco de 21 días?"
+    },
+    {
+      "answer": "No si usas una sonda fina de 1,5 mm como las digitales actuales en lugar de trinchantes gruesos. Pinchando una o dos veces desde el lateral hacia el centro, el colágeno y las fibras se cierran alrededor de la aguja sin provocar pérdidas apreciables de humedad.",
+      "question": "¿Se pierde mucho jugo al pinchar la carne con el termómetro?"
+    }
+  ],
+  "relatedSlugs": [
+    "cuando-salar-la-carne-antes-o-despues",
+    "por-que-reposar-la-carne-despues-de-asar",
+    "que-es-el-reverse-sear-sellado-inverso",
+    "pit-boss-navigator-850-analisis"
+  ]
+}

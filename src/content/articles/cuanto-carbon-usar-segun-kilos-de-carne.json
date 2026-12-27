@@ -1,0 +1,161 @@
+{
+  "id": 103,
+  "slug": "cuanto-carbon-usar-segun-kilos-de-carne",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fuego-y-parrilla",
+  "title": "Cuánto Carbón Calcular Según los Kilos de Carne y Duración del Asado",
+  "metaDescription": "Guía completa sobre cuánto carbón usar para asado: técnica paso a paso, tiempos y temperaturas exactas, tabla práctica y recomendaciones para tu parrilla.",
+  "primaryKeyword": "cuánto carbón usar para asado",
+  "secondaryKeywords": [
+    "cuánto carbón usar para asado guia",
+    "cuánto carbón usar para asado trucos parrilla",
+    "cuánto carbón usar para asado consejos"
+  ],
+  "searchIntentSummary": "Guía informativa en español orientada a resolver cuánto carbón usar para asado con pasos prácticos, tabla y recomendación real.",
+  "amazonBrandsModels": [
+    "Fogo Super Premium Lump",
+    "Weber Briquetas 8 kg"
+  ],
+  "grillSpecBadge": {
+    "capacityOrSize": "Ratio base: 0,7 a 1,2 kg de carbón por kilo de carne",
+    "categoryFocus": "Cálculo de Carbón y Gestión de Brasas",
+    "fuelOrMaterial": "Carbón vegetal duro (quebracho/inga) y briquetas",
+    "idealTemp": "230–260 °C (450–500 °F) sellado | 120–150 °C (250–300 °F) indirecto",
+    "keyAlert": "En parrilla abierta sin tapa se pierde hasta un 35 % más de calor por convección"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 1177,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para saber cuánto carbón usar para asado, calcula 1 kg de carbón vegetal por cada kilo de carne en parrilla abierta, o 700 g en barbacoa con tapa para cocciones de hasta 90 minutos. Si el asado supera las dos horas o hay viento, añade un 30 % extra para reponer brasas.",
+  "comparisonTable": {
+    "caption": "Cantidad recomendada de carbón según peso de carne, duración y tipo de combustible",
+    "headers": [
+      "Carne y formato",
+      "Duración estimada",
+      "Carbón vegetal (parrilla abierta)",
+      "Briquetas (barbacoa con tapa)"
+    ],
+    "rows": [
+      [
+        "1,5 kg (cortes finos de 2 cm)",
+        "30–45 min",
+        "1,5–2 kg",
+        "1,2 kg (½ chimenea)"
+      ],
+      [
+        "3 kg (bife ancho / ribeye 4 cm)",
+        "60–90 min",
+        "3–3,5 kg",
+        "2–2,5 kg (1 chimenea)"
+      ],
+      [
+        "5 kg (costillar o vacío entero)",
+        "2–3 horas",
+        "5,5–6 kg (en 2 tandas)",
+        "3,5–4 kg (método serpiente)"
+      ],
+      [
+        "8 kg (evento con hueso y grasa)",
+        "4+ horas",
+        "8–9,5 kg (con recarga)",
+        "5–6 kg (control de tiro)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "analysis": "Cuando calculas carbón por kilo de carne, la densidad de la madera marca la diferencia real en el asador. Este carbón artesanal de madera dura Inga trae trozos gruesos seleccionados a mano que arden con menos ceniza y entregan calor radiante constante por encima de 350 °C (660 °F). Frente a bolsas económicas llenas de carbonilla o polvo, permite mantener una cama de brasas pareja durante dos o tres horas con menor consumo total. Funciona igual de bien en parrilla abierta de acero inoxidable 304 que en barbacoas cerámicas tipo kamado o de tapa metálica.",
+      "badge": "Mejor Carbón en Trozos Grandes",
+      "bestFor": "Sellado a alta temperatura y brasas duraderas en parrilla o kamado",
+      "cons": [
+        "Precio por kilo superior al carbón de supermercado",
+        "Requiere 15–20 minutos en chimenea para brasa uniforme"
+      ],
+      "dimensionsOrWeight": "Bolsa de 7,9 kg (17,6 lb) | Trozos de 8 a 15 cm",
+      "fuelOrPower": "Carbón vegetal en trozos XL (lump charcoal)",
+      "keySpecs": [
+        "Calibrado manual de trozos grandes (8–15 cm)",
+        "Temperatura máxima superior a 370 °C (700 °F)",
+        "Autonomía de 3 a 4 horas por carga en kamado"
+      ],
+      "material": "Madera dura densa (Inga) 100 % natural sin aglutinantes",
+      "name": "Fogo Super Premium Lump",
+      "priceRange": "30–42 € / $30–$40 USD",
+      "pros": [
+        "Chispa mínima y baja producción de ceniza frente al carbón comercial",
+        "Trozos densos que mantienen flujo de aire sin ahogar el tiro"
+      ],
+      "queryES": "Fogo Super Premium Lump",
+      "queryUS": "Fogo Super Premium Lump Charcoal"
+    }
+  ],
+  "sections": [
+    {
+      "bullets": [
+        "Parrilla abierta (tipo argentina o uruguaya): 1 a 1,2 kg de carbón por kilo de carne.",
+        "Barbacoa con tapa metálica (57 cm): 700 a 800 g de carbón por kilo de carne.",
+        "Kamado cerámico de pared gruesa: 500 a 600 g gracias a su retención térmica.",
+        "Factor climático: suma un 20–30 % extra con viento lateral o temperatura ambiente bajo 10 °C (50 °F)."
+      ],
+      "heading": "Fórmula base: cuántos kilos de carbón necesitas según carne y asador",
+      "paragraphs": [
+        "En cualquier guía práctica para saber cuánto carbón usar para asado, el punto de partida es la proporción 1:1 en parrilla abierta sin tapa: 1 kg de carbón vegetal denso por cada kilo de carne. Este margen cubre los 15 minutos iniciales de precalentado de los barrotes —especialmente en rejillas de acero inoxidable 304 de 8 mm o hierro fundido— y garantiza brasa blanca sostenida durante 60 minutos.",
+        "Si cocinas en barbacoa con tapa o kamado, la eficiencia térmica cambia por completo porque regulas el oxígeno mediante las ventilas. En ese caso basta con 700 g de carbón por kilo de carne para alcanzar 230–260 °C (450–500 °F) a nivel de rejilla. Como referencia rápida, una chimenea de encendido estándar de 17 cm de diámetro carga exactamente 2 kg de carbón."
+      ]
+    },
+    {
+      "callout": {
+        "label": "Consejo de steakhouse",
+        "text": "Si combinas sellado fuerte y cocción lenta, usa una base de 70 % briquetas para estabilidad térmica y añade 30 % de carbón vegetal en trozos grandes para aroma a brasa y golpe de calor final."
+      },
+      "heading": "Carbón vegetal en trozos frente a briquetas prensadas según la duración",
+      "paragraphs": [
+        "El tipo de combustible altera tanto la cantidad necesaria como el ritmo de consumo. El carbón vegetal de madera dura —quebracho blanco, encina o Inga como Fogo Super Premium Lump— prende en 15 minutos y supera los 340 °C (645 °F) para sellar cortes gruesos con costra Maillard marcada. Sin embargo, en parrilla abierta consume más rápido sus bordes y pide reposición a partir de los 75 minutos.",
+        "Las briquetas de alta densidad, como las Weber Briquetas 8 kg, ofrecen una geometría uniforme que rinde más en peso cuando el asado se alarga. Un solo paquete de 8 kg permite tres o cuatro sesiones de 2 kg, manteniendo 120–135 °C (250–275 °F) durante 3 horas continuas en cocción indirecta. Su contrapartida es un encendido más lento, de unos 25 minutos hasta cubrirse de ceniza gris."
+      ]
+    },
+    {
+      "heading": "Ajuste por grosor del corte, hueso y tiempo en parrilla",
+      "paragraphs": [
+        "No consume la misma brasa 3 kg de entraña de 1,5 cm que 3 kg de costillar o bife ancho de 5 cm con hueso. Los cortes finos y embutidos están listos en 15–25 minutos a fuego fuerte (240 °C / 465 °F), por lo que basta una cama fina de brasas de 4 cm de espesor bajo la mitad de la superficie útil.",
+        "En piezas Angus o Hereford con maduración seca de 21 días, la menor humedad superficial acelera el dorado y exige fuego en dos zonas para respetar los 54 °C (130 °F) internos. Crea una zona directa para sellar 3 minutos por lado y otra indirecta a 130 °C (265 °F). Si rematas en una sartén de hierro fundido bien curada sobre la brasa, calcula un 15 % extra."
+      ]
+    },
+    {
+      "heading": "Trucos de parrilla: encendido limpio, reposición y ahorro de carbón",
+      "paragraphs": [
+        "Uno de los mejores trucos de parrilla para no desperdiciar combustible es saber encender el carbón sin líquido inflamable usando chimenea metálica y pastillas vegetales. Así evitas sabores químicos y enciendes toda la carga de golpe, aprovechando el 100 % de las calorías desde el minuto uno sin tener que quemar carbón extra esperando a que se evaporen los hidrocarburos.",
+        "Para asados de más de dos horas, nunca eches carbón frío directo sobre la carne: enciende un 30 % adicional en el brasero lateral o en la chimenea 20 minutos antes de que caiga la temperatura de la rejilla. Y si calculaste demasiada carne al planificar la compra, protege los cortes sobrantes sellándolos con envasadoras al vacío en lugar de forzar brasas innecesarias."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Para 5 kg de carne en parrilla abierta sin tapa necesitas entre 5,5 y 6 kg de carbón vegetal, repartidos en una carga inicial de 4 kg y una reposición lateral de 1,5–2 kg. En barbacoa cerrada con tapa o kamado bastan 3,5 a 4 kg gracias al control de tiro.",
+      "question": "¿Cuántos kilos de carbón necesito para 5 kilos de carne?"
+    },
+    {
+      "answer": "Un kilo de carbón vegetal de madera dura entrega entre 45 y 60 minutos de calor útil a 220–260 °C (430–500 °F) en parrilla abierta. Si usas briquetas prensadas en una barbacoa con tapa y ventilas semicerradas, ese mismo kilo puede sostener brasa estable entre 75 y 100 minutos.",
+      "question": "¿Cuánto tiempo dura 1 kilo de carbón en el asador?"
+    },
+    {
+      "answer": "Para cocciones cortas bajo una hora o sellados intensos a más de 300 °C (570 °F), conviene el carbón vegetal en trozos grandes porque responde rápido y genera poca ceniza. Si planeas asados de tres horas o más a temperatura estable, las briquetas rinden más y facilitan el cálculo por unidades.",
+      "question": "¿Es mejor usar carbón vegetal o briquetas para calcular menos merma?"
+    }
+  ],
+  "relatedSlugs": [
+    "como-curar-sarten-de-hierro-fundido",
+    "como-encender-carbon-sin-liquido-inflamable",
+    "como-limpiar-sarten-hierro-fundido-sin-quitar-curado",
+    "mejores-envasadoras-al-vacio-carne"
+  ]
+}

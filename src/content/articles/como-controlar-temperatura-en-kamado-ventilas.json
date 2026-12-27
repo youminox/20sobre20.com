@@ -1,0 +1,160 @@
+{
+  "id": 88,
+  "slug": "como-controlar-temperatura-en-kamado-ventilas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fuego-y-parrilla",
+  "title": "Cómo Regular las Ventilas de un Kamado para 110 °C o 350 °C",
+  "metaDescription": "Guía completa sobre controlar temperatura en kamado: técnica paso a paso, tiempos y temperaturas exactas, tabla práctica y recomendaciones para tu parrilla.",
+  "primaryKeyword": "controlar temperatura en kamado",
+  "secondaryKeywords": [
+    "controlar temperatura en kamado guia",
+    "controlar temperatura en kamado trucos parrilla",
+    "controlar temperatura en kamado consejos"
+  ],
+  "searchIntentSummary": "Guía informativa en español orientada a resolver controlar temperatura en kamado con pasos prácticos, tabla y recomendación real.",
+  "amazonBrandsModels": [
+    "Kamado Joe Classic III",
+    "Inkbird IBT-4XS"
+  ],
+  "grillSpecBadge": {
+    "capacityOrSize": "Parrilla estándar de 46 cm (18\")",
+    "categoryFocus": "Control térmico en kamado cerámico",
+    "fuelOrMaterial": "Cerámica de 2,5 cm y carbón vegetal grueso",
+    "idealTemp": "110 °C (low & slow) / 350 °C (sellado)",
+    "keyAlert": "Cierra ventilas 15 °C antes del objetivo para evitar sobrecalentamiento."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "readTime": "6 min de lectura",
+  "wordCount": 1124,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para controlar la temperatura en un kamado regula primero el tiro inferior, que define el flujo de oxígeno al carbón, y afina con la ventila superior. Para 110 °C (230 °F) deja apenas 2 a 3 mm abiertos abajo y arriba; para 350 °C (660 °F) abre ambas ventilas al máximo tras estabilizar la brasa.",
+  "comparisonTable": {
+    "caption": "Apertura aproximada de ventilas en kamado estándar de 46 cm",
+    "headers": [
+      "Objetivo térmico",
+      "Ventila inferior",
+      "Ventila superior",
+      "Uso en parrilla"
+    ],
+    "rows": [
+      [
+        "110 °C (230 °F)",
+        "2–3 mm",
+        "2–3 mm (media luna)",
+        "Ahumado lento de costillas o brisket"
+      ],
+      [
+        "175 °C (350 °F)",
+        "10–15 mm",
+        "1/4 abierta",
+        "Pollo entero o asado indirecto"
+      ],
+      [
+        "230 °C (450 °F)",
+        "25–30 mm",
+        "1/2 abierta",
+        "Verduras, pescados y cortes medios"
+      ],
+      [
+        "350 °C (660 °F)",
+        "100 % abierta",
+        "100 % abierta",
+        "Sellado en hierro fundido y pizza"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "analysis": "El Inkbird IBT-4XS resuelve el mayor obstáculo al controlar temperatura en kamado: la diferencia térmica entre la cúpula y la rejilla. Gracias a su pinza metálica para parrilla y sus cuatro sondas de acero inoxidable, monitorizas en el móvil tanto los 110 °C reales del ambiente como el punto interno de la carne sin romper el sellado térmico. Su batería recargable de 1000 mAh supera las 40 horas de uso continuo y la base imantada se fija con firmeza a la mesa auxiliar de la barbacoa. Solo evita dejarlo instalado durante sellados extremos a 350 °C.",
+      "badge": "Mejor aliado de control térmico",
+      "bestFor": "Vigilar parrilla a 110 °C y punto interno sin abrir la tapa",
+      "cons": [
+        "No soporta sellados directos a 350 °C (límite continuo de 250 °C)",
+        "La conexión Bluetooth pierde alcance tras muros gruesos de hormigón"
+      ],
+      "dimensionsOrWeight": "8,3 x 8,3 x 2,9 cm / 380 g",
+      "fuelOrPower": "Batería recargable Li-ion 1000 mAh (USB-C)",
+      "keySpecs": [
+        "Rango continuo: 0 a 250 °C (picos 300 °C)",
+        "4 canales con pinza ambiental para rejilla",
+        "Alcance Bluetooth de hasta 50 metros sin obstáculos"
+      ],
+      "material": "Carcasa ABS con base magnética y 4 sondas de acero inoxidable",
+      "name": "Inkbird IBT-4XS Termómetro Digital Bluetooth con 4 Sondas",
+      "priceRange": "45–60 € / $45–$60 USD",
+      "pros": [
+        "Permite leer la temperatura real de parrilla sin levantar la cúpula ni alterar el tiro",
+        "Alarmas programables de rango alto y bajo ideales para ahumados nocturnos"
+      ],
+      "queryES": "Inkbird IBT-4XS",
+      "queryUS": "Inkbird IBT-4XS"
+    }
+  ],
+  "sections": [
+    {
+      "callout": {
+        "label": "Regla de los 15 °C",
+        "text": "Reduce las ventilas al ajuste objetivo cuando el termómetro marque 15 °C menos de la temperatura deseada; la inercia de la cerámica completará la subida."
+      },
+      "heading": "Cómo funciona el flujo de aire entre la ventila inferior y la superior",
+      "paragraphs": [
+        "El secreto para controlar la temperatura en kamado está en entender la relación entre ambas tomas de aire. La compuerta inferior de acero inoxidable regula cuánto oxígeno entra por debajo de la rejilla de hierro fundido para avivar el carbón vegetal en trozos grandes. La ventila superior, como la Kontrol Tower de aluminio en un Kamado Joe Classic III, actúa como freno de salida del calor.",
+        "La pared cerámica de entre 2,5 y 3 cm de espesor almacena muchísima energía térmica y reacciona con lentitud. Si subes demasiado rápido la temperatura, enfriar el asador lleva más de 40 minutos. Por eso esta guía prioriza un ascenso progresivo: enciende el carbón sin líquidos inflamables, deja la cúpula abierta diez minutos y empieza a cerrar tiros antes de alcanzar tu marca."
+      ]
+    },
+    {
+      "heading": "Ajuste fino para cocinar a 110 °C (low & slow) sin oscilaciones",
+      "paragraphs": [
+        "Para ahumar un costillar o una pieza gruesa a 110 °C (230 °F) necesitas un foco pequeño de brasa y cero corrientes parásitas. Enciende un único punto en el centro del carbón vegetal y coloca los deflectores cerámicos una vez que el fuego prenda con firmeza. Así evitas que la masa térmica excesiva dispare la cámara hacia los 160 °C desde el arranque.",
+        "Cuando la aguja llegue a unos 95 °C (203 °F), desliza la ventila inferior hasta dejar una rendija de 2 a 3 mm y cierra el regulador superior casi por completo, dejando apenas una media luna estrecha. Espera de 15 a 20 minutos entre cada microajuste: abrir la tapa para mirar inyecta oxígeno de golpe y arruina la estabilidad lograda."
+      ]
+    },
+    {
+      "bullets": [
+        "Usa carbón en trozos grandes (5 a 10 cm) para mantener huecos de aire.",
+        "Evita cerrar de golpe tras sellar a 350 °C: haz el burp abriendo 5 cm primero.",
+        "Comprueba el ajuste de la junta de fibra de vidrio o malla metálica cada temporada."
+      ],
+      "heading": "Cómo subir a 350 °C para sellar carnes y hornear en parrilla",
+      "paragraphs": [
+        "Alcanzar 350 °C (660 °F) exige combustible limpio y libre de ceniza que bloquee el tiro inferior. Antes de encender, remueve el carbón viejo para que caiga el polvo al cenicero y añade trozos densos de quebracho o encina. Enciende dos o tres puntos distintos y mantén la tapa levantada unos ocho minutos hasta lograr un núcleo de brasa viva.",
+        "Baja la cúpula y abre al 100 % tanto la compuerta inferior como la salida superior —en algunos modelos incluso girando la tapa principal de la ventila—. En 12 a 15 minutos el domo alcanza los 350 °C ideales para sellar un bife grueso en sartén de hierro fundido bien curada o cocer pizza sobre piedra refractaria."
+      ]
+    },
+    {
+      "heading": "Errores comunes y trucos de parrilla para estabilizar la brasa",
+      "paragraphs": [
+        "Muchos cocineros persiguen la temperatura moviendo las dos ventilas cada cinco minutos, lo que genera un efecto péndulo constante. Otro fallo habitual es fiarse solo del termómetro analógico de la cúpula, que puede variar entre 15 y 25 °C respecto a la altura real de la rejilla, sobre todo al usar deflectores de calor en cocciones indirectas.",
+        "Uno de los mejores trucos de parrilla y consejos para controlar temperatura en kamado es usar una sonda digital doble: una pinza mide la parrilla exacta y la otra vigila el corazón de la carne. Si te pasas de calor, no cierres por completo las ventilas ni eches agua; cierra hasta dejar 1 mm, retira el alimento unos minutos y espera que baje."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Ambas trabajan en conjunto, pero la ventila inferior manda sobre el caudal grueso de oxígeno que llega al carbón. Úsala para saltos grandes de temperatura. La ventila superior sirve para el ajuste fino de 5 a 10 °C y retiene humedad en cocciones largas a 110 °C.",
+      "question": "¿Qué ventila controla más la temperatura en un kamado, la superior o la inferior?"
+    },
+    {
+      "answer": "Cierra la ventila inferior y superior a una rendija de 1 a 2 mm, nunca a cero para evitar humo acre por combustión ahogada. Si subió por encima de 160 °C, coloca un deflector frío o una bandeja con agua tibia para absorber calor cerámico lentamente.",
+      "question": "¿Cómo bajo la temperatura de mi asador kamado si me pasé de 110 °C?"
+    },
+    {
+      "answer": "Subir es mucho más rápido que bajar: abriendo ambas ventilas al 100 % y retirando los deflectores cerámicos, un kamado con carbón vegetal suficiente pasa de 110 °C a 350 °C en unos 10 a 15 minutos, listo para sellar cortes en parrilla o hierro.",
+      "question": "¿Cuánto tarda un kamado en pasar de 110 °C a 350 °C para sellar?"
+    }
+  ],
+  "relatedSlugs": [
+    "como-curar-sarten-de-hierro-fundido",
+    "como-encender-carbon-sin-liquido-inflamable",
+    "como-limpiar-sarten-hierro-fundido-sin-quitar-curado",
+    "mejores-parrillas-electricas-sin-humo"
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "id": 67,
+  "slug": "t-bone-vs-porterhouse-diferencias",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cortes-de-carne",
+  "title": "T-Bone vs Porterhouse: Diferencia en el Lomo y Cómo Cocinarlos",
+  "metaDescription": "Guía completa sobre t-bone vs porterhouse: técnica paso a paso, tiempos y temperaturas exactas, tabla práctica y recomendaciones para tu parrilla.",
+  "primaryKeyword": "t-bone vs porterhouse",
+  "secondaryKeywords": [
+    "t-bone vs porterhouse guia",
+    "t-bone vs porterhouse trucos parrilla",
+    "t-bone vs porterhouse consejos"
+  ],
+  "searchIntentSummary": "Guía informativa en español orientada a resolver t-bone vs porterhouse con pasos prácticos, tabla y recomendación real.",
+  "amazonBrandsModels": [
+    "ThermoPro TP19H",
+    "Lodge L10SK3"
+  ],
+  "grillSpecBadge": {
+    "capacityOrSize": "450 g a 1,1 kg | Grosor 3,8-5 cm",
+    "categoryFocus": "Cortes con hueso (lomo corto)",
+    "fuelOrMaterial": "Carbón vegetal duro o hierro fundido",
+    "idealTemp": "54 °C (129 °F) término medio-rojo",
+    "keyAlert": "Retirar del fuego 3 °C antes del punto final por calor residual"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1091,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia principal en el debate t-bone vs porterhouse está en el tamaño del solomillo o filete mignon. Según el estándar USDA, el porterhouse procede de la parte trasera del lomo corto y exige al menos 3,2 cm (1,25 pulgadas) de grosor en el lomo fino, mientras que el T-bone mide entre 1,3 y 3 cm.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: T-Bone vs Porterhouse en la parrilla",
+    "headers": [
+      "Característica",
+      "T-Bone",
+      "Porterhouse",
+      "Impacto en cocción"
+    ],
+    "rows": [
+      [
+        "Ancho del solomillo (USDA)",
+        "1,3 a 3 cm (0,5-1,24 in)",
+        "Mínimo 3,2 cm (1,25 in)",
+        "El lomo fino cuece más rápido"
+      ],
+      [
+        "Peso habitual por pieza",
+        "450 a 680 g",
+        "750 g a 1,1 kg",
+        "Requiere doble zona de calor"
+      ],
+      [
+        "Grosor óptimo recomendado",
+        "3,5 a 4 cm",
+        "4,5 a 5,5 cm",
+        "Evita sobrecocer el interior"
+      ],
+      [
+        "Temperatura de retiro",
+        "51-52 °C (124-126 °F)",
+        "50-51 °C (122-124 °F)",
+        "Reposo 8-10 min sube 3 °C"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "analysis": "En un corte con hueso en T trabajas dos músculos con distinta grasa y ritmo térmico: el bife angosto y el solomillo magro. Con el ThermoPro TP19H obtienes lecturas en 2 a 3 segundos sobre la parrilla sin quemarte la mano ni perder humedad al pinchar. Su sonda cónica de acero inoxidable 304 permite comprobar el centro del filete mignon —que suele adelantarse 3 °C— y retirarlo a 51 °C (124 °F) exactos antes de pasarte. La protección IP65 resiste salpicaduras de grasa y lluvia, superando a modelos básicos de lectura lenta.",
+      "badge": "Control térmico de precisión",
+      "bestFor": "Medir por separado el solomillo y el lomo en cortes gruesos",
+      "cons": [
+        "No es apto para dejarlo fijo dentro del asador cerrado",
+        "Requiere calibración ocasional si sufre caídas fuertes"
+      ],
+      "dimensionsOrWeight": "Sonda de 10,2 cm / 130 g",
+      "fuelOrPower": "1 pila AAA incluida",
+      "keySpecs": [
+        "Lectura en 2-3 segundos (±0,5 °C de precisión)",
+        "Rango de -50 °C a 300 °C (-58 °F a 572 °F)",
+        "Pantalla retroiluminada auto-rotatoria 180° y parte trasera magnética"
+      ],
+      "material": "Acero inoxidable 304 (sonda) y carcasa impermeable IP65",
+      "name": "ThermoPro TP19H Termómetro Digital de Lectura Instantánea",
+      "priceRange": "20-30 € / $18-$25 USD",
+      "pros": [
+        "Sonda ultrafina de 1,7 mm que no desgarra ni pierde jugos",
+        "Permite vigilar ambos lados del hueso en segundos sobre brasas"
+      ],
+      "queryES": "ThermoPro TP19H",
+      "queryUS": "ThermoPro TP19H"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Anatomía del lomo corto: dónde nace la diferencia",
+      "paragraphs": [
+        "Ambos cortes nacen del short loin o lomo corto de la res, divididos por una vértebra lumbar con forma de T. En el lado grande se ubica el entrecot o bife de chorizo —hermano magro del ribeye—, mientras que en el lado pequeño aparece el solomillo o lomo fino. Al avanzar hacia la cadera, ese músculo tierno se ensancha drásticamente, dando origen al porterhouse.",
+        "En esta guía de t-bone vs porterhouse conviene revisar primero la infiltración y el origen del animal. En ganadería Angus o Hereford con maduración seca de 21 días, la pérdida de humedad concentra el sabor a nuez y ablanda el bife angosto, haciendo que un T-bone bien marmolado rivalice en terneza con un corte tomahawk de mayor calibre."
+      ]
+    },
+    {
+      "bullets": [
+        "Mínimo 3,8 cm de grosor para garantizar centro jugoso y costra crujiente.",
+        "Color rojo cereza brillante con grasa firme color marfil o crema.",
+        "Hueso limpio en el borde, sin exceso de cartílago ni cortes irregulares.",
+        "Saca la carne de la nevera 45 minutos antes y sécala bien con papel."
+      ],
+      "heading": "Cómo elegir entre T-Bone y Porterhouse al comprar",
+      "paragraphs": [
+        "El grosor manda mucho más que el peso en la etiqueta. Un corte inferior a 2,5 cm se cocina demasiado rápido y termina seco antes de desarrollar una costra Maillard decente. Pide al carnicero piezas de 4 a 5 cm de espesor y verifica que el hueso no presente astillas ni zonas oscuras por oxidación excesiva.",
+        "Si buscas compartir una sola pieza en el asador entre dos personas con hambre o combinar con cortes de fibra larga como entraña fina y vacío, el porterhouse reparte porciones generosas de ambos músculos. Para raciones individuales en barbacoa, el T-bone ofrece equilibrio entre coste, tamaño manejable y grasa lateral en el lomo."
+      ]
+    },
+    {
+      "callout": {
+        "label": "Consejo de steakhouse",
+        "text": "Inclina ligeramente el corte hacia el lado del bife de chorizo durante la fase indirecta: el hueso actuará como escudo térmico protegiendo el delicado solomillo de pasarse."
+      },
+      "heading": "Trucos de parrilla: sellado inverso y gestión de dos músculos",
+      "paragraphs": [
+        "El reto real en t-bone vs porterhouse y sus trucos de parrilla está en el hueso en T, que aísla el calor, y en la asimetría entre músculos. El solomillo casi no tiene grasa intramuscular y alcanza el punto medio-rojo mucho antes que el bife angosto. Para evitar que un lado quede seco, nunca cocines piezas gruesas a fuego directo continuo.",
+        "Usa el método de sellado inverso sobre carbón vegetal de quebracho o encina a fuego indirecto de 120 °C (250 °F), orientando el bife hacia las brasas y el filete hacia la zona fría. Al llegar a 46 °C (115 °F), pasa la pieza 60 segundos por lado a brasa viva sobre 260 °C (500 °F) o en una sartén de hierro fundido Lodge L10SK3 humeante."
+      ]
+    },
+    {
+      "heading": "Consejos de temperatura, reposo y corte en tabla",
+      "paragraphs": [
+        "Entre los mejores consejos para t-bone vs porterhouse destaca respetar la inercia térmica tras salir del asador. Retira la carne a 51 °C (124 °F) para término medio-rojo (medium rare) o a 55 °C (131 °F) para término medio. Durante los 8 minutos de reposo sobre rejilla tibia —sin envolver herméticamente en aluminio—, el centro subirá unos 3 °C adicionales.",
+        "Para servir, apoya la pieza en una tabla acanalada y desliza un cuchillo cebollero afilado pegado al hueso para separar primero el solomillo entero y luego el lomo. Corta cada músculo en medallones transversales de 1,5 cm contra la fibra, recompón la forma original junto al hueso y remata con sal en escamas y pimienta negra recién molida."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Ambos ofrecen exactamente la misma terneza por fibra porque provienen del mismo lomo corto. La diferencia está en la proporción: el porterhouse contiene una pieza mucho mayor del solomillo o filete mignon, que es el músculo más blando de la res, ideal si prefieres bocado suave sobre sabor intenso.",
+      "question": "¿Cuál es más tierno, el T-Bone o el Porterhouse?"
+    },
+    {
+      "answer": "En sellado inverso a 120 °C (250 °F) tarda entre 25 y 35 minutos en alcanzar los 46 °C internos, más 2 minutos totales de sellado fuerte sobre brasas a 260 °C (500 °F). Nunca te guíes solo por el reloj: usa siempre un termómetro digital de lectura rápida.",
+      "question": "¿Cuánto tiempo se cocina un Porterhouse de 5 cm a la parrilla?"
+    },
+    {
+      "answer": "El hueso conduce el calor más lento que la carne. Para corregirlo, atempera la pieza 45 minutos fuera del refrigerador, usa grosor uniforme y aplica calor indirecto constante antes del sellado final. También ayuda colocar el borde del hueso ligeramente más cerca del foco de brasa.",
+      "question": "¿Cómo evitar que la carne pegada al hueso quede cruda?"
+    }
+  ],
+  "relatedSlugs": [
+    "bife-de-chorizo-vs-ribeye-diferencias",
+    "entrana-fina-vs-vacio-diferencias",
+    "que-es-el-corte-tomahawk-peso-coccion",
+    "mejor-carbon-vegetal-para-parrilla"
+  ]
+}

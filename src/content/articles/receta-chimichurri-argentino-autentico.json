@@ -1,0 +1,160 @@
+{
+  "id": 56,
+  "slug": "receta-chimichurri-argentino-autentico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "salsas-guarniciones",
+  "title": "Chimichurri Clásico para Parrilla: Proporciones Exactas y Reposo",
+  "metaDescription": "Guía completa sobre receta chimichurri auténtico: técnica paso a paso, tiempos y temperaturas exactas, tabla práctica y recomendaciones para tu parrilla.",
+  "primaryKeyword": "receta chimichurri auténtico",
+  "secondaryKeywords": [
+    "receta chimichurri auténtico guia",
+    "receta chimichurri auténtico trucos parrilla",
+    "receta chimichurri auténtico consejos"
+  ],
+  "searchIntentSummary": "Guía informativa en español orientada a resolver receta chimichurri auténtico con pasos prácticos, tabla y recomendación real.",
+  "amazonBrandsModels": [
+    "Victorinox Fibrox 20 cm",
+    "John Boos Maple R03"
+  ],
+  "grillSpecBadge": {
+    "capacityOrSize": "Rendimiento: ~350 ml (8-10 porciones)",
+    "categoryFocus": "Salsa de Asador y Steakhouse (En Frío)",
+    "fuelOrMaterial": "Aceite Neutro 60 % / Vinagre Tinto 25 % / Salmuera 15 %",
+    "idealTemp": "Servicio: 18-20 °C (64-68 °F) | Conservación: 4 °C (39 °F)",
+    "keyAlert": "Nunca uses procesadora eléctrica: oxida la clorofila del perejil y amarga la base."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1156,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una receta chimichurri auténtico equilibrada mezcla 45 g de perejil picado a cuchillo, 15 g de ajo, 10 g de orégano y 8 g de ají molido hidratados en 40 ml de salmuera tibia. Añade 180 ml de aceite neutro, 75 ml de vinagre tinto y reposa 24 horas a 4 °C (39 °F).",
+  "comparisonTable": {
+    "caption": "Proporciones base y parámetros técnicos según el uso en parrilla o barbacoa",
+    "headers": [
+      "Variante",
+      "Relación Aceite / Vinagre",
+      "Temperatura y Reposo",
+      "Corte Recomendado"
+    ],
+    "rows": [
+      [
+        "Clásico pampeano (mesa)",
+        "2,4 : 1 (girasol + tinto)",
+        "24 h a 4 °C (39 °F)",
+        "Vacío, entraña y asado de tira"
+      ],
+      [
+        "Pincelado en asador",
+        "3 : 1 (maíz + manzana)",
+        "12 h a 4 °C (39 °F)",
+        "Costillar lento a 135 °C (275 °F)"
+      ],
+      [
+        "Ahumado con pimentón",
+        "2,2 : 1 (canola + jerez)",
+        "36 h a 4 °C (39 °F)",
+        "Bife ancho o picanha sellada"
+      ],
+      [
+        "Fresco rápido (emergencia)",
+        "2 : 1 + salmuera 45 °C",
+        "2 h a 18 °C (64 °F)",
+        "Choripán y mollejas a la brasa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "analysis": "Picar perejil de hoja plana con una procesadora rompe las paredes celulares y libera enzimas que oscurecen la salsa en pocas horas. El Victorinox Fibrox Pro de 20 cm resuelve este problema gracias a su hoja fina de acero X50CrMoV15 con dureza de 55-56 HRC, capaz de ejecutar cortes limpios en balanceo sin machacar la hierba. Su mango de elastómero termoplástico no resbala aunque trabajes con grasa o aceite cerca del asador. Para un rendimiento constante en una receta chimichurri auténtico, conviene apoyarlo sobre una tabla de arce de grano final estable como la John Boos Maple R03.",
+      "badge": "Corte Limpio Sin Oxidar",
+      "bestFor": "Picar perejil y ajo sin aplastar fibras",
+      "cons": [
+        "Requiere asentado periódico para sostener el corte fino"
+      ],
+      "dimensionsOrWeight": "Hoja 20 cm (8 in) / Peso 170 g",
+      "fuelOrPower": "Manual (filo liso 15°-20° por lado)",
+      "keySpecs": [
+        "Acero suizo X50CrMoV15 de fácil asentado con chaira",
+        "Empuñadura Fibrox antideslizante apta para manos húmedas",
+        "Lomo rígido de 2,5 mm estable para picado en balanceo"
+      ],
+      "material": "Acero inoxidable X50CrMoV15 (55-56 HRC) y mango TPE",
+      "name": "Victorinox Fibrox Pro Cuchillo de Chef 20 cm",
+      "priceRange": "38 € - 50 € / $40 - $55 USD",
+      "pros": [
+        "Mantiene filo limpio para no macerar el perejil",
+        "Ergonomía segura junto a la parrilla o tabla aceitada"
+      ],
+      "queryES": "Victorinox Fibrox 20 cm",
+      "queryUS": "Victorinox Fibrox Pro 8 inch"
+    }
+  ],
+  "sections": [
+    {
+      "bullets": [
+        "45 g de perejil fresco de hoja plana (solo hojas y tallos tiernos)",
+        "15 g de ajo morado picado fino y 10 g de orégano seco de monte",
+        "8 g de ají molido argentino (o hojuelas de guindilla suave) y 12 g de sal entrefina",
+        "180 ml de aceite neutro, 75 ml de vinagre de vino tinto y 40 ml de salmuera tibia"
+      ],
+      "heading": "Proporciones exactas y el papel de la salmuera tibia",
+      "paragraphs": [
+        "La base de una receta chimichurri auténtico reside en rehidratar los aromáticos secos antes de añadir la grasa. Si mezclas orégano y ají molido directo en aceite, las hojas quedan rígidas y el picante no se distribuye. Disuelve 12 g de sal entrefina en 40 ml de agua caliente a 60 °C (140 °F) e hidrata 10 g de orégano, 8 g de ají molido y 2 g de pimienta negra durante 10 minutos.",
+        "Una vez tibia la pasta a unos 25 °C (77 °F), incorpora 75 ml de vinagre de vino tinto para fijar la acidez y disolver los compuestos hidrosolubles del ajo (15 g). Cierra la fórmula con 180 ml de aceite de girasol o canola, evitando el oliva virgen extra muy amargo o que solidifica en nevera a 4 °C (39 °F), detalle clave en esta guía de receta chimichurri auténtico."
+      ]
+    },
+    {
+      "heading": "Corte a cuchillo, tabla estable y control de oxidación",
+      "paragraphs": [
+        "El error más habitual en la parrilla o barbacoa es triturar el perejil con batidora. El roce de las cuchillas a altas revoluciones calienta la savia, rompe los cloroplastos y convierte el verde brillante en un puré pardo y amargo. Seca bien las hojas tras lavarlas y pícalas en cortes de 2 mm con un cuchillo bien asentado como el Victorinox Fibrox 20 cm.",
+        "Trabaja siempre sobre una superficie pesada que absorba el impacto sin mellar el filo ni moverse en la mesada. Una tabla gruesa de arce norteamericano como la John Boos Maple R03 (5,7 cm de espesor y superficie amplia) evita que la humedad se acumule y permite recoger cada gramo de ajo picado. Estos trucos de parrilla para una receta chimichurri auténtico garantizan textura suelta en cada cucharada."
+      ]
+    },
+    {
+      "callout": {
+        "label": "Regla de Higiene",
+        "text": "Al contener ajo crudo y perejil fresco en aceite, conserva siempre el frasco refrigerado a 4 °C (39 °F) y consúmelo dentro de los 14 días posteriores."
+      },
+      "heading": "Maduración en frío y temperatura de servicio",
+      "paragraphs": [
+        "Un chimichurri recién hecho sabe desconectado: predomina el picor crudo del ajo y la punzada del vinagre. El reposo mínimo de 24 horas en frasco de vidrio hermético a 4 °C (39 °F) atenúa la alicina agresiva y permite que el aceite absorba el carvacrol del orégano y la capsaicina del ají. A las 48 horas alcanza su equilibrio óptimo de steakhouse.",
+        "Antes de encender la barbacoa o el asador, retira el frasco del refrigerador con 45 minutos de antelación para que alcance 18-20 °C (64-68 °F). Si el aderezo está demasiado frío, apaga la costra Maillard de cortes como entraña o bife ancho madurado 21 días en seco. Revuelve desde el fondo con cuchara limpia antes de servir."
+      ]
+    },
+    {
+      "heading": "Aplicación correcta en asador, bife y guarniciones",
+      "paragraphs": [
+        "Usa el chimichurri principalmente en mesa sobre carne ya reposada tras sellar a 230-260 °C (450-500 °F). Si lo untas directamente sobre brasas vivas antes de tiempo, el ajo picado se quema por encima de 165 °C (330 °F) y aporta amargor. En cocciones largas a fuego indirecto de 130-140 °C (265-285 °F), pincela solo durante los últimos 10 minutos.",
+        "Combina el plato con cortes vacunos Angus o Hereford al punto, o úsalo en parrillas eléctricas sin humo donde falta el aroma de leña. Para una mesa completa de asador, alterna esta salsa con una salsa criolla peruana fresca, mantequilla compuesta de ajo asado sobre el bife caliente o unas papas amarillas fritas crujientes: tres consejos clave al servir tu receta chimichurri auténtico."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "El aceite de oliva virgen extra posee polifenoles intensos que compiten con el orégano y el perejil, además de solidificarse cuando refrigeras el frasco a 4 °C (39 °F). Un aceite de girasol o canola mantiene la salsa fluida y respeta el perfil herbal original.",
+      "question": "¿Por qué no se recomienda usar aceite de oliva virgen extra en el chimichurri clásico?"
+    },
+    {
+      "answer": "Bien cubierto por una película de aceite y cerrado en frasco de vidrio esterilizado a 4 °C (39 °F), se conserva en óptimas condiciones entre 10 y 14 días. Evita introducir cubiertos que hayan tocado carne cruda y repón aceite neutro si el nivel baja.",
+      "question": "¿Cuánto tiempo dura el chimichurri casero en la nevera sin perder aroma?"
+    },
+    {
+      "answer": "Para respetar la fórmula tradicional rioplatense, usa siempre perejil fresco de hoja plana, que concentra mayor aroma con menos agua residual. El perejil rizado aporta textura fibrosa y sabor pobre, mientras que el cilantro cambia el perfil hacia un aderezo más cítrico y alejado del estilo pampeano.",
+      "question": "¿Se puede usar perejil rizado o cilantro en lugar de perejil de hoja plana?"
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-papas-amarillas-fritas-crujientes",
+    "mantequilla-compuesta-ajo-asado-hierbas-bife",
+    "salsa-criolla-peruana-para-carnes-parrilla",
+    "mejores-parrillas-electricas-sin-humo"
+  ]
+}

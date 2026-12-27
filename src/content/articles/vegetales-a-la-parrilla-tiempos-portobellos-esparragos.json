@@ -1,0 +1,160 @@
+{
+  "id": 79,
+  "slug": "vegetales-a-la-parrilla-tiempos-portobellos-esparragos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "salsas-guarniciones",
+  "title": "Vegetales a la Parrilla: Tiempos Exactos para Portobellos, Espárragos y Zucchini",
+  "metaDescription": "Guía completa sobre vegetales a la parrilla tiempos: técnica paso a paso, tiempos y temperaturas exactas, tabla práctica y recomendaciones para tu parrilla.",
+  "primaryKeyword": "vegetales a la parrilla tiempos",
+  "secondaryKeywords": [
+    "vegetales a la parrilla tiempos guia",
+    "vegetales a la parrilla tiempos trucos parrilla",
+    "vegetales a la parrilla tiempos consejos"
+  ],
+  "searchIntentSummary": "Guía informativa en español orientada a resolver vegetales a la parrilla tiempos con pasos prácticos, tabla y recomendación real.",
+  "amazonBrandsModels": [
+    "OXO Good Grips Pinzas",
+    "Lodge LDP3 Reversible"
+  ],
+  "grillSpecBadge": {
+    "capacityOrSize": "Cortes de 1,2 a 2,5 cm de grosor",
+    "categoryFocus": "Guarniciones al carbón, gas o plancha de hierro",
+    "fuelOrMaterial": "Carbón de quebracho/encina, gas o hierro fundido",
+    "idealTemp": "200–230 °C (400–450 °F) calor directo",
+    "keyAlert": "Sala al final en zucchini y portobellos para no expulsar agua antes del sellado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1166,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para dominar de los vegetales a la parrilla tiempos y sellado de steakhouse, cocina sobre calor directo entre 200 °C y 230 °C (400–450 °F). Los espárragos medianos necesitan 6 a 8 minutos; el zucchini en láminas de 1,5 cm tarda 5 a 7 minutos; y los portobellos enteros requieren 8 a 10 minutos girándolos una vez.",
+  "comparisonTable": {
+    "caption": "Tiempos y temperaturas de referencia para vegetales a la parrilla",
+    "headers": [
+      "Vegetal y corte",
+      "Temperatura en parrilla",
+      "Tiempo total",
+      "Punto y textura"
+    ],
+    "rows": [
+      [
+        "Portobello entero (sin tallo)",
+        "205–220 °C (400–430 °F)",
+        "8–10 min (4–5 por lado)",
+        "Jugo interno brillante, sombrero tierno"
+      ],
+      [
+        "Espárragos calibre medio (12 mm)",
+        "220–235 °C (430–455 °F)",
+        "6–8 min (rotando cada 2)",
+        "Tallo al dente, yema tostada"
+      ],
+      [
+        "Zucchini en bastones (1,5 cm)",
+        "215–230 °C (420–445 °F)",
+        "5–7 min (3 por lado)",
+        "Marcas firmes, centro crujiente"
+      ],
+      [
+        "Cebolla morada en rodajas (1,5 cm)",
+        "200–215 °C (390–420 °F)",
+        "10–12 min (5–6 por lado)",
+        "Bordes caramelizados, centro dulce"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "analysis": "La plancha reversible Lodge LDP3 resuelve el problema más frecuente al seguir en vegetales a la parrilla tiempos cortos: la pérdida de calor al apoyar piezas húmedas y la caída de tallos entre los barrotes. Sus 4,3 kg de hierro fundido precurado acumulan energía suficiente para sostener 220 °C constantes y generar marcas de sellado limpias por la cara acanalada. La cara lisa funciona excelente para portobellos rellenos o terminados con mantequilla compuesta de ajo asado y hierbas. Aunque exige precalentamiento de 10 minutos y curado básico, supera a las bandejas perforadas de acero fino.",
+      "badge": "Plancha y parrilla 2 en 1",
+      "bestFor": "Espárragos finos, portobellos con mantequilla y guarniciones en asador o barbacoa",
+      "cons": [
+        "Peso elevado de 4,3 kg que exige guantes térmicos y buena superficie de apoyo",
+        "Requiere secado inmediato y capa fina de aceite tras lavar para evitar óxido"
+      ],
+      "dimensionsOrWeight": "42,5 x 24,1 cm | 4,3 kg",
+      "fuelOrPower": "Compatible con carbón, gas, leña e inducción",
+      "keySpecs": [
+        "Doble cara: superficie lisa y superficie acanalada",
+        "Hierro fundido de 4 mm con alta retención térmica",
+        "Asas integradas para manipular sobre la parrilla"
+      ],
+      "material": "Hierro fundido precurado con aceite vegetal",
+      "name": "Lodge LDP3 Reversible",
+      "priceRange": "45–60 USD / 50–65 EUR",
+      "pros": [
+        "Evita que espárragos o rodajas caigan entre los barrotes de la parrilla",
+        "Mantiene temperatura estable sobre 220 °C al cargar vegetales fríos"
+      ],
+      "queryES": "Lodge LDP3 Reversible",
+      "queryUS": "Lodge LDP3 Reversible"
+    }
+  ],
+  "sections": [
+    {
+      "bullets": [
+        "Seca siempre con papel absorbente antes de aceitar para acelerar la reacción de Maillard.",
+        "Pincela con 1 cucharada de aceite por cada 400 g de vegetal; el exceso provoca llamaradas.",
+        "Usa pinzas largas de acero inoxidable como las OXO Good Grips Pinzas para girar sin perforar."
+      ],
+      "heading": "Control de temperatura y corte previo: base de esta guía",
+      "paragraphs": [
+        "El error habitual al asar verduras es trabajar con brasas agotadas por debajo de 175 °C (350 °F). A esa temperatura, el agua interna se evapora lento y el vegetal se cuece al vapor antes de dorarse. Esta guía de vegetales a la parrilla —tiempos y calor real— parte de una regla fija: hierro limpio, rejilla entre 200 °C y 230 °C y aceite neutro de alto punto de humo como girasol alto oleico o aguacate.",
+        "El grosor manda sobre el reloj más que la potencia del asador. Corta el zucchini en bastones longitudinales de 1,5 cm de espesor en lugar de rodajas finas de 5 mm, que se deshidratan en tres minutos. En espárragos, descarta los últimos 3 cm fibrosos doblando el tallo hasta que quiebre de forma natural y agrupa calibres similares para lograr una cocción pareja."
+      ]
+    },
+    {
+      "callout": {
+        "label": "Regla de la sal",
+        "text": "Sala los portobellos y el zucchini justo al retirarlos del fuego o en el último minuto. La sal temprana extrae agua por ósmosis y frena el dorado superficial."
+      },
+      "heading": "Portobellos a la parrilla: gestión de humedad y sellado",
+      "paragraphs": [
+        "El hongo portobello contiene casi un 90 % de agua, por lo que exige calor constante de 205–220 °C (400–430 °F) sobre parrilla o plancha. Retira el tallo con un giro seco y raspa suavemente las láminas oscuras solo si quieres evitar que tiñan el plato. Comienza colocándolos con la cara de las láminas hacia abajo durante 4 minutos para sellar el borde y evacuar humedad.",
+        "Al darlos vuelta con las láminas hacia arriba, el sombrero actúa como cuenco natural. Durante los últimos 4 a 5 minutos acumula su propio caldo umami; ese es el momento exacto para añadir una nuez de mantequilla compuesta de ajo asado y hierbas o un hilo de aceite de oliva. Si usas barbacoa con tapa, ciérrala dos minutos para concentrar aroma a brasa."
+      ]
+    },
+    {
+      "heading": "Espárragos y zucchini: trucos de parrilla para mantener firmeza",
+      "paragraphs": [
+        "En los espárragos verdes de calibre medio (10–14 mm), busca entre 220 °C y 235 °C (430–455 °F) colocándolos perpendiculares a los barrotes de acero. Con estos trucos de parrilla para vegetales a la parrilla y tiempos precisos evitas que caigan a las brasas y consigues marcas transversales en 6 a 8 minutos totales. Rótalos cada 2 minutos para tostar las yemas sin carbonizarlas ni ablandar el tallo.",
+        "Para el zucchini o calabacín, el corte longitudinal en tiras de 1,5 cm conserva la piel externa como soporte estructural. Pinta ligeramente la pulpa blanca, apoya sobre el sector más caliente 3 minutos sin mover y gira 90 grados si buscas cuadrícula de steakhouse antes de voltear otros 3 minutos. Mientras descansa un corte madurado, puedes marcar estas láminas al lado."
+      ]
+    },
+    {
+      "heading": "Acabados de steakhouse, termometría y acompañamiento en mesa",
+      "paragraphs": [
+        "Un vegetal bien asado requiere contraste ácido y graso al salir de la rejilla. Para aplicar estos consejos sobre vegetales a la parrilla y tiempos de servicio, traslada todo a una fuente precalentada y termina en caliente con ralladura de limón, escamas de sal marina o un chimichurri argentino auténtico bien emulsionado. La acidez del vinagre corta el sabor ahumado y realza el dulzor caramelizado del zucchini.",
+        "En asados largos de fin de semana, coordina las guarniciones según el reloj del corte principal. Mientras verificas el corazón de la carne con termómetros digitales de lectura rápida o fríes unas papas amarillas crujientes como segundo acompañamiento, aprovecha la brasa viva restante para marcar los vegetales en menos de diez minutos y servir todo simultáneamente a temperatura óptima."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Con espárragos y zucchini conviene mantener la tapa abierta para evacuar vapor rápido y evitar que queden blandos. En portobellos enteros puedes cerrar la tapa los últimos 2 minutos a 210 °C (410 °F) para que el sombrero se cocine parejo y absorba humo aromático.",
+      "question": "¿Es necesario tapar la parrilla o barbacoa al cocinar portobellos y espárragos?"
+    },
+    {
+      "answer": "Utiliza aceites refinados con punto de humo superior a 230 °C (446 °F), como aguacate, girasol alto oleico o canola. Evita el aceite de oliva virgen extra para el sellado inicial sobre carbón intenso, ya que se quema rápido; resérvalo para aliñar los vegetales justo al salir del fuego.",
+      "question": "¿Qué aceite resiste mejor el calor directo en la parrilla sin generar humo amargo?"
+    },
+    {
+      "answer": "Elige tallos de grosor medio entre 10 y 14 mm y colócalos sobre una zona de 220 °C (430 °F), nunca sobre llama viva directa. Si los espárragos son muy gruesos, márcalos 4 minutos en calor directo y termina 3 minutos en la zona indirecta lateral hasta que cedan al pincharlos.",
+      "question": "¿Cómo evitar que los espárragos se quemen por fuera y queden duros por dentro?"
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-papas-amarillas-fritas-crujientes",
+    "mantequilla-compuesta-ajo-asado-hierbas-bife",
+    "receta-chimichurri-argentino-autentico",
+    "mejores-termometros-para-carne"
+  ]
+}
