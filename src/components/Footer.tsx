@@ -104,6 +104,11 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/guias/" className="hover:text-[#b9803a] transition-colors">
+                  Artículos de Interés
+                </Link>
+              </li>
+              <li>
                 <Link href="/mapa-del-sitio/" className="hover:text-[#b9803a] transition-colors">
                   Mapa del Sitio
                 </Link>

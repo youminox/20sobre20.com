@@ -8,8 +8,6 @@ import KitchenMenuShowcase from "@/components/home/KitchenMenuShowcase";
 import ReelsAndGallerySection from "@/components/home/ReelsAndGallerySection";
 import AiSommelierShowcase from "@/components/home/AiSommelierShowcase";
 import LocationAndChannelsSection from "@/components/home/LocationAndChannelsSection";
-import DiscreetBlogSection from "@/components/home/DiscreetBlogSection";
-import { getFeaturedTransactionalArticlesWithImages } from "@/lib/articles";
 import { RESTAURANT, SITE_DOMAIN, SITE_NAME, SITE_URL } from "@/lib/site";
 
 export const revalidate = 86400;
@@ -32,8 +30,6 @@ export const metadata: Metadata = {
 };
 
 export default function HomePage() {
-  const featuredFour = getFeaturedTransactionalArticlesWithImages(4);
-
   const schemaGraph = {
     "@context": "https://schema.org",
     "@graph": [
@@ -112,7 +108,6 @@ export default function HomePage() {
       <AiSommelierShowcase />
       <LocationAndChannelsSection />
       <KitchenMenuShowcase />
-      <DiscreetBlogSection articles={featuredFour} />
     </>
   );
 }
