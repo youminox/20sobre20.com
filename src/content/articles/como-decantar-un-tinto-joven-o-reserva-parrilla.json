@@ -1,0 +1,161 @@
+{
+  "id": 225,
+  "slug": "como-decantar-un-tinto-joven-o-reserva-parrilla",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maridaje-bebidas",
+  "title": "Cuándo Conviene Decantar un Vino Tinto Antes de Servir Cortes Madurados",
+  "metaDescription": "Guía completa sobre cuándo decantar vino tinto: técnica paso a paso, tiempos y temperaturas exactas, tabla práctica y recomendaciones para tu parrilla.",
+  "primaryKeyword": "cuándo decantar vino tinto",
+  "secondaryKeywords": [
+    "cuándo decantar vino tinto guia",
+    "cuándo decantar vino tinto trucos parrilla",
+    "cuándo decantar vino tinto consejos"
+  ],
+  "searchIntentSummary": "Guía informativa en español orientada a resolver cuándo decantar vino tinto con pasos prácticos, tabla y recomendación real.",
+  "amazonBrandsModels": [
+    "Victorinox Fibrox 20 cm",
+    "John Boos Maple R03"
+  ],
+  "grillSpecBadge": {
+    "capacityOrSize": "750 ml a 1,500 ml de aireación",
+    "categoryFocus": "Servicio de tinto y cortes madurados",
+    "fuelOrMaterial": "Cristal fino sin plomo",
+    "idealTemp": "16–18 °C (61–64 °F) en copa",
+    "keyAlert": "No sobreoxigenes reservas viejos; el exceso apaga su fruta"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-13",
+  "publishedAt": "2027-03-13",
+  "updatedAt": "2027-03-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1120,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Saber cuándo decantar vino tinto depende de la edad y estructura de la botella: los tintos jóvenes con taninos firmes necesitan entre 45 y 90 minutos de oxigenación antes de servir cortes madurados a la parrilla, mientras que los reservas antiguos (más de 10 años) solo requieren 15 a 20 minutos para separar sedimentos sin perder aromas.",
+  "comparisonTable": {
+    "caption": "Tiempos y temperaturas según estilo de vino y corte",
+    "headers": [
+      "Estilo de tinto",
+      "Decantado",
+      "Temperatura en copa",
+      "Corte en parrilla"
+    ],
+    "rows": [
+      [
+        "Joven tánico (Malbec, Cabernet)",
+        "60 a 90 min",
+        "16–17 °C (61–63 °F)",
+        "Entraña o picaña sellada"
+      ],
+      [
+        "Crianza / Reserva (3–8 años)",
+        "30 a 45 min",
+        "16–18 °C (61–64 °F)",
+        "Chuletón Angus 21 días"
+      ],
+      [
+        "Gran Reserva (+10 años)",
+        "15 a 20 min",
+        "17–18 °C (63–64 °F)",
+        "Solomillo o bife Hereford"
+      ],
+      [
+        "Tinto ligero de alta acidez",
+        "0 a 15 min",
+        "14–15 °C (57–59 °F)",
+        "Wagyu marmolado BMS 8-9"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "analysis": "Este decantador de Riedel resuelve el dilema práctico de la parrilla: tiene volumen justo para oxigenar una botella de 750 ml (35,5 oz) mientras reposa la carne, sin volverse frágil ni aparatoso cerca del asador. Su boca biselada permite verter con precisión junto a la tabla de servicio, y su cristal delgado conserva mejor la temperatura fresca frente a jarras gruesas de vidrio común. Aunque los vinos muy tánicos agradecen trasvasarse con una hora de antelación, cumple con solvencia tanto para abrir un Malbec joven como para limpiar sedimentos en un Rioja Reserva.",
+      "badge": "Mejor equilibrio calidad-aireación",
+      "bestFor": "Tintos jóvenes, crianzas y reservas para asado",
+      "cons": [
+        "Base más estrecha que un decantador magnum de aireación ultrarrápida",
+        "Exige cepillo flexible o perlas limpiadoras para secar sin marcas"
+      ],
+      "dimensionsOrWeight": "23 cm alto (9 in) · 1,050 ml · 420 g",
+      "fuelOrPower": "Oxigenación pasiva por diseño de cuello ancho",
+      "keySpecs": [
+        "Capacidad de 1,050 ml para botella de 750 ml",
+        "Cristal delgado sin plomo con boca antigoteo",
+        "Apto para lavavajillas sin detergentes perfumados"
+      ],
+      "material": "Cristal fino sin plomo fabricado a máquina",
+      "name": "Riedel Decantador Cabernet",
+      "priceRange": "35 € – 55 € / $38 – $55 USD",
+      "pros": [
+        "Aireación constante sin ocupar demasiado espacio en mesa",
+        "Vertido limpio y controlado sin salpicar el mantel"
+      ],
+      "queryES": "Riedel decantador Cabernet",
+      "queryUS": "Riedel Cabernet decanter"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué el oxígeno cambia un tinto frente a un corte madurado",
+      "paragraphs": [
+        "Al descorchar un tinto joven de uvas tánicas como Cabernet Sauvignon, Tannat o Syrah, sus compuestos fenólicos están comprimidos y pueden liberar notas cerradas de reducción. Frente a un lomo bajo Angus o Hereford con maduración seca de 21 días, la grasa intramuscular y la costra de reacción de Maillard suavizan el paladar, pero un vino sin airear sigue sintiéndose áspero y astringente.",
+        "Con un Reserva o Gran Reserva de más de diez años ocurre lo contrario: el tiempo en botella ya polimerizó los taninos en sedimentos finos depositados en el fondo. Si sometes ese vino maduro a una oxigenación agresiva de dos horas, sus aromas terciarios de cuero, cedro e higo seco se disipan rápido, dejando un caldo plano incapaz de sostener la carne."
+      ]
+    },
+    {
+      "bullets": [
+        "Tinto joven robusto: decanta al encender la barbacoa (60 a 90 minutos).",
+        "Crianza de 4 a 7 años: trasvasa al iniciar el sellado (30 a 45 minutos).",
+        "Reserva antiguo (+10 años): reposa la botella vertical 24 h y decanta 15 minutos.",
+        "Wagyu BMS 8-9: prioriza acidez viva y aireación mínima para limpiar el paladar."
+      ],
+      "heading": "Trucos de parrilla para sincronizar el decantado con el reposo",
+      "paragraphs": [
+        "Aplicar buenos trucos de parrilla sobre cuándo decantar vino tinto empieza al prender el fuego. Encender carbón o leña dura toma unos 45 minutos hasta lograr brasa limpia; trasvasar un tinto joven justo en ese instante alinea su pico aromático con el emplatado. Así, cuando un chuletón de 4 cm (1,5 in) alcanza 54 °C (129 °F) internos, el vino ya respira equilibrado.",
+        "Coordina también la estación de trinche para no servir vino caliente ni carne fría. Al pasar la pieza sellada a una tabla robusta como una John Boos Maple R03 de 5,7 cm (2,25 in) de grosor para su reposo de diez minutos, agita suavemente el decantador. Tras filetear picaña, entraña o bife con un cuchillo Victorinox Fibrox 20 cm, sirve copas de 120 ml."
+      ]
+    },
+    {
+      "callout": {
+        "label": "Control térmico junto al fuego",
+        "text": "Evita dejar el decantador cerca de las brasas: si el tinto sube de 20 °C (68 °F), el alcohol tapa la fruta y pesará frente a la carne."
+      },
+      "heading": "Guía paso a paso para decantar y cuidar la temperatura",
+      "paragraphs": [
+        "Esta guía práctica evita rituales innecesarios: si el vino tiene menos de cinco años, viértelo con decisión contra la pared interior de un decantador de base ancha para romper el flujo e incorporar oxígeno. Para botellas de ocho años o más, inclina el cuello a 45 grados sobre una linterna y trasvasa de un solo tirón lento, deteniéndote apenas asome el poso oscuro.",
+        "Entre los mejores consejos sobre cuándo decantar vino tinto destaca vigilar el calor ambiental del asador. En terrazas de verano por encima de 26 °C (79 °F), un tinto decantado supera pronto los 20 °C (68 °F), disparando la sensación alcohólica. Mantén el cristal en interior fresco a 16–18 °C (61–64 °F) o refrigéralo diez minutos en manga térmica antes de llevarlo a la mesa."
+      ]
+    },
+    {
+      "heading": "Errores frecuentes y momentos en que conviene no decantar",
+      "paragraphs": [
+        "Saber cuándo no usar decantador protege botellas delicadas. Variedades finas como Pinot Noir, Mencía o Garnacha de altura pierden matices florales en recipientes de base amplia; es mejor servirlas directo en copa borgoña para que evolucionen despacio. Del mismo modo, en barbacoas informales de costillas con salsas dulces donde encajan mejor las cervezas artesanas tostadas, un tinto ligero sin decantar rinde mejor.",
+        "Otro fallo clásico es usar cristal con olor a lavavajillas o humedad de alacena, algo que arruina la copa antes del primer bocado. Enjuaga siempre el decantador con agua caliente y unas gotas del propio vino si sospechas residuos. Si olvidaste airear un Cabernet cerrado, evita trucos de batidora que rompen su textura: realiza un doble trasvase limpio entre dos jarras y sirve."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Entre 60 y 90 minutos antes de servir los cortes es el margen ideal para tintos jóvenes y potentes como Malbec, Syrah o Cabernet Sauvignon. Ese tiempo suaviza los taninos sin apagar la fruta fresca. Si el vino es ligero, bastan 15 minutos en copa amplia.",
+      "question": "¿Cuánto tiempo antes conviene decantar un vino tinto joven para una parrillada?"
+    },
+    {
+      "answer": "Solo descorchar la botella apenas oxigena el vino porque el cuello estrecho limita el contacto con el aire a unos pocos centímetros cuadrados. Si buscas abrir aromas antes de servir carnes maduradas, trasvasar a un decantador o servir directo en copas anchas resulta mucho más eficaz.",
+      "question": "¿Es mejor decantar o simplemente descorchar la botella antes de asar la carne?"
+    },
+    {
+      "answer": "Enjuágalo justo al terminar con agua tibia y un puñado de perlas de acero inoxidable o arroz crudo sin detergente para arrastrar restos de taninos. Aclara con agua filtrada, escurre boca abajo sobre un soporte aireado y evita paños perfumados que transfieran olores.",
+      "question": "¿Cómo limpiar un decantador después de la barbacoa sin dejar olores a jabón?"
+    }
+  ],
+  "relatedSlugs": [
+    "maridaje-de-cervezas-con-carnes-a-la-parrilla",
+    "maridaje-picana-y-entrana-vinos-tintos",
+    "que-beber-con-wagyu-bms-8-9-para-limpiar-paladar",
+    "lodge-l10sk3-sarten-hierro-fundido-analisis"
+  ]
+}

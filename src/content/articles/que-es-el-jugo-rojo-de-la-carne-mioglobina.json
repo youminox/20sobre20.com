@@ -1,0 +1,161 @@
+{
+  "id": 243,
+  "slug": "que-es-el-jugo-rojo-de-la-carne-mioglobina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maduracion-razas-calidad",
+  "title": "El Jugo Rojo del Bife No Es Sangre: Qué es la Mioglobina",
+  "metaDescription": "Guía completa sobre jugo rojo carne es sangre: técnica paso a paso, tiempos y temperaturas exactas, tabla práctica y recomendaciones para tu parrilla.",
+  "primaryKeyword": "jugo rojo carne es sangre",
+  "secondaryKeywords": [
+    "jugo rojo carne es sangre guia",
+    "jugo rojo carne es sangre trucos parrilla",
+    "jugo rojo carne es sangre consejos"
+  ],
+  "searchIntentSummary": "Guía informativa en español orientada a resolver jugo rojo carne es sangre con pasos prácticos, tabla y recomendación real.",
+  "amazonBrandsModels": [
+    "John Boos Maple R03",
+    "ThermoPro TP19H"
+  ],
+  "grillSpecBadge": {
+    "capacityOrSize": "Cortes de 3,5 a 5 cm de grosor",
+    "categoryFocus": "Ciencia de la carne y punto de cocción",
+    "fuelOrMaterial": "Mioglobina muscular y control térmico",
+    "idealTemp": "54–57 °C (130–135 °F) para punto jugoso",
+    "keyAlert": "Reposa 5–10 minutos antes de filetear"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-21",
+  "publishedAt": "2027-03-21",
+  "updatedAt": "2027-03-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1091,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No, el jugo rojo de la carne no es sangre. En el sacrificio se drena casi toda la sangre; ese líquido es una mezcla de agua (~75 % del músculo) y mioglobina, una proteína con hierro que almacena oxígeno. Al cortar un bife poco hecho, la mioglobina libera ese tono rojizo.",
+  "comparisonTable": {
+    "caption": "Transformación de la mioglobina según la temperatura interna del bife",
+    "headers": [
+      "Temperatura interna",
+      "Estado de la mioglobina",
+      "Color del jugo",
+      "Retención de humedad"
+    ],
+    "rows": [
+      [
+        "50–54 °C (122–129 °F)",
+        "Intacta (oximioglobina)",
+        "Rojo intenso",
+        "Muy alta (jugo abundante)"
+      ],
+      [
+        "55–59 °C (131–138 °F)",
+        "Inicio de desnaturalización",
+        "Rojo rosado",
+        "Óptima en parrilla"
+      ],
+      [
+        "60–68 °C (140–154 °F)",
+        "Desnaturalización parcial",
+        "Rosado pálido",
+        "Media (fibras tensas)"
+      ],
+      [
+        "71 °C+ (160 °F+)",
+        "Desnaturalizada (hemocromo)",
+        "Grisáceo / claro",
+        "Baja (corte seco)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "analysis": "Cuando te preguntas si el jugo rojo de la carne es sangre, la respuesta real está en el termómetro. El ThermoPro TP19H mide el corazón de bifes gruesos en 2 a 3 segundos sin dejar túneles anchos por donde escape la humedad, gracias a su punta cónica de 1,5 mm en acero inoxidable. En cortes Angus o Hereford sellados a fuego directo, permite retirar la pieza a 53 °C (127 °F) antes de que la mioglobina se torne gris por encima de 65 °C (149 °F). Su protección IP65 y pantalla retroiluminada funcionan sin fallos junto a las brasas.",
+      "badge": "Control Térmico Preciso",
+      "bestFor": "Medir el punto exacto y evitar sobrecocción en parrilla o barbacoa",
+      "cons": [
+        "No está diseñado para quedar fijo dentro de la parrilla cerrada",
+        "Requiere calibración manual ocasional si sufre golpes"
+      ],
+      "dimensionsOrWeight": "Sonda de 11 cm con punta de 1,5 mm; ~120 g",
+      "fuelOrPower": "1 pila AAA incluida",
+      "keySpecs": [
+        "Lectura ultrarrápida en 2–3 segundos",
+        "Rango de -50 °C a 300 °C (±0,5 °C)",
+        "Resistencia al agua IP65 y pantalla rotativa"
+      ],
+      "material": "Cuerpo ABS con sonda de acero inoxidable 304 grado alimentario",
+      "name": "ThermoPro TP19H",
+      "priceRange": "20 € – 30 € / $20 – $30 USD",
+      "pros": [
+        "Punta fina que minimiza la pérdida de jugos al pinchar",
+        "Bloqueo de lectura y respaldo magnético para el asador"
+      ],
+      "queryES": "ThermoPro TP19H",
+      "queryUS": "ThermoPro TP19H"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué el jugo rojo de la carne no es sangre",
+      "paragraphs": [
+        "La duda sobre si el jugo rojo carne es sangre nace al ver un charco carmesí en el plato, pero la anatomía bovina despeja el mito. Durante la faena en frigorífico se extrae prácticamente toda la sangre circulante del animal. Lo que permanece dentro de las fibras musculares es agua intramuscular —alrededor del 75 % del peso magro— mezclada con mioglobina, una proteína hidrosoluble encargada de almacenar oxígeno.",
+        "Mientras la sangre coagula y tiene una textura densa y metálica, el líquido que suelta un bife en el asador es fluido y translúcido. Su tono rojo cereza aparece cuando la mioglobina entra en contacto con el aire tras el corte y forma oximioglobina. Por eso, en esta guía técnica conviene entender el color como un indicador térmico y no como carne cruda."
+      ]
+    },
+    {
+      "callout": {
+        "label": "Dato de cámara Dry Aged",
+        "text": "Un lomo madurado en seco durante 21 días presenta un color rojo púrpura más profundo y un sellado mucho más seco en parrilla porque perdió humedad superficial."
+      },
+      "heading": "Cómo influyen la raza y la maduración en el exudado",
+      "paragraphs": [
+        "No todos los cortes sueltan la misma cantidad de líquido rojizo sobre la barbacoa. En nuestra experiencia con ganadería Angus y Hereford, el marmoleado intramuscular marca la diferencia: la grasa infiltrada lubrica las fibras y frena la pérdida de humedad durante el asado. Por el contrario, reses muy magras o sometidas a estrés previo al sacrificio retienen peor el agua y exudan en exceso.",
+        "El método de afinado también altera la concentración de mioglobina. En la maduración húmeda al vacío, la carne permanece rodeada de su propio exudado. En cambio, durante una maduración en seco de 21 días en cámara ventilada se evapora entre un 12 % y un 15 % de agua libre, concentrando el pigmento y logrando bifes que apenas lagrimean al filetearlos."
+      ]
+    },
+    {
+      "bullets": [
+        "Atempera el corte 30 minutos fuera de la nevera para reducir el gradiente térmico.",
+        "Seca la superficie con papel absorbente antes de llevarlo a los fierros.",
+        "Voltea con pinzas, nunca con tenedor, para no perforar la fibra muscular.",
+        "Retira el bife 3 °C (5 °F) por debajo de tu punto objetivo."
+      ],
+      "heading": "Trucos de parrilla para controlar el jugo y la temperatura",
+      "paragraphs": [
+        "Aplicar trucos de parrilla para el jugo rojo evita que el bife termine seco o encharcado. Trabajar con dos zonas de calor en una barbacoa de carbón —brasa viva a 260–290 °C (500–550 °F) para sellar y zona indirecta a 120–140 °C (250–285 °F)— permite subir la temperatura interna de forma pareja sin contraer bruscamente las proteínas musculares.",
+        "Si cocinas un chuletón o bife ancho de 4 cm de grosor directamente sobre fuego agresivo, el exterior comprime las fibras y expulsa la mioglobina hacia el centro antes de tiempo. Sigue estos consejos prácticos en la parrilla o asador para preservar la jugosidad interna y lograr una costra Maillard uniforme sin quemar la grasa:"
+      ]
+    },
+    {
+      "heading": "El reposo correcto y el corte antes de servir",
+      "paragraphs": [
+        "Cortar la carne recién salida de las brasas es el error más común detrás del plato inundado. Con el calor intenso, los jugos se acumulan en el núcleo del bife bajo presión. Si dejas reposar una pieza de 4 cm entre 6 y 8 minutos sobre una tabla maciza como la John Boos Maple R03, la temperatura se equilibra y las fibras se relajan.",
+        "Durante ese reposo tibio, la mioglobina y el agua vuelven a distribuirse hacia los bordes, reduciendo hasta en un 50 % la pérdida de líquido al primer corte. Usa un cuchillo largo y bien afilado para filetear en perpendicular a la veta: cortar a favor de la fibra desgarra menos células y deja un bocado tierno, limpio y jugoso."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Sí, en cortes enteros de res como bife de chorizo o ribeye es completamente seguro a partir de 54–57 °C (130–135 °F) internos. Las bacterias patógenas permanecen en la superficie exterior, donde el sellado directo en parrilla supera los 230 °C (446 °F) y las elimina en segundos.",
+      "question": "¿Es seguro comer carne con jugo rojo si no es sangre?"
+    },
+    {
+      "answer": "En la maduración húmeda al vacío la carne permanece sellada sin evaporación, acumulando agua y mioglobina en la bolsa. Al abrir el envase conviene secar bien la pieza con papel antes de asar. En cambio, la maduración seca evapora humedad previa y exuda bastante menos.",
+      "question": "¿Por qué los bifes envasados al vacío sueltan más líquido rojo?"
+    },
+    {
+      "answer": "A partir de 60–65 °C (140–149 °F) la proteína pierde su capacidad de retener oxígeno y comienza a desnaturalizarse. El jugo rojo pasa primero a rosado pálido y, al superar los 71 °C (160 °F), se transforma en hemocromo grisáceo o marrón claro con textura más seca.",
+      "question": "¿De qué color se vuelve la mioglobina al pasar los 65 °C?"
+    }
+  ],
+  "relatedSlugs": [
+    "ganado-angus-vs-hereford-diferencias",
+    "maduracion-en-seco-vs-maduracion-humeda",
+    "que-es-la-maduracion-en-seco-dry-aged-21-dias",
+    "weber-master-touch-gbs-e-5750-analisis"
+  ]
+}

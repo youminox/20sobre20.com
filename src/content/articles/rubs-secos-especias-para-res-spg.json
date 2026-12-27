@@ -1,0 +1,161 @@
+{
+  "id": 250,
+  "slug": "rubs-secos-especias-para-res-spg",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "salsas-guarniciones",
+  "title": "El Rub SPG (Sal, Pimienta y Ajo) y Mezclas Secas para Brisket y Costillas",
+  "metaDescription": "Guía completa sobre rub spg para carne de res: técnica paso a paso, tiempos y temperaturas exactas, tabla práctica y recomendaciones para tu parrilla.",
+  "primaryKeyword": "rub spg para carne de res",
+  "secondaryKeywords": [
+    "rub spg para carne de res guia",
+    "rub spg para carne de res trucos parrilla",
+    "rub spg para carne de res consejos"
+  ],
+  "searchIntentSummary": "Guía informativa en español orientada a resolver rub spg para carne de res con pasos prácticos, tabla y recomendación real.",
+  "amazonBrandsModels": [
+    "Sal Maldon Original",
+    "Traeger Pro 575"
+  ],
+  "grillSpecBadge": {
+    "capacityOrSize": "18–22 g de rub por kg de carne",
+    "categoryFocus": "Mezclas secas y rub SPG para vacuno",
+    "fuelOrMaterial": "Parrilla, asador o ahumador de pellets (107 °C–135 °C)",
+    "idealTemp": "107 °C–121 °C (225 °F–250 °F) en low & slow",
+    "keyAlert": "Usa ajo granulado grueso; el ajo en polvo se quema por encima de 160 °C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "readTime": "6 min de lectura",
+  "wordCount": 1190,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El rub SPG para carne de res es una mezcla seca clásica de sal, pimienta negra molida gruesa y ajo granulado, formulada en proporción 2:2:1 por volumen (o 2:1:0,5 en peso). Crea una corteza crujiente (bark) sin quemarse en cocciones largas a 107 °C–135 °C (225 °F–275 °F) sobre brisket, costillas y cortes madurados.",
+  "comparisonTable": {
+    "caption": "Fórmulas de rub SPG y variantes para cortes de res",
+    "headers": [
+      "Tipo de Rub",
+      "Proporción (Peso)",
+      "Granulometría clave",
+      "Corte y temperatura"
+    ],
+    "rows": [
+      [
+        "SPG Texas Clásico",
+        "45% sal / 40% pimienta / 15% ajo",
+        "Pimienta #16 mesh (1,2 mm)",
+        "Brisket (121 °C / 250 °F)"
+      ],
+      [
+        "SPG Costilla Plate",
+        "40% sal / 45% pimienta / 15% ajo",
+        "Sal kosher + ajo granulado",
+        "Short ribs (115 °C / 240 °F)"
+      ],
+      [
+        "SPG + Café y Cacao",
+        "40% SPG / 10% café expreso",
+        "Molienda media de filtro",
+        "Chuck roast (125 °C / 257 °F)"
+      ],
+      [
+        "SPG Maduración 21 d",
+        "35% sal / 45% pimienta / 20% ajo",
+        "Escama triturada + #12 mesh",
+        "Ribeye Angus (260 °C / 500 °F)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "analysis": "La Sal Maldon Original destaca en el asador por sus cristales piramidales finos, libres de antiaglomerantes químicos que alteran el sabor de un buen corte. Aunque en cocciones largas de brisket entero resulta más costoso cubrir toda la pieza solo con escamas, funciona de maravilla de dos maneras: triturada parcialmente para aportar adherencia en un rub SPG para carne de res sobre costillas cortas, o espolvoreada justo al filetear sobre un bife madurado 21 días. Su disolución limpia potencia la grasa infiltrada sin saturar el paladar ni tapar el aroma del humo.",
+      "badge": "Sal en Escamas de Referencia",
+      "bestFor": "Base triturada en rubs o acabado crujiente sobre brisket y bife",
+      "cons": [
+        "Precio superior por kilo frente a la sal kosher estándar para brisket entero",
+        "Sus escamas absorben humedad si el cubo queda mal cerrado junto al asador"
+      ],
+      "dimensionsOrWeight": "1,4 kg (cubo hermético reutilizable)",
+      "fuelOrPower": "Uso manual en crudo o molienda en mortero",
+      "keySpecs": [
+        "Cristales huecos de rápida disolución",
+        "Sin antiaglomerantes ni yodo añadido",
+        "Envase de 1,4 kg para alto volumen"
+      ],
+      "material": "Cristales piramidales puros de sal marina sin aditivos",
+      "name": "Sal Maldon Original (Cubo 1,4 kg)",
+      "priceRange": "20 € – 28 € / $22 – $30 USD",
+      "pros": [
+        "Aporta salinidad limpia sin amargor metálico en carnes Angus o Hereford",
+        "Se tritura fácil entre los dedos para ajustar el grano del rub"
+      ],
+      "queryES": "Sal Maldon Original 1.4 kg",
+      "queryUS": "Maldon Sea Salt Flakes 1.4 kg bucket"
+    }
+  ],
+  "sections": [
+    {
+      "bullets": [
+        "Sal kosher o marina (1,0–1,5 mm): penetra lento y extrae humedad justa",
+        "Pimienta negra #16 mesh: atrapa el humo y forma bark oscuro",
+        "Ajo granulado grueso: resiste horas de calor sin carbonizarse",
+        "Aplicación uniforme a 25 cm de altura desde todos los flancos"
+      ],
+      "heading": "Proporciones exactas y granulometría de un rub SPG para carne de res",
+      "paragraphs": [
+        "La diferencia entre un sazonador plano y una costra digna de steakhouse está en el tamaño de partícula. Para preparar un rub SPG para carne de res equilibrado, mezcla 45 % de sal marina gruesa o kosher, 40 % de pimienta negra molida gruesa (#16 mesh, ~1,2 mm) y 15 % de ajo granulado (40–60 mesh). Evita el ajo en polvo ultrafino, pues apelmaza la mezcla y amarga rápido sobre las brasas.",
+        "Pesa la carne antes de sazonar y aplica entre 18 g y 22 g de mezcla por cada kilogramo en piezas gruesas como brisket o costillar de res. En cortes Angus o Hereford con maduración seca de 21 días, la pérdida de agua superficial concentra la salinidad; reduce la dosis a 14 g por kilo para respetar el carácter mineral de la carne madurada."
+      ]
+    },
+    {
+      "heading": "Trucos de parrilla para fijar el rub y formar bark sin quemarlo",
+      "paragraphs": [
+        "Estos trucos de parrilla marcan la diferencia en la textura exterior. Sazona primero con una capa fina de sal o aplica el SPG sobre la carne seca y fría a 4 °C (39 °F), dejándola reposar 45 minutos para que la humedad superficial disuelva los cristales. Solo usa un aglutinante ligero de mostaza amarilla o aceite neutro si la superficie del corte está muy reseca.",
+        "Controla el flujo de aire en tu barbacoa o ahumador de pellets. En equipos estables como el Traeger Pro 575, mantener la cámara entre 107 °C y 121 °C (225 °F–250 °F) permite que el colágeno se funda sin quemar el ajo granulado. Cuando el corte supere el estancamiento térmico a 74 °C (165 °F), envuelve en papel de carnicero rosa para conservar la corteza firme."
+      ]
+    },
+    {
+      "callout": {
+        "label": "Consejo de pitmaster",
+        "text": "Si asas en parrilla abierta con brasa directa de quebracho o encina a más de 220 °C (428 °F), aplica solo sal antes del fuego y añade pimienta y ajo tras el sellado para evitar sabores amargos."
+      },
+      "heading": "Variantes de especias secas para costillas de res y brisket",
+      "paragraphs": [
+        "Aunque el trío sal, pimienta y ajo manda en Texas, ajustar el rub según el corte eleva el resultado en cualquier asador. Para costillas de res (short ribs) con abundante marmoleo, refuerza la pimienta hasta el 45 % y suma 5 % de semilla de cilantro tostada y triturada. En parrillas de hierro fundido o acero inoxidable 304 de 8 mm, la pimienta gruesa evita que la carne se pegue.",
+        "Si buscas matices más complejos para un pecho o aguja braseada, añade 8 % de pimentón ahumado dulce o 10 % de café expreso molido medio. Eso sí, deja el azúcar moreno fuera en sellados directos superiores a 149 °C (300 °F), ya que carameliza en exceso y genera notas amargas antes de que el centro del corte alcance los 94 °C (201 °F)."
+      ]
+    },
+    {
+      "heading": "Consejos de servicio, reposo y guarniciones para equilibrar el SPG",
+      "paragraphs": [
+        "Al retirar el brisket o las costillas a 95 °C (203 °F) internos, el reposo define la jugosidad final. Mantén la pieza envuelta en papel de carnicero dentro de una conservadora térmica entre 60 y 90 minutos hasta bajar a 63 °C (145 °F). Este paso redistribuye los jugos y suaviza la mordida del bark salado y especiado antes del primer corte.",
+        "Estos consejos finales completan el plato en la mesa. Contrasta el perfil intenso y ahumado del SPG con una salsa fresca como un chimichurri argentino tradicional, o pincela los cortes magros con una mantequilla compuesta de ajo asado y hierbas justo al servir. Para acompañar, unas papas amarillas fritas crujientes absorben los jugos del reposo y redondean una experiencia auténtica de steakhouse."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Sí, puedes mezclarlo y almacenarlo hasta seis meses en un frasco de vidrio hermético lejos del vapor del asador y la luz directa. Agita bien el envase antes de cada uso, porque los granos pesados de sal y pimienta #16 mesh tienden a decantarse hacia el fondo.",
+      "question": "¿Puedo preparar el rub SPG para carne de res con antelación y guardarlo?"
+    },
+    {
+      "answer": "Usa siempre sal kosher o sal marina de grano medio (1,0–1,5 mm). La sal fina de mesa es mucho más densa por volumen y sala en exceso con facilidad; además, se disuelve demasiado rápido y no aporta la textura estructurada que necesita un buen bark en el ahumador.",
+      "question": "¿Es mejor usar sal fina de mesa o sal gruesa en el rub SPG?"
+    },
+    {
+      "answer": "Para brisket entero de 5 a 6 kg, aplica el rub entre 8 y 12 horas antes y refrigéralo descubierto a 4 °C (39 °F) para lograr un curado seco ligero. En costillas de res o bifes gruesos, bastan 45 a 60 minutos antes de llevarlos a la parrilla.",
+      "question": "¿Cuántas horas antes conviene aplicar el rub SPG en un brisket o costillar?"
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-papas-amarillas-fritas-crujientes",
+    "mantequilla-compuesta-ajo-asado-hierbas-bife",
+    "receta-chimichurri-argentino-autentico",
+    "pit-boss-navigator-850-analisis"
+  ]
+}

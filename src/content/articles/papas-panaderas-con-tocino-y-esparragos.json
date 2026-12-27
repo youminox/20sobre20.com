@@ -1,0 +1,161 @@
+{
+  "id": 237,
+  "slug": "papas-panaderas-con-tocino-y-esparragos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "salsas-guarniciones",
+  "title": "Papas Panaderas Doradas en Hierro Fundido para Acompañar Lomo",
+  "metaDescription": "Guía completa sobre papas panaderas para carne: técnica paso a paso, tiempos y temperaturas exactas, tabla práctica y recomendaciones para tu parrilla.",
+  "primaryKeyword": "papas panaderas para carne",
+  "secondaryKeywords": [
+    "papas panaderas para carne guia",
+    "papas panaderas para carne trucos parrilla",
+    "papas panaderas para carne consejos"
+  ],
+  "searchIntentSummary": "Guía informativa en español orientada a resolver papas panaderas para carne con pasos prácticos, tabla y recomendación real.",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Victoria Skillet 25 cm"
+  ],
+  "grillSpecBadge": {
+    "capacityOrSize": "Cortes de 4 mm en sartén de 25 a 30,5 cm",
+    "categoryFocus": "Guarniciones en Hierro Fundido",
+    "fuelOrMaterial": "Hierro fundido sazonado (4–5 mm)",
+    "idealTemp": "165 °C (330 °F) confitado / 215 °C (420 °F) dorado",
+    "keyAlert": "Secar la papa tras laminar y no saturar la sartén"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1134,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las mejores papas panaderas para carne se cortan a 4 mm de grosor, se confitan primero en grasa de tocino dentro de hierro fundido a 165 °C (330 °F) y se doran luego sobre brasa a 215 °C (420 °F). Añadir espárragos trigueros los últimos 5 minutos preserva su textura firme junto a un lomo a la parrilla.",
+  "comparisonTable": {
+    "caption": "Fases térmicas para papas panaderas con tocino y espárragos en parrilla",
+    "headers": [
+      "Fase técnica",
+      "Temperatura",
+      "Tiempo",
+      "Resultado buscado"
+    ],
+    "rows": [
+      [
+        "Renderizado de tocino",
+        "150–165 °C (300–330 °F)",
+        "6–8 min",
+        "Grasa líquida y chicharrón crujiente"
+      ],
+      [
+        "Confitado de papa (4 mm)",
+        "165–175 °C (330–350 °F)",
+        "15–18 min",
+        "Centro tierno a 93 °C (200 °F)"
+      ],
+      [
+        "Sellado en zona directa",
+        "210–220 °C (410–430 °F)",
+        "4–5 min",
+        "Costra Maillard dorada y pareja"
+      ],
+      [
+        "Salteado de espárragos",
+        "195–205 °C (385–400 °F)",
+        "4–5 min",
+        "Tallo al dente sin perder clorofila"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "analysis": "La Lodge L10SK3 es la referencia práctica cuando preparas papas panaderas para carne en barbacoa o asador. Sus 30,5 cm (12 pulgadas) ofrecen una base amplia de 26 cm que permite extender hasta 800 g de papa en capas finas sin cocerla al vapor. Gracias a sus 3,6 kg de masa férrica, la temperatura apenas cae al incorporar los espárragos fríos. Frente a opciones más compactas como la Victoria Skillet 25 cm —más ágil y con boquillas vertedoras profundas, aunque pensada para 2 o 3 raciones—, la Lodge rinde mejor junto a un lomo entero.",
+      "badge": "Estándar de Parrilla",
+      "bestFor": "Guarniciones para 4–6 comensales sobre brasa o gas",
+      "cons": [
+        "Su peso de 3,6 kg exige dos manos al moverla llena",
+        "Mango corto que se calienta rápido junto a las brasas"
+      ],
+      "dimensionsOrWeight": "30,5 cm diámetro × 5 cm alto / 3,6 kg",
+      "fuelOrPower": "Carbón, leña, gas, inducción y horno",
+      "keySpecs": [
+        "Superficie útil de 26 cm en base plana",
+        "Paredes de 4,5 mm con alta retención térmica",
+        "Asa auxiliar frontal para manejo con guantes"
+      ],
+      "material": "Hierro fundido precurado con aceite vegetal",
+      "name": "Lodge L10SK3 Sartén de Hierro Fundido (30,5 cm)",
+      "priceRange": "35–50 € / $30–45 USD",
+      "pros": [
+        "Distribuye la grasa del tocino sin amontonar las rodajas",
+        "Soporta choques térmicos de parrilla a más de 260 °C (500 °F)"
+      ],
+      "queryES": "Lodge L10SK3 sarten hierro fundido 30 cm",
+      "queryUS": "Lodge L10SK3 cast iron skillet 12 inch"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Selección de la papa, corte uniforme y gestión del almidón",
+      "paragraphs": [
+        "Esta guía de papas panaderas para carne parte de una regla básica: elegir tubérculos de almidón medio como Mona Lisa, Kennebec o papa amarilla firme. Una variedad demasiado harinosa se deshace al voltearla con pinzas, mientras que una cerosa excesiva queda gomosa. Corta rodajas exactas de 4 mm con mandolina para que todas alcancen los 93 °C (200 °F) internos al mismo tiempo sin quemar los bordes.",
+        "A diferencia de la técnica para lograr papas amarillas fritas crujientes en doble fritura, aquí no conviene lavar ni remojar en exceso las láminas después de cortarlas. Solo sécalas a conciencia con papel absorbente o un paño limpio antes de llevarlas al hierro. Eliminar la humedad superficial evita el estallido de aceite y permite que la grasa del tocino se adhiera desde el primer minuto."
+      ]
+    },
+    {
+      "bullets": [
+        "Añade 15 ml de aceite de oliva virgen extra para subir el punto de humo",
+        "Distribuye las rodajas en dos capas solapadas como máximo",
+        "Salpimienta recién cuando la papa comience a traslucirse",
+        "Usa sartenes de hierro fundido para carne ya curados y sin residuos húmedos"
+      ],
+      "heading": "Hierro fundido y grasa de tocino: trucos de parrilla",
+      "paragraphs": [
+        "Aplicar buenos trucos de parrilla en papas panaderas para carne exige elegir un sartén grueso. Un disco de hierro fundido de 4 a 5 mm estabiliza la temperatura frente a ráfagas de viento en el asador. Mientras la Victoria Skillet 25 cm brilla en guarniciones individuales por su ligereza de 2,1 kg, la Lodge L10SK3 de 30,5 cm evita amontonar capas en asados familiares.",
+        "Arranca siempre en frío con 150 g de tocino o panceta ahumada picada en bastones de 1 cm sobre zona de calor indirecto a 155 °C (310 °F). Ese renderizado lento extrae grasa pura sin quemar los sólidos proteicos. Retira el tocino crujiente con espumadera y reserva; volverá al final para aportar contraste salado y textura sin ablandarse durante el confitado de las papas."
+      ]
+    },
+    {
+      "callout": {
+        "label": "Consejo de Parrillero",
+        "text": "Si asas en barbacoa con tapa cerrada, evita exceder los 220 °C (430 °F) durante la etapa final o el ajo picado amargará la grasa del tocino antes de dorar la papa."
+      },
+      "heading": "Doble fase térmica e integración de espárragos",
+      "paragraphs": [
+        "Con la sartén sobre brasa media-indirecta a 165–175 °C (330–350 °F), cocina las papas tapadas parcialmente durante 15 minutos con cebolla blanca en pluma y dos dientes de ajo aplastados. El vapor controlado ablanda el núcleo sin deshacer la lámina. Pasado ese tiempo, destapa y mueve el hierro hacia fuego directo a 215 °C (420 °F) para activar la reacción de Maillard en la cara inferior.",
+        "Los espárragos verdes medianos (10–12 mm de calibre) entran en escena solo durante los últimos 4 a 5 minutos, troceados en segmentos de 4 cm tras descartar la base fibrosa. Al saltearlos a 200 °C (390 °F) sobre la grasa caliente, conservan un verde vivo y un mordisco firme. Reincorpora el tocino reservado los últimos 60 segundos para perfumar el conjunto con aroma ahumado."
+      ]
+    },
+    {
+      "heading": "Sincronización y consejos para servir con lomo asado",
+      "paragraphs": [
+        "Entre los consejos clave para papas panaderas para carne destaca la sincronización con el reposo del corte. Mientras un lomo fino o solomillo Angus madurado en seco 21 días descansa 8 minutos fuera del fuego a 54 °C (130 °F) internos, el hierro fundido termina de caramelizar las papas en la zona templada de la parrilla, llegando ambos a la tabla exactamente a la misma temperatura.",
+        "Al retirar la sartén del asador, aprovecha el calor residual para fundir una nuez de mantequilla compuesta de ajo asado y hierbas sobre el borde de la guarnición, o equilibra la untuosidad del tocino sirviendo un chimichurri argentino auténtico al costado. El contraste entre la acidez del vinagre, el lomo jugoso y la costra crocante del hierro cierra un plato de steakhouse impecable."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "No hace falta hervirlas antes si respetas el corte de 4 mm y la fase inicial tapada a 165 °C (330 °F). Hervir previamente introduce exceso de agua libre, lo que provoca salpicaduras en la grasa de tocino e impide formar una costra dorada uniforme en el hierro.",
+      "question": "¿Se pueden pre-cocer las papas antes de llevar el hierro a la parrilla?"
+    },
+    {
+      "answer": "Para cuatro comensales junto a un lomo, necesitas una base de al menos 25 a 26 cm reales, equivalente a una sartén de 30,5 cm (12 pulgadas) como la Lodge L10SK3. Una Victoria Skillet 25 cm funciona bien, pero limita la ración a dos o tres porciones.",
+      "question": "¿Qué diámetro de sartén de hierro es mejor para 4 personas?"
+    },
+    {
+      "answer": "Precalienta la sartén de forma gradual con el tocino desde frío y verifica que las láminas de papa estén completamente secas. Además, espera al menos 4 minutos sin moverlas durante la fase de sellado a 215 °C (420 °F); cuando se forma la costra, se despegan solas.",
+      "question": "¿Cómo evitar que las papas se peguen al hierro fundido en la barbacoa?"
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-papas-amarillas-fritas-crujientes",
+    "mantequilla-compuesta-ajo-asado-hierbas-bife",
+    "receta-chimichurri-argentino-autentico",
+    "mejores-sartenes-hierro-fundido-carne"
+  ]
+}

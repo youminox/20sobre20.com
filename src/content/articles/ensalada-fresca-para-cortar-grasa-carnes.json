@@ -1,0 +1,161 @@
+{
+  "id": 224,
+  "slug": "ensalada-fresca-para-cortar-grasa-carnes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "salsas-guarniciones",
+  "title": "Ensaladas Frescas y Vinagretas Ácidas que Equilibran Cortes Marmoleados",
+  "metaDescription": "Guía completa sobre ensaladas para acompañar carne asada: técnica paso a paso, tiempos y temperaturas exactas, tabla práctica y recomendaciones para tu parrilla.",
+  "primaryKeyword": "ensaladas para acompañar carne asada",
+  "secondaryKeywords": [
+    "ensaladas para acompañar carne asada guia",
+    "ensaladas para acompañar carne asada trucos parrilla",
+    "ensaladas para acompañar carne asada consejos"
+  ],
+  "searchIntentSummary": "Guía informativa en español orientada a resolver ensaladas para acompañar carne asada con pasos prácticos, tabla y recomendación real.",
+  "amazonBrandsModels": [
+    "Victorinox Fibrox 20 cm",
+    "Teakhaus End Grain"
+  ],
+  "grillSpecBadge": {
+    "capacityOrSize": "Proporción base: 150 g de verde por cada 350 g de carne",
+    "categoryFocus": "Guarniciones ácidas para cortes grasos",
+    "fuelOrMaterial": "Hojas amargas + vinagretas cítricas o de vino",
+    "idealTemp": "Servicio de ensalada: 6–8 °C (43–46 °F)",
+    "keyAlert": "Aliña máximo 3 minutos antes de servir para evitar que la sal y el ácido marchiten la fibra."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1173,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las mejores ensaladas para acompañar carne asada combinan hojas amargas y crujientes —como rúcula, radicchio o escarola— con vinagretas ácidas (pH 2,8–3,4) elaboradas en proporción 3:1 de aceite y ácido. Esta acidez emulsiona la grasa intramuscular fundida a 55 °C (131 °F) en cortes marmoleados, limpia el paladar entre bocados y realza la costra Maillard.",
+  "comparisonTable": {
+    "caption": "Maridaje técnico de ensaladas según el nivel de marmoleo y grasa del corte",
+    "headers": [
+      "Corte y marmoleo",
+      "Base vegetal ideal",
+      "Ácido recomendado",
+      "Proporción aceite:ácido"
+    ],
+    "rows": [
+      [
+        "Ribeye / Ojo de bife (alto marmoleo)",
+        "Rúcula salvaje y radicchio",
+        "Vinagre de Jerez reserva o limón",
+        "2,5 : 1 (acidez marcada)"
+      ],
+      [
+        "Picaña / Tapilla con capa grasa",
+        "Berros, hinojo laminado y endibia",
+        "Vinagre de manzana o lima fresca",
+        "2 : 1 (corte intenso)"
+      ],
+      [
+        "Entraña / Asado de tira (21 días)",
+        "Escarola rizada y perejil plano",
+        "Vino tinto envejecido + mostaza",
+        "3 : 1 (equilibrio clásico)"
+      ],
+      [
+        "Lomo bajo / New York Strip (medio)",
+        "Cogollos de Tudela y rabanito",
+        "Vinagre balsámico blanco o yuzu",
+        "3 : 1 (frescor suave)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "analysis": "En la preparación de ensaladas para acompañar carne asada, un cuchillo desequilibrado o grueso aplasta las hierbas frescas y ennegrece el perejil o la albahaca por rotura celular. El Victorinox Fibrox de 20 cm destaca por su hoja estampada de 2 mm y vaciado plano, que corta chalotas en aros translúcidos y rabanitos con mínima resistencia. Con solo 158 g, resulta ágil durante sesiones largas entre el asador y la tabla. Su acero X50CrMoV15 resiste bien la acidez de cítricos y vinagres si se lava y seca tras el corte, y recupera el filo en segundos con chaira.",
+      "badge": "Imprescindible para corte fino",
+      "bestFor": "Laminar hinojo, chalotas, hierbas frescas y trinchar cortes en parrilla",
+      "cons": [
+        "Acero de dureza media que requiere chaira cada pocos usos para mantener el filo láser",
+        "Estética puramente funcional frente a cuchillos forjados con virola pesada"
+      ],
+      "dimensionsOrWeight": "Hoja 20 cm (8 in) / Longitud total 33,5 cm / Peso 158 g",
+      "fuelOrPower": "Manual (filo liso estampado de 2 mm de espesor)",
+      "keySpecs": [
+        "Acero suizo X50CrMoV15 templado a 55-56 HRC",
+        "Ángulo de afilado de fábrica 15° por cara",
+        "Mango ergonómico Fibrox TPE con certificación NSF"
+      ],
+      "material": "Acero inoxidable X50CrMoV15 (55-56 HRC) y mango TPE antideslizante",
+      "name": "Victorinox Fibrox Pro Cuchillo de Chef 20 cm",
+      "priceRange": "38 – 52 USD / 35 – 48 EUR",
+      "pros": [
+        "Geometría de hoja fina que rebana cebolla y hierbas sin oxidarlas ni aplastarlas",
+        "Agarre seguro incluso con manos húmedas de aceite, jugo cárnico o vinagreta"
+      ],
+      "queryES": "Victorinox Fibrox 20 cm",
+      "queryUS": "Victorinox Fibrox Pro 8 inch chef knife"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué el ácido y el amargor cortan el sebo de res",
+      "paragraphs": [
+        "Cuando un corte Angus o Hereford con maduración seca de 21 días sale de la parrilla o el asador a 54 °C (130 °F) en el centro, su grasa intramuscular rica en ácido esteárico y oleico empieza a solidificarse al bajar de 40 °C (104 °F). Si solo sumas almidones pesados o mantequilla compuesta de ajo asado, la película lipídica satura las papilas gustativas tras el tercer bocado.",
+        "Las ensaladas para acompañar carne asada funcionan por contraste químico y térmico. El ácido acético del vinagre o cítrico del limón (pH entre 2,4 y 3,2) reduce la tensión superficial de la grasa en boca, mientras los compuestos amargos de las hojas verdes estimulan la salivación. Así recuperas la percepción del umami cárnico y del ahumado de la barbacoa sin fatiga sensorial."
+      ]
+    },
+    {
+      "bullets": [
+        "Rúcula y berros: notas picantes de isotiocianatos que potencian la costra caramelizada.",
+        "Radicchio e hinojo: amargor limpio y frescor anisado tras cortes con hueso.",
+        "Cebolla morada encurtida 15 minutos en lima: suaviza el sulfuro y suma acidez crujiente.",
+        "Escamas de sal Maldon al final: aportan chasquido mineral sin deshidratar la hoja."
+      ],
+      "heading": "Hojas, vegetales crujientes y proporción exacta de vinagreta",
+      "paragraphs": [
+        "Evita las lechugas iceberg o mantecosas demasiado acuosas: bajo el calor que irradia un chuletón recién trinchado se colapsan en segundos. En esta guía técnica de ensaladas para acompañar carne asada priorizamos hojas con nervadura firme, buen contenido de polifenoles amargos y bulbos laminados a 1,5 mm que aporten textura mecánica frente a la ternura de la fibra cárnica.",
+        "La fórmula estándar de 3 partes de aceite de oliva virgen extra por 1 de ácido admite ajustes según el marmoleo: en cortes muy veteados funciona mejor un ratio 2:1 emulsionado con 8 g de mostaza Dijon por cada 120 ml. Si buscas un perfil más herbal de asador sudamericano, alterna con un chimichurri tradicional bien acidificado o papas amarillas crujientes como contraste."
+      ]
+    },
+    {
+      "callout": {
+        "label": "Regla de servicio en steakhouse",
+        "text": "Emulsiona la vinagreta con antelación en frasco cerrado, pero viértela sobre las hojas exactamente 2 minutos antes de llevar la carne de la barbacoa a la mesa; la sal deshidrata la celulosa por ósmosis en menos de 8 minutos."
+      },
+      "heading": "Técnica de corte, secado y temperatura de emplatado",
+      "paragraphs": [
+        "La mayor parte de las vinagretas fracasa porque la hoja llega húmeda al bol. Tras lavar los brotes en agua fría a 4 °C (39 °F), centrifúgalos a conciencia y sécalos sobre papel absorbente: cualquier película de agua diluye el aceite y hace que el aderezo resbale al fondo del plato, dejando la ensalada insípida y encharcada junto al jugo de la carne.",
+        "Para laminar chalotas, hinojo o rabanitos en juliana uniforme de 1–2 mm sin machacar las paredes celulares, necesitas una hoja fina y una tabla estable de testa como las Teakhaus End Grain, que protegen el filo. Como trucos de parrilla efectivos, sirve la ensalada aparte en fuente fría o en un extremo del plato templado, nunca directamente debajo de la pieza recién reposada."
+      ]
+    },
+    {
+      "heading": "Errores comunes al maridar guarniciones verdes con asados",
+      "paragraphs": [
+        "El primer fallo habitual es abusar de cremas lácteas, quesos azules pesados o aderezos tipo César sobre cortes ya grasos como la picaña o el bife ancho. Sumar grasa láctea saturada sobre grasa bovina anula el propósito refrescante del plato. Estos consejos sobre ensaladas para acompañar carne asada apuntan siempre a vinagretas translúcidas o emulsiones ligeras sin yema ni nata.",
+        "El segundo error ocurre al cocinar en kamado cerámico o parrilla de carbón y aliñar con exceso de vinagre balsámico dulce industrial: el azúcar añadido enmascara la caramelización natural de la carne. Reserva el balsámico denso para quesos curados y opta por vinagre de Jerez, vino tinto o cítricos recién exprimidos, ajustando con pimienta negra molida al momento y ralladura de limón."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "El vinagre de Jerez reserva o el de vino tinto añejo ofrecen acidez incisiva (6–7 % de ácido acético) sin dulzor residual. Combínalos en proporción 2,5:1 con aceite de oliva virgen extra y una pizca de mostaza Dijon para estabilizar la emulsión y cortar el marmoleo en cada bocado.",
+      "question": "¿Cuál es el mejor vinagre para equilibrar un ribeye o entrecot muy graso?"
+    },
+    {
+      "answer": "Aliña exactamente 2 o 3 minutos antes de llevar la carne a la mesa. Tanto la sal como el ácido destruyen la turgencia de las hojas tiernas por ósmosis en menos de 8 minutos. Puedes dejar la vinagreta emulsionada en un tarro a temperatura ambiente hasta el último momento.",
+      "question": "¿Con cuánta antelación se debe aliñar una ensalada para barbacoa?"
+    },
+    {
+      "answer": "Sirve la ensalada fresca entre 6 y 8 °C (43–46 °F), nunca helada ni recalentada al sol junto a la parrilla. Ese contraste térmico frente a un corte reposado a 55 °C (131 °F) evita que el calor marchite los brotes y mantiene intacto el crujiente.",
+      "question": "¿Qué temperatura debe tener la ensalada frente a la carne recién asada?"
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-papas-amarillas-fritas-crujientes",
+    "mantequilla-compuesta-ajo-asado-hierbas-bife",
+    "receta-chimichurri-argentino-autentico",
+    "kamado-joe-classic-iii-analisis"
+  ]
+}

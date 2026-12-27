@@ -1,0 +1,160 @@
+{
+  "id": 241,
+  "slug": "que-es-el-flat-iron-steak-corte",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cortes-de-carne",
+  "title": "Qué es el Flat Iron Steak: El Corte Tierno Poco Conocido",
+  "metaDescription": "Guía completa sobre qué es el flat iron steak: técnica paso a paso, tiempos y temperaturas exactas, tabla práctica y recomendaciones para tu parrilla.",
+  "primaryKeyword": "qué es el flat iron steak",
+  "secondaryKeywords": [
+    "qué es el flat iron steak guia",
+    "qué es el flat iron steak trucos parrilla",
+    "qué es el flat iron steak consejos"
+  ],
+  "searchIntentSummary": "Guía informativa en español orientada a resolver qué es el flat iron steak con pasos prácticos, tabla y recomendación real.",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "ThermoPro TP19H"
+  ],
+  "grillSpecBadge": {
+    "capacityOrSize": "Pieza de 220–340 g y 2–2,5 cm",
+    "categoryFocus": "Cortes de carne y parrilla",
+    "fuelOrMaterial": "Carbón, leña o hierro fundido",
+    "idealTemp": "54 °C / 130 °F (punto jugoso)",
+    "keyAlert": "No superar 60 °C internos ni cortar a favor de fibra"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1153,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El flat iron steak es un corte vacuno procedente de la paletilla o aguja (músculo infraespinoso), conocido en España como filete de llana y en Latinoamérica como marucha sin nervio. Tras retirar la telilla central, resulta el segundo corte más tierno de la res después del solomillo, con gran infiltración grasa ideal para parrilla, barbacoa o asador.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica del flat iron frente a cortes clásicos de asador",
+    "headers": [
+      "Corte",
+      "Músculo / Origen",
+      "Terneza y marmoleo",
+      "Punto óptimo (°C / °F)"
+    ],
+    "rows": [
+      [
+        "Flat Iron Steak",
+        "Infraespinoso (paleta/aguja)",
+        "Muy tierno, marmoleo medio-alto",
+        "54 °C / 130 °F"
+      ],
+      [
+        "Solomillo / Lomo fino",
+        "Psoas mayor (lomo bajo)",
+        "Máxima terneza, magro",
+        "52 °C / 125 °F"
+      ],
+      [
+        "Bife de chorizo",
+        "Longissimus (lomo alto/bajo)",
+        "Tierno, grasa dorsal firme",
+        "55 °C / 131 °F"
+      ],
+      [
+        "Entraña fina",
+        "Diafragma (costillar)",
+        "Fibra suelta, sabor intenso",
+        "56 °C / 133 °F"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "analysis": "En un corte fino como el flat iron, un error de 45 segundos sobre la parrilla pasa la carne de un centro jugoso a una pieza seca. El ThermoPro TP19H responde en apenas 2 a 3 segundos con una precisión de ±0,5 °C, permitiéndote retirar el filete exactamente a 51 °C (124 °F) para que el calor residual lo estabilice en 54 °C (130 °F). Su sonda fina de acero inoxidable perfora sin perder jugos y la pantalla retroiluminada gira 180° para leer con comodidad sobre el humo del asador o una sartén caliente.",
+      "badge": "Control térmico esencial",
+      "bestFor": "Clavar el punto jugoso de 54 °C en cortes finos a la brasa",
+      "cons": [
+        "No está diseñado para dejarlo dentro del asador cerrado"
+      ],
+      "dimensionsOrWeight": "Sonda plegable de 10 cm / 115 g",
+      "fuelOrPower": "1 pila AAA incluida",
+      "keySpecs": [
+        "Lectura en 2-3 segundos con ±0,5 °C de precisión",
+        "Rango de -50 °C a 300 °C (-58 °F a 572 °F)",
+        "Impermeabilidad IP65 y pantalla rotatoria 180°"
+      ],
+      "material": "Acero inoxidable grado alimentario y carcasa ABS",
+      "name": "ThermoPro TP19H Termómetro Digital de Lectura Instantánea",
+      "priceRange": "18 € - 25 € / $18 - $24 USD",
+      "pros": [
+        "Evita pasarse de cocción en filetes delgados de 2 cm",
+        "Imán trasero y bloqueo de lectura para brasas intensas"
+      ],
+      "queryES": "ThermoPro TP19H termometro carne",
+      "queryUS": "ThermoPro TP19H digital meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Origen anatómico y qué es el flat iron steak en carnicería",
+      "paragraphs": [
+        "Si te preguntas qué es el flat iron steak, su origen explica por qué pasó desapercibido durante décadas. Se extrae del cuarto delantero de la res, concretamente del músculo infraespinoso situado sobre la escápula. En España suele venderse entero como llana o pez con nervio, mientras que en Argentina, Uruguay y Perú se conoce como marucha o bife de paleta antes de limpiarlo.",
+        "Históricamente se destinaba a guisos porque una lámina gruesa de colágeno atraviesa la pieza por el centro. Cuando el carnicero filetea esa fascia central en horizontal con un cuchillo deshuesador de hoja flexible, obtiene dos planchas uniformes de 2 a 2,5 cm de grosor y unos 250 a 340 g: los auténticos flat iron, con forma rectangular que recuerda a una antigua plancha de ropa."
+      ]
+    },
+    {
+      "callout": {
+        "label": "Criterio de selección en carnicería",
+        "text": "Exige siempre el corte ya separado de su nervio central; si ves una línea blanca nacarada recorriendo el centro a lo largo, aún conserva la fascia dura y se encogerá sobre la brasa."
+      },
+      "heading": "Por qué compite en terneza y sabor con cortes nobles de steakhouse",
+      "paragraphs": [
+        "Estudios de perfilado muscular realizados por las universidades de Nebraska y Florida demostraron que el infraespinoso limpio es el segundo músculo más tierno de toda la canal bovina, solo por detrás del solomillo. Frente a cortes populares como el bife de chorizo o el ribeye, ofrece una mordida igual de mantecosa a una fracción del precio, manteniendo un perfil férrico más profundo que recuerda a la entraña fina.",
+        "En ganadería británica de pastura y grano como Angus o Hereford, este corte desarrolla una veta intramuscular muy fina y repartida de extremo a extremo. Cuando la pieza recibe una maduración seca de 21 días en cámara controlada, las enzimas relajan todavía más las fibras y concentran el umami, logrando en parrilla una jugosidad comparable a la de piezas gruesas de hueso como el tomahawk."
+      ]
+    },
+    {
+      "bullets": [
+        "Temperatura de reposo: atempera la carne 30 minutos fuera de la nevera antes de asar.",
+        "Punto ideal: retira a 51 °C (124 °F) para servir jugoso a 54 °C (130 °F).",
+        "Límite térmico: nunca superes los 60 °C (140 °F) o las fibras expulsarán su jugo.",
+        "Marinado opcional: acepta marinados ácidos ligeros de 30 minutos gracias a su fibra abierta."
+      ],
+      "heading": "Trucos de parrilla, barbacoa y sellado en hierro fundido",
+      "paragraphs": [
+        "Como tiene un espesor contenido de entre 2 y 2,5 cm, el flat iron requiere calor directo intenso para formar costra Maillard antes de que el interior pierda humedad. En barbacoa o asador de carbón, trabaja con brasa viva a 240–260 °C (465–500 °F) a unos 10 cm de la rejilla, o apoya una sartén pesada de hierro fundido Lodge L10SK3 sobre la parrilla para maximizar el contacto térmico.",
+        "Seca muy bien la superficie con papel absorbente y sala con sal gruesa o escamas justo antes de llevarlo al fuego. Sella de 3 a 4 minutos por cara volteando una o dos veces hasta alcanzar 51 °C (124 °F) en el centro. En asados costeros húmedos, como en jornadas de parrilla en Punta Hermosa, precalentar bien el hierro evita que la brisa enfríe el sellado."
+      ]
+    },
+    {
+      "heading": "Consejos de reposo, corte a contrafibra y servicio en mesa",
+      "paragraphs": [
+        "Una vez fuera del asador o de la plancha, el reposo marca la diferencia entre un plato seco y uno jugoso. Coloca el flat iron sobre una rejilla elevada o tabla templada durante 5 a 7 minutos cubierto de forma holgada sin sellarlo en papel aluminio, de modo que la costra siga crujiente mientras los jugos internos se redistribuyen hacia los bordes.",
+        "Para servir, identifica la dirección longitudinal de las fibras y rebana en láminas de 1 cm en ángulo perpendicular con un cuchillo chuletero bien afilado, como un acero inoxidable Victorinox Fibrox. Un corte limpio a contrafibra acorta el músculo al masticar y potencia la sensación de terneza, funcionando igual de bien con chimichurri fresco, sal Maldon o en tacos y fajitas de nivel steakhouse."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "En España pídelo como filete de llana o pez limpio sin el nervio central; en Argentina, Uruguay o Chile solicítalo como marucha limpia o bife de paleta; y en México pide espaldilla o diezmillo limpio separado en dos filetes planos sin fascia intermedia.",
+      "question": "¿Cómo pido el flat iron steak en una carnicería de España o Latinoamérica?"
+    },
+    {
+      "answer": "Ambos proceden del mismo músculo infraespinoso, pero el top blade se corta en rodajas transversales atravesadas por una banda dura de tejido conectivo. El flat iron, en cambio, se filetea longitudinalmente retirando por completo ese nervio central, dejando dos piezas uniformes totalmente aprovechables y tiernas.",
+      "question": "¿Qué diferencia hay entre el flat iron steak y el top blade steak?"
+    },
+    {
+      "answer": "No es recomendable llevarlo más allá de los 60 °C (140 °F). Aunque tiene buena infiltración grasa, es un corte delgado de 2 a 2,5 cm y el calor prolongado contrae sus fibras rápido. Para disfrutar su terneza natural, cocínalo entre 52 °C y 56 °C.",
+      "question": "¿Se puede cocinar el flat iron steak bien hecho sin que quede duro?"
+    }
+  ],
+  "relatedSlugs": [
+    "bife-de-chorizo-vs-ribeye-diferencias",
+    "entrana-fina-vs-vacio-diferencias",
+    "que-es-el-corte-tomahawk-peso-coccion",
+    "victorinox-fibrox-cuchillo-chuletero-analisis"
+  ]
+}

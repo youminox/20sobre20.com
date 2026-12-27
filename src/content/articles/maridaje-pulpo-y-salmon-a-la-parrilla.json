@@ -1,0 +1,161 @@
+{
+  "id": 212,
+  "slug": "maridaje-pulpo-y-salmon-a-la-parrilla",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maridaje-bebidas",
+  "title": "Vinos Blancos y Rosados con Cuerpo para Pulpo y Salmón a la Brasa",
+  "metaDescription": "Guía completa sobre vino para pulpo y salmón a la parrilla: técnica paso a paso, tiempos y temperaturas exactas, tabla práctica y recomendaciones para tu parrilla.",
+  "primaryKeyword": "vino para pulpo y salmón a la parrilla",
+  "secondaryKeywords": [
+    "vino para pulpo y salmón a la parrilla guia",
+    "vino para pulpo y salmón a la parrilla trucos parrilla",
+    "vino para pulpo y salmón a la parrilla consejos"
+  ],
+  "searchIntentSummary": "Guía informativa en español orientada a resolver vino para pulpo y salmón a la parrilla con pasos prácticos, tabla y recomendación real.",
+  "amazonBrandsModels": [
+    "Lodge LDP3 Reversible",
+    "ThermoPro TP19H"
+  ],
+  "grillSpecBadge": {
+    "capacityOrSize": "Cortes de 2,5–3 cm (1–1,2 in)",
+    "categoryFocus": "Maridaje marino y brasa",
+    "fuelOrMaterial": "Carbón vegetal o plancha de hierro",
+    "idealTemp": "Servicio: 9–12 °C (48–54 °F) | Brasa: 220–250 °C",
+    "keyAlert": "Evita tintos tánicos con pescado azul: generan sabor metálico."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1134,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mejor vino para pulpo y salmón a la parrilla es un blanco con cuerpo y crianza sobre lías —Godello, Albariño estructurado o Chardonnay de roble sutil— o un rosado gastronómico de Garnacha o Pinot Noir. Sírvelos entre 9 °C y 12 °C (48–54 °F) para equilibrar grasa, colágeno y notas ahumadas.",
+  "comparisonTable": {
+    "caption": "Comparativa de vinos blancos y rosados para pulpo y salmón a la brasa",
+    "headers": [
+      "Estilo / Uva",
+      "Cuerpo y Crianza",
+      "Servicio (°C / °F)",
+      "Corte Ideal en Parrilla"
+    ],
+    "rows": [
+      [
+        "Godello / Albariño lías",
+        "Medio-alto, 6 meses lías",
+        "9–10 °C (48–50 °F)",
+        "Pulpo al carbón con pimentón"
+      ],
+      [
+        "Chardonnay roble sutil",
+        "Alto, 4–8 meses barrica",
+        "10–12 °C (50–54 °F)",
+        "Lomo de salmón con piel"
+      ],
+      [
+        "Rosado de Garnacha",
+        "Medio, maceración corta",
+        "9–11 °C (48–52 °F)",
+        "Pulpo y brochetas mixtas"
+      ],
+      [
+        "Rosado de Pinot Noir",
+        "Medio-alto, acidez tensa",
+        "10–12 °C (50–54 °F)",
+        "Salmón glaseado o teriyaki"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "analysis": "Cocinar productos marinos delicados directamente sobre rejillas abiertas suele romper la piel del salmón o provocar llamaradas por su grasa omega-3. La Lodge LDP3 Reversible resuelve este problema en barbacoas y asadores: sus 6,1 kg de hierro fundido acumulan calor masivo para dorar tentáculos de pulpo en 3 minutos por lado sin hervirlos en su propio jugo. Su cara lisa logra piel crujiente mientras el canal perimetral frena el goteo sobre el carbón. Ese tostado limpio permite que los blancos con lías brillen sin notas amargas de hollín; tras usarla, raspa en caliente y aceita.",
+      "badge": "Plancha Ideal para Mar y Brasa",
+      "bestFor": "Sellar pulpo cocido y lomos de salmón sin desgarros ni adherencias",
+      "cons": [
+        "Pesa 6,1 kg (13,5 lb), poco práctica para salidas ultraligeras.",
+        "Requiere secado inmediato y fina capa de aceite tras cada lavado."
+      ],
+      "dimensionsOrWeight": "50,8 x 26,7 cm (20 x 10,5 in) | 6,1 kg (13,5 lb)",
+      "fuelOrPower": "Carbón, leña, gas o inducción",
+      "keySpecs": [
+        "Doble cara: superficie lisa para piel crujiente y cara acanalada para marcado.",
+        "Retención térmica estable hasta 260 °C (500 °F) sobre parrilla o asador.",
+        "Borde perimetral recoge-grasas que evita llamaradas con el aceite del salmón."
+      ],
+      "material": "Hierro fundido curado con aceite vegetal",
+      "name": "Lodge LDP3 Reversible",
+      "priceRange": "35–55 € / $35–$55",
+      "pros": [
+        "Evita que el salmón se desmenuce o caiga entre los barrotes de la parrilla.",
+        "Transmite calor uniforme para lograr reacción de Maillard rápida en el pulpo."
+      ],
+      "queryES": "Lodge LDP3 Reversible",
+      "queryUS": "Lodge LDP3 Reversible"
+    }
+  ],
+  "sections": [
+    {
+      "callout": {
+        "label": "Regla de Oro en Copa",
+        "text": "Evita tintos jóvenes cargados de tanino con pescado azul a la brasa; apuesta por blancos con lías o rosados secos estructurados para prevenir sabores metálicos."
+      },
+      "heading": "Por qué el pulpo y el salmón exigen blancos con cuerpo o rosados estructurados",
+      "paragraphs": [
+        "El pulpo a la brasa aporta colágeno firme, notas dulces de caramelización y pimentón, mientras el salmón concentra grasa omega-3 bajo una piel tostada. A diferencia de cortes vacunos como picaña, entraña o wagyu de alto marmoleo —donde los tintos tánicos limpian la grasa—, los taninos chocan con el yodo marino y los aceites del pescado azul, generando un regusto metálico desagradable.",
+        "Por otro lado, un blanco ligero y básico desaparece frente al humo de carbón vegetal o leña de encina. Necesitas un vino para pulpo y salmón a la parrilla con glicerina, crianza sobre lías o paso sutil por barrica. Esa untuosidad abraza la textura carnosa del cefalópodo mientras una acidez firme (pH 3,1–3,3) limpia el paladar en cada bocado."
+      ]
+    },
+    {
+      "heading": "Mejores vinos blancos con volumen para la brasa marina",
+      "paragraphs": [
+        "Entre las opciones más fiables destacan el Godello de Valdeorras y el Albariño con seis meses de crianza sobre lías finas. El trabajo con lías aporta cremosidad en boca, fruta de hueso madura y salinidad mineral que dialogan con el tentáculo sellado y el aceite de oliva virgen extra. Sírvelos a 9–10 °C (48–50 °F) para conservar frescura y tensión aromática.",
+        "Para lomos de salmón de 2,5 a 3 cm (1–1,2 in) asados con piel crujiente, funciona mejor un Chardonnay costero —Limarí, Casablanca o Borgoña— con fermentación maloláctica parcial y roble francés discreto, o un Verdejo fermentado en fudre. Sus notas sutiles de avellana tostada replican la reacción de Maillard de la parrilla sin tapar la delicadeza del pescado."
+      ]
+    },
+    {
+      "bullets": [
+        "Garnacha de Navarra o Rioja: fruta roja fresca y amplitud para pulpo al carbón.",
+        "Pinot Noir costero: acidez tensa que aligera la untuosidad del salmón.",
+        "Syrah o Mourvèdre de Provenza: perfil especiado para glaseados de soja o miso.",
+        "Clarete tradicional de Tempranillo: estructura media para brochetas mixtas en barbacoa."
+      ],
+      "heading": "Rosados gastronómicos: el puente perfecto entre humo y pescado",
+      "paragraphs": [
+        "Cuando pulpo y salmón comparten asador o llevan marinados con pimentón ahumado, cítricos o glaseados suaves, un rosado seco con cuerpo supera a muchos blancos. Busca elaboraciones de color salmón pálido con 6 a 12 horas de maceración pelicular, cero azúcar residual y graduación entre 12,5 % y 13,5 %. Tienen nervio suficiente para cortar la grasa sin aportar astringencia.",
+        "Así como ciertas cervezas artesanales equilibran cortes ahumados en barbacoa, estos rosados actúan como comodín en parrilladas mixtas de mar y vegetales. Evita servirlos recién salidos del congelador: entre 10 °C y 12 °C (50–54 °F) en copa amplia despliegan fruta roja ácida, hierbas mediterráneas y volumen medio que sostiene el golpe directo del carbón."
+      ]
+    },
+    {
+      "heading": "Trucos de parrilla y punto exacto para cuidar el maridaje",
+      "paragraphs": [
+        "Un error técnico en el asador arruina hasta la mejor botella: el salmón pasado queda reseco y potencia notas amargas, mientras el pulpo mal sellado se vuelve gomoso. Parte de pulpo cocido —o cocinado a baja temperatura con circulador de precisión entre 77 °C y 80 °C (170–176 °F)— y sécalo bien con papel antes de marcarlo 2 a 3 minutos a 230–250 °C (450–480 °F).",
+        "En el salmón, controla el centro térmico con un termómetro rápido como el ThermoPro TP19H, de sonda fina y lectura en 2–3 segundos. Retira el lomo a 50–52 °C (122–125 °F) para conservar un corazón jugoso; el calor residual lo llevará a 54 °C (129 °F). Con ese punto exacto, esta guía de vino para pulpo y salmón a la parrilla rinde al máximo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Sí, pero solo tintos muy ligeros, sin crianza en roble y bajos en taninos, como una Mencía joven del Bierzo, un Pinot Noir fresco o un Gamay servidos a 13–14 °C (55–57 °F). Si el tinto tiene taninos marcados, reaccionará con la grasa del salmón dejando sabor metálico.",
+      "question": "¿Se puede servir vino tinto con pulpo o salmón a la parrilla?"
+    },
+    {
+      "answer": "Saca los blancos con crianza de la nevera 10 minutos antes para servirlos a 9–11 °C (48–52 °F) y los rosados estructurados a 10–12 °C (50–54 °F). Si hace más de 28 °C (82 °F) junto a la parrilla, usa una cubitera con agua y hielo al 50 %.",
+      "question": "¿A qué temperatura debe servirse el vino junto al asador en días cálidos?"
+    },
+    {
+      "answer": "Cuando uses glaseados tipo teriyaki, miel o ají picante en la parrilla, evita blancos secos muy tánicos o con mucha madera, porque acentúan el picor. Elige un Riesling alemán semiseco (Kabinett o Feinherb) o un rosado afrutado de Garnacha bien frío a 8–10 °C (46–50 °F).",
+      "question": "¿Qué vino elegir si el salmón o el pulpo llevan salsa picante o glaseado dulce?"
+    }
+  ],
+  "relatedSlugs": [
+    "maridaje-de-cervezas-con-carnes-a-la-parrilla",
+    "maridaje-picana-y-entrana-vinos-tintos",
+    "que-beber-con-wagyu-bms-8-9-para-limpiar-paladar",
+    "anova-precision-cooker-3-analisis"
+  ]
+}
