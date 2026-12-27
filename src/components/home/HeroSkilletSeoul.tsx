@@ -5,6 +5,12 @@ import gsap from "gsap";
 import { HERO_SKILLET_SLIDES } from "@/data/menu";
 import { RESTAURANT } from "@/lib/site";
 import { openChat } from "@/lib/chat-constants";
+import {
+  playGrillFlareUp,
+  setGrillAmbientScale,
+  startGrillAmbient,
+  stopGrillAmbient,
+} from "@/lib/grill-fire-sound";
 
 interface Particle {
   x: number;
@@ -22,11 +28,14 @@ interface Particle {
 export default function HeroSkilletSeoul() {
   const [activeIdx, setActiveIdx] = useState(0);
   const [selectedOption, setSelectedOption] = useState<string>(HERO_SKILLET_SLIDES[0].options[1]);
+  const [fireSoundOn, setFireSoundOn] = useState(false);
   const [tabUnderline, setTabUnderline] = useState<{ left: number; width: number }>({
     left: 0,
     width: 140,
   });
 
+  const sectionRef = useRef<HTMLElement | null>(null);
+  const fireSoundOnRef = useRef(false);
   const tabsContainerRef = useRef<HTMLDivElement | null>(null);
   const tabBtnRefs = useRef<(HTMLButtonElement | null)[]>([]);
   const skilletWrapRef = useRef<HTMLDivElement | null>(null);
@@ -282,6 +291,46 @@ export default function HeroSkilletSeoul() {
     };
   }, [activeIdx]);
 
+  // Smoothly fade ambient grill fire out when scrolling past Hero, and clean up on unmount
+  useEffect(() => {
+    const el = sectionRef.current;
+    if (!el || typeof IntersectionObserver === "undefined") {
+      return () => stopGrillAmbient();
+    }
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const entry = entries[0];
+        if (!entry) return;
+        const ratio = entry.intersectionRatio;
+        setGrillAmbientScale(ratio < 0.15 ? 0 : Math.min(1, ratio * 1.25));
+      },
+      { threshold: [0, 0.15, 0.35, 0.6, 0.85] }
+    );
+    observer.observe(el);
+    return () => {
+      observer.disconnect();
+      stopGrillAmbient();
+    };
+  }, []);
+
+  const handleActivateFire = () => {
+    if (burstTriggerRef.current) burstTriggerRef.current();
+    fireSoundOnRef.current = true;
+    setFireSoundOn(true);
+    startGrillAmbient();
+    playGrillFlareUp(true);
+  };
+
+  const handleToggleFireMute = () => {
+    if (fireSoundOnRef.current) {
+      fireSoundOnRef.current = false;
+      setFireSoundOn(false);
+      stopGrillAmbient();
+    } else {
+      handleActivateFire();
+    }
+  };
+
   const handleReserveWithCut = () => {
     const msg = `¡Hola 20sobre20! Quiero reservar mesa para disfrutar el ${slide.titleLine1} ${slide.titleLine2} (${selectedOption}) 🍽️🔥`;
     window.open(
@@ -292,7 +341,10 @@ export default function HeroSkilletSeoul() {
   };
 
   return (
-    <section className="relative min-h-[min(calc(100vh-74px),860px)] flex flex-col justify-between overflow-hidden bg-[#0c0b0b] text-[#efe3cf]">
+    <section
+      ref={sectionRef}
+      className="relative min-h-[min(calc(100vh-74px),860px)] flex flex-col justify-between overflow-hidden bg-[#0c0b0b] text-[#efe3cf]"
+    >
       {/* Seoul-style warm top-right corner radial glow */}
       <div
         aria-hidden="true"
@@ -331,7 +383,10 @@ export default function HeroSkilletSeoul() {
                   type="button"
                   role="tab"
                   aria-selected={activeIdx === idx}
-                  onClick={() => setActiveIdx(idx)}
+                  onClick={() => {
+                    setActiveIdx(idx);
+                    if (fireSoundOnRef.current) playGrillFlareUp(true);
+                  }}
                   className={`font-caps text-[11px] sm:text-[13px] font-semibold uppercase tracking-[0.16em] py-1 transition-colors duration-300 cursor-pointer ${
                     activeIdx === idx ? "text-[#efe3cf]" : "text-[#958a80] hover:text-[#efe3cf]/85"
                   }`}
@@ -399,6 +454,7 @@ export default function HeroSkilletSeoul() {
                     onClick={() => {
                       setSelectedOption(opt);
                       if (burstTriggerRef.current) burstTriggerRef.current();
+                      if (fireSoundOnRef.current) playGrillFlareUp(true);
                     }}
                     className={`px-3.5 sm:px-5 py-2.5 text-xs sm:text-sm transition-colors duration-200 cursor-pointer ${
                       oIdx > 0 ? "border-l border-[#efe3cf]/25" : ""
@@ -514,17 +570,38 @@ export default function HeroSkilletSeoul() {
               className="pointer-events-none absolute inset-0 h-full w-full z-20"
             />
 
-            {/* Flame replay micro-trigger */}
-            <button
-              type="button"
-              onClick={() => {
-                if (burstTriggerRef.current) burstTriggerRef.current();
-              }}
-              aria-label="Avivar el fuego de la sartén"
-              className="absolute bottom-3 right-3 z-30 inline-flex items-center gap-1.5 rounded-full border border-[#efe3cf]/20 bg-[#120e0c]/85 px-3 py-1.5 font-mono text-[10px] font-semibold text-[#e09a43] backdrop-blur-xs hover:border-[#e09a43] transition-colors cursor-pointer"
-            >
-              🔥 Avivar fuego
-            </button>
+            {/* Flame & Grill Burner ("Fogón") Sound Controls */}
+            <div className="absolute bottom-3 right-3 z-30 flex items-center gap-1.5">
+              <button
+                type="button"
+                onClick={handleActivateFire}
+                aria-label="Avivar el fuego de la sartén con sonido de fogón"
+                className={`inline-flex items-center gap-1.5 rounded-full border px-3.5 py-1.5 font-mono text-[10px] font-semibold backdrop-blur-xs transition-all cursor-pointer ${
+                  fireSoundOn
+                    ? "border-[#e09a43] bg-[#2a150b]/90 text-[#f6c478] shadow-[0_0_18px_rgba(224,154,67,0.38)]"
+                    : "border-[#efe3cf]/20 bg-[#120e0c]/85 text-[#e09a43] hover:border-[#e09a43]"
+                }`}
+              >
+                🔥 Avivar fuego
+              </button>
+
+              <button
+                type="button"
+                onClick={handleToggleFireMute}
+                aria-label={
+                  fireSoundOn ? "Silenciar sonido de fogón" : "Activar sonido de fogón"
+                }
+                aria-pressed={fireSoundOn}
+                className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-1.5 font-mono text-[10px] font-semibold backdrop-blur-xs transition-colors cursor-pointer ${
+                  fireSoundOn
+                    ? "border-[#e09a43]/60 bg-[#1c130d]/90 text-[#efe3cf] hover:border-[#efe3cf]"
+                    : "border-[#efe3cf]/18 bg-[#120e0c]/80 text-[#958a80] hover:border-[#e09a43] hover:text-[#e09a43]"
+                }`}
+              >
+                <span aria-hidden="true">{fireSoundOn ? "🔊" : "🔇"}</span>
+                <span>{fireSoundOn ? "Fogón ON" : "Sonido"}</span>
+              </button>
+            </div>
           </div>
         </div>
       </div>
