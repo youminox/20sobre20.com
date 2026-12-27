@@ -212,7 +212,7 @@ const INFO_SPECS = [
   ["cortes-de-carne", "como-cortar-la-carne-contra-la-fibra", "cortar carne contra la fibra", "Cómo Identificar y Cortar la Carne en Contra de la Fibra", ["Victorinox Fibrox 20 cm", "John Boos Maple R03"]],
   ["cortes-de-carne", "que-grosor-pedir-en-carniceria-para-bife", "grosor ideal para bife a la parrilla", "Qué Grosor Pedir en Carnicería para Bife de Chorizo y Ribeye", ["ThermoWorks Thermapen ONE", "Lodge L10SK3"]],
   ["cortes-de-carne", "que-es-la-arana-o-spider-steak", "qué es el corte araña carne", "Qué es el Corte Araña (Spider Steak) y Cómo Aprovecharlo", ["Lodge L10SK3", "OXO Good Grips Pinzas"]],
-  ["cortes-de-carne", "que-es-el-corte-picaña-con-tapa-de-grasa", "grasa de la picaña se come", "Cómo Hacer Cortes en Diamante en la Grasa de la Picaña", ["Victorinox Fibrox 20 cm", "Fogo Super Premium Lump"]],
+  ["cortes-de-carne", "que-es-el-corte-picana-con-tapa-de-grasa", "grasa de la picaña se come", "Cómo Hacer Cortes en Diamante en la Grasa de la Picaña", ["Victorinox Fibrox 20 cm", "Fogo Super Premium Lump"]],
   ["cortes-de-carne", "mollejas-y-achuras-parrilla-limpieza", "cómo limpiar mollejas parrilla", "Cómo Limpiar y Blanquear Mollejas y Achuras Antes de la Parrilla", ["OXO Good Grips Pinzas", "Weber Master-Touch GBS E-5750"]],
   ["cortes-de-carne", "carne-de-ternera-vs-vaca-vieja-diferencias", "ternera vs vaca vieja carne", "Ternera vs Novillo vs Vaca Madura: Diferencias de Textura y Sabor", ["Lodge L10SK3", "Sal Maldon Original"]],
   ["cortes-de-carne", "que-es-el-corte-matambre-de-res", "qué es el matambre de res", "Qué es el Matambre de Res y Cómo Tiernizarlo Antes del Fuego", ["Weber Rapidfire Chimenea", "ThermoPro TP19H"]],

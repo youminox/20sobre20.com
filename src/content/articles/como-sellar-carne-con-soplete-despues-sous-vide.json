@@ -1,0 +1,160 @@
+{
+  "id": 285,
+  "slug": "como-sellar-carne-con-soplete-despues-sous-vide",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "punto-coccion-tecnicas",
+  "title": "Cómo Sellar Carne Sous Vide con Soplete Sin Sabor a Gas",
+  "metaDescription": "Guía completa sobre sellar carne con soplete: técnica paso a paso, tiempos y temperaturas exactas, tabla práctica y recomendaciones para tu parrilla.",
+  "primaryKeyword": "sellar carne con soplete",
+  "secondaryKeywords": [
+    "sellar carne con soplete guia",
+    "sellar carne con soplete trucos parrilla",
+    "sellar carne con soplete consejos"
+  ],
+  "searchIntentSummary": "Guía informativa en español orientada a resolver sellar carne con soplete con pasos prácticos, tabla y recomendación real.",
+  "amazonBrandsModels": [
+    "Bernzomatic TS8000",
+    "Anova Precision Cooker 3.0"
+  ],
+  "grillSpecBadge": {
+    "capacityOrSize": "Cortes de 3 a 5 cm",
+    "categoryFocus": "Sellado sous vide con soplete",
+    "fuelOrMaterial": "Propano / MAP-Pro + boquilla latón",
+    "idealTemp": "1.980 °C – 2.040 °C en llama",
+    "keyAlert": "Evita quemadores de butano débil: dejan gas sin quemar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-10",
+  "publishedAt": "2027-04-10",
+  "updatedAt": "2027-04-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1102,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para sellar carne con soplete tras el sous vide sin sabor a gas, seca primero el corte por completo, usa combustible propano puro o MAP-Pro en un quemador de alta intensidad y mantén la punta de la llama azul a unos 4–5 cm. Mueve el soplete rápido sin detenerte y combina mantequilla clarificada al final.",
+  "comparisonTable": {
+    "caption": "Comparativa de combustibles y métodos para sellar carne tras cocción sous vide",
+    "headers": [
+      "Método / Gas",
+      "Temp. Llama / Base",
+      "Riesgo Sabor Gas",
+      "Tiempo por Cara"
+    ],
+    "rows": [
+      [
+        "Butano de cocina",
+        "1.430 °C (2.600 °F)",
+        "Alto (combustión lenta)",
+        "90 – 120 s"
+      ],
+      [
+        "Propano (cilindro azul)",
+        "1.980 °C (3.600 °F)",
+        "Muy bajo bien regulado",
+        "45 – 60 s"
+      ],
+      [
+        "MAPP / MAP-Pro",
+        "2.040 °C (3.700 °F)",
+        "Mínimo (llama oxidante)",
+        "30 – 45 s"
+      ],
+      [
+        "Soplete + difusor / hierro",
+        "480 °C radiante / 320 °C",
+        "Nulo",
+        "40 – 60 s"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "analysis": "El Bernzomatic TS8000 resuelve el problema clásico del sellado doméstico: los sopletes de pastelería de butano carecen de potencia y obligan a insistir demasiado tiempo sobre la grasa, depositando mercaptanos y sabor químico. Gracias a su boquilla de remolino y válvula reguladora de presión, el TS8000 genera una llama estable incluso inclinado hacia abajo sobre la parrilla o sartén de hierro. Combinado con un baño preciso en un circulador como el Anova Precision Cooker 3.0, permite dorar cortes gruesos de Angus madurados 21 días en menos de un minuto por lado sin crear banda gris interna.",
+      "badge": "Estándar Sous Vide",
+      "bestFor": "Sellado ultrarrápido de ribeye y picaña tras baño sous vide",
+      "cons": [
+        "Requiere adaptador o botella CGA600 (no usa cartuchos europeos estándar)",
+        "Sin difusor exige muñeca firme para no chamuscar"
+      ],
+      "dimensionsOrWeight": "27 × 10 × 4 cm · 620 g (sin cilindro)",
+      "fuelOrPower": "Propano (14.1 oz) o gas MAP-Pro",
+      "keySpecs": [
+        "Llama de remolino de alta intensidad regulable",
+        "Encendido piezoeléctrico instantáneo con botón de bloqueo",
+        "Compatible con difusor Searzall y cilindros CGA600"
+      ],
+      "material": "Cuerpo de aluminio fundido y boquilla de latón",
+      "name": "Bernzomatic TS8000 Soplete de Alta Intensidad",
+      "priceRange": "55 € – 75 € / $60 – $75",
+      "pros": [
+        "Combustión completa que evita residuos olorosos de hidrocarburos",
+        "Funciona invertido sin llamaradas ni pérdida de presión"
+      ],
+      "queryES": "Bernzomatic TS8000",
+      "queryUS": "Bernzomatic TS8000"
+    }
+  ],
+  "sections": [
+    {
+      "bullets": [
+        "Seca el corte con papel absorbente y déjalo airear 10 minutos sobre rejilla.",
+        "Apunta solo con la punta del cono azul exterior (zona más caliente, sin gas crudo).",
+        "Descarta el butano doméstico; prioriza propano limpio o MAP-Pro con boquilla de remolino."
+      ],
+      "heading": "Por qué el soplete deja sabor a gas y cómo evitarlo",
+      "paragraphs": [
+        "El temido gusto metálico o a combustible no viene de la llama en sí, sino de combustible sin quemar y grasa requemada. En los sopletes de butano de baja presión, el gas sale frío en la zona oscura del cono interior. Si acercas esa parte a la superficie fría y húmeda del corte, los aditivos odorizantes (mercaptanos) se condensan directamente sobre la grasa.",
+        "Para lograr una reacción de Maillard limpia tras sacar la pieza del Anova Precision Cooker 3.0, necesitas combustión completa y velocidad. Trabaja siempre en un espacio ventilado —idealmente sobre la rejilla del asador o una bandeja metálica—, abre la válvula al máximo para obtener un cono azul definido y aplica calor radiante a distancia constante sin ahogar la llama."
+      ]
+    },
+    {
+      "heading": "Preparación del corte: secado, salado y control térmico",
+      "paragraphs": [
+        "El error más común en esta guía para sellar carne con soplete es aplicar fuego directo sobre la humedad residual de la bolsa sous vide. El agua absorbe energía para evaporarse a 100 °C (212 °F), retrasando el dorado por encima de los 150 °C (302 °F) y forzando una exposición prolongada. Seca minuciosamente y, si dudas sobre cuándo salar la carne antes o después, añade sal gruesa justa antes del fuego.",
+        "Un truco de steakhouse muy efectivo en cortes nobles como lomo alto Hereford o entrecot Angus con 21 días de maduración seca consiste en bajar unos grados la temperatura interna antes de sellar. Si cocinaste a 54 °C (129 °F), reposa la pieza destapada 10 minutos o enfríala 3 minutos en nevera; así la superficie seca rápido y el centro conserva su punto jugoso."
+      ]
+    },
+    {
+      "callout": {
+        "label": "Regla de oro del ángulo",
+        "text": "Mantén el quemador a 45° respecto a la fibra muscular y en movimiento continuo. Detener la llama 3 segundos carboniza la proteína y amarga la costra."
+      },
+      "heading": "Técnica paso a paso y trucos de parrilla profesional",
+      "paragraphs": [
+        "Coloca la carne sobre una sartén de hierro fundido precalentada a 230 °C (446 °F) o directamente en la parrilla fría de tu barbacoa de carbón para recoger jugos sin quemar la encimera. Pincela una película mínima de aceite de aguacate o ghee —nunca mantequilla entera al inicio— y mueve el soplete en pasadas amplias y constantes a 4 o 5 centímetros de distancia.",
+        "El mejor método híbrido entre los trucos de parrilla para sellar carne con soplete consiste en combinar base y fuego superior: mientras el hierro sella la cara inferior, el soplete dora la superior simultáneamente. En los últimos 10 segundos, agrega mantequilla avellanada y romero para perfumar. Con el calor superficial tan breve, no hace falta esperar largo tiempo al reposar la carne después de asar."
+      ]
+    },
+    {
+      "heading": "Soplete puro vs. sellado inverso en asador y difusor",
+      "paragraphs": [
+        "Aunque el soplete resulta imbatible para dorar bordes irregulares, grasa lateral de picaña y huesos de chuletón sin cocer de más el interior, conviene compararlo con el sellado inverso en asador. Si ya tienes brasas encendidas en una barbacoa de carbón tipo Kettle, una cama de carbón al rojo vivo aporta notas ahumadas que el propano puro no reproduce por sí solo.",
+        "Para quienes buscan cero aroma a combustible en cocina interior, acoplar una malla difusora de acero inoxidable (como Searzall) sobre un quemador potente convierte la llama directa en calor infrarrojo uniforme. Entre los consejos clave para sellar carne con soplete, recuerda limpiar la rejilla de grasa carbonizada entre piezas y reservar el fuego desnudo para toques finales de precisión."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "No, ocurre justo lo contrario. El propano y el MAP-Pro arden a mayor temperatura (1.980 °C a 2.040 °C) y logran una combustión mucho más completa. Al dorar en la mitad de tiempo que un cartucho de butano, reducen drásticamente el contacto con gases sin quemar.",
+      "question": "¿El gas MAP-Pro o el propano dejan más sabor que el butano?"
+    },
+    {
+      "answer": "Sí, siempre que uses un quemador moderno con válvula reguladora, boquilla limpia y bombona de propano o MAP-Pro estándar, evitando sopletes viejos con fundentes de fontanería. El propano limpio genera dióxido de carbono y vapor de agua al quemarse correctamente en zonas ventiladas.",
+      "question": "¿Es seguro comer carne sellada directamente con soplete de ferretería?"
+    },
+    {
+      "answer": "Con un quemador de alta intensidad y el corte bien seco, bastan entre 30 y 60 segundos por cara en pasadas rápidas de vaivén. Si usas hierro fundido debajo al mismo tiempo, el sellado completo de un chuletón de 4 cm toma menos de 90 segundos.",
+      "question": "¿Cuánto tiempo debo aplicar la llama por cada cara del filete?"
+    }
+  ],
+  "relatedSlugs": [
+    "cuando-salar-la-carne-antes-o-despues",
+    "por-que-reposar-la-carne-despues-de-asar",
+    "que-es-el-reverse-sear-sellado-inverso",
+    "weber-original-kettle-e-5730-analisis"
+  ]
+}

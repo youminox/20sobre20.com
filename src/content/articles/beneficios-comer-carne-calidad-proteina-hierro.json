@@ -1,0 +1,161 @@
+{
+  "id": 264,
+  "slug": "beneficios-comer-carne-calidad-proteina-hierro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maduracion-razas-calidad",
+  "title": "Perfil Nutricional de la Carne Angus de Alta Calidad y Grasa Oleica",
+  "metaDescription": "Guía completa sobre valor nutricional carne angus: técnica paso a paso, tiempos y temperaturas exactas, tabla práctica y recomendaciones para tu parrilla.",
+  "primaryKeyword": "valor nutricional carne angus",
+  "secondaryKeywords": [
+    "valor nutricional carne angus guia",
+    "valor nutricional carne angus trucos parrilla",
+    "valor nutricional carne angus consejos"
+  ],
+  "searchIntentSummary": "Guía informativa en español orientada a resolver valor nutricional carne angus con pasos prácticos, tabla y recomendación real.",
+  "amazonBrandsModels": [
+    "Anova Precision Cooker 3.0",
+    "Lodge L10SK3"
+  ],
+  "grillSpecBadge": {
+    "capacityOrSize": "Cortes de 3,5 a 4,5 cm (300-450 g)",
+    "categoryFocus": "Nutrición y Grasa Oleica Angus",
+    "fuelOrMaterial": "Hierro Fundido y Cocción Controlada",
+    "idealTemp": "54 °C (129 °F) interno · Sellado 245 °C (473 °F)",
+    "keyAlert": "Evitar sobrecocción >68 °C (154 °F) para proteger B12 y grasas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "6 min de lectura",
+  "wordCount": 1143,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El valor nutricional de la carne Angus destaca por aportar de 20 a 23 g de proteína de alto valor biológico por cada 100 g crudos, entre 2,1 y 2,6 mg de hierro hemo biodisponible y hasta un 45 % de ácido oleico monoinsaturado en su grasa intramuscular.",
+  "comparisonTable": {
+    "caption": "Comparativa nutricional por 100 g en crudo de cortes Angus seleccionados",
+    "headers": [
+      "Corte Angus",
+      "Proteína (g)",
+      "Grasa / Oleico",
+      "Hierro hemo (mg)"
+    ],
+    "rows": [
+      [
+        "Solomillo / Lomo fino",
+        "22,5 g",
+        "6,5 g (42 % oleico)",
+        "2,6 mg"
+      ],
+      [
+        "Lomo bajo / Bife angosto",
+        "21,4 g",
+        "11,2 g (45 % oleico)",
+        "2,3 mg"
+      ],
+      [
+        "Ojo de bife / Ribeye",
+        "19,8 g",
+        "16,8 g (47 % oleico)",
+        "2,1 mg"
+      ],
+      [
+        "Entraña fina (Skirt)",
+        "20,6 g",
+        "12,4 g (43 % oleico)",
+        "2,8 mg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "analysis": "En cortes Angus gruesos de 4 cm (1,5 pulgadas), la cocción directa prolongada desnaturaliza proteínas en exceso y degrada vitaminas hidrosolubles como la B6 y la B12 junto con los jugos perdidos. Con el Anova Precision Cooker 3.0 a 54 °C (129 °F) durante 90 minutos, la carne alcanza un punto uniforme sin superar el umbral donde el colágeno se contrae bruscamente. Así conservas prácticamente todo el hierro hemo y mantienes la grasa intramuscular estable antes de un sellado relámpago de 45 segundos por cara en hierro fundido a 250 °C (482 °F).",
+      "badge": "Mejor Precisión Nutricional",
+      "bestFor": "Retener vitaminas del grupo B, hierro hemo y jugosidad sin oxidar la grasa oleica",
+      "cons": [
+        "Exige sellado posterior en sartén Lodge L10SK3 o parrilla muy caliente",
+        "Requiere bolsas aptas para vacío y recipiente profundo"
+      ],
+      "dimensionsOrWeight": "32,5 cm de alto · 0,88 kg",
+      "fuelOrPower": "Eléctrico 1100 W (Wi-Fi dual-band)",
+      "keySpecs": [
+        "Estabilidad térmica de ±0,1 °C (0,2 °F)",
+        "Caudal de 8 L/min para baños hasta 30 L",
+        "Rango operativo de 0 °C a 92 °C (32–197 °F)"
+      ],
+      "material": "Acero inoxidable 304 y policarbonato térmico",
+      "name": "Anova Precision Cooker 3.0",
+      "priceRange": "160 € – 210 € / $179 – $219",
+      "pros": [
+        "Mantiene el ácido oleico íntegro por debajo de su punto de oxidación térmica",
+        "Evita la pérdida de hierro hemo y mioglobina al sellar al vacío"
+      ],
+      "queryES": "Anova Precision Cooker 3.0",
+      "queryUS": "Anova Precision Cooker 3.0"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Proteína completa, hierro hemo y micronutrientes clave",
+      "paragraphs": [
+        "La genética Angus se distingue frente a otras razas británicas, como la Hereford, por desarrollar fibras musculares finas intercaladas con un marmoleo uniforme sin capas gruesas de sebo externo. Una ración de 200 g de lomo bajo aporta alrededor de 43 g de proteína completa con los nueve aminoácidos esenciales, destacando la leucina (cerca de 3,5 g), clave para la síntesis muscular y la recuperación tras esfuerzo físico.",
+        "En esta guía sobre el valor nutricional de la carne Angus conviene subrayar la densidad de hierro hemo ligado a la mioglobina, cuya tasa de absorción intestinal ronda el 20–30 %, muy por encima del hierro no hemo vegetal. Sumado a un aporte elevado de zinc biodisponible (4,5 a 5,5 mg por cada 100 g) y vitamina B12, resulta especialmente valioso en dietas de alto rendimiento."
+      ]
+    },
+    {
+      "callout": {
+        "label": "Dato de ganadería y maduración",
+        "text": "En cortes Angus de 21 días en seco, la concentración mineral por gramo aumenta cerca de un 14 % respecto a la pieza fresca sin añadir sodio ni conservantes."
+      },
+      "heading": "Grasa oleica del marmoleo y efecto de la maduración",
+      "paragraphs": [
+        "A diferencia de la grasa saturada de cobertura, el veteado intramuscular de un buen Angus presenta una proporción notable de ácido oleico (C18:1), el mismo ácido graso monoinsaturado predominante en el aceite de oliva virgen extra. Su punto de fusión bajo, cercano a los 30–34 °C (86–93 °F), explica por qué la carne literalmente se funde en el paladar sin dejar sensación cerosa.",
+        "Cuando el corte atraviesa una maduración en seco de 21 días en cámara a 1,5 °C (35 °F) y 80 % de humedad relativa, pierde entre un 12 % y un 15 % de agua libre. Al compararla con la maduración húmeda al vacío, la técnica dry-aged concentra proteínas, minerales y aminoácidos libres como el glutamato sin alterar el perfil saludable de sus lípidos."
+      ]
+    },
+    {
+      "bullets": [
+        "Retira la pieza del fuego a 52–54 °C (125–129 °F) para conservar el 85 % de la tiamina y B12.",
+        "Reposar 8 minutos en tabla tibia reabsorbe el líquido rico en hierro hemo y mioglobina.",
+        "Evita aplastar el bife con la espátula sobre la rejilla; cada prensado expulsa grasa oleica útil.",
+        "Sala con escamas justo antes de sellar o al trinchar para no deshidratar la superficie."
+      ],
+      "heading": "Trucos de parrilla y sellado para no perder hierro ni vitaminas",
+      "paragraphs": [
+        "Para aprovechar el valor nutricional de la carne Angus, los mejores trucos de parrilla y asador consisten en controlar el goteo y la temperatura interna. En barbacoas de carbón o kamados cerámicos de paredes refractarias, trabaja con dos zonas térmicas: cocina de forma indirecta a 115–125 °C (240–257 °F) hasta alcanzar 48 °C (118 °F) en el centro y sella al final.",
+        "Si prefieres interiores o cocción al vacío, una sartén de hierro fundido como la Lodge L10SK3 de 26 cm (10,25 pulgadas) retiene masa térmica suficiente para generar reacción de Maillard a 245 °C (473 °F) en menos de un minuto por cara. Así evitas que las brasas quemen la grasa oleica y reduces drásticamente la formación de aminas heterocíclicas."
+      ]
+    },
+    {
+      "heading": "Consejos para elegir cortes y optimizar su absorción",
+      "paragraphs": [
+        "Entre los consejos prácticos sobre el valor nutricional de la carne Angus, prioriza piezas de al menos 3,5 cm (1,4 pulgadas) de grosor y etiqueta clara de alimentación y raza. Busca un marmoleo blanco nacarado bien distribuido en forma de telaraña fina; si la grasa luce amarillenta intensa, suele indicar ganado de pastura con mayor betacaroteno y omega-3, aunque con un veteado más discreto.",
+        "Para potenciar la absorción del hierro hemo y el zinc en la mesa, acompaña tu corte de asador o barbacoa con vegetales frescos ricos en vitamina C, como pimientos asados, chimichurri de perejil con limón o ensalada de rúcula. Evita combinarlo en la misma comida con café o té cargado, cuyos taninos y polifenoles pueden reducir la asimilación férrica."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Una pieza de 250 g en crudo de lomo bajo o bife angosto Angus aporta entre 52 y 55 g de proteína completa y alrededor de 5,7 mg de hierro hemo. Tras cocinarlo al punto medio-rojo (54 °C / 129 °F), retiene más del 90 % de ambos nutrientes.",
+      "question": "¿Cuánta proteína y hierro aporta un chuletón o bife Angus de 250 g?"
+    },
+    {
+      "answer": "No aumenta las calorías totales de la res, pero sí concentra los nutrientes por cada 100 g servidos al evaporarse parte del agua muscular. Un corte madurado 21 días ofrece aproximadamente entre un 12 % y un 15 % más de proteína y grasa oleica por gramo comestible.",
+      "question": "¿La maduración en seco de 21 días cambia las calorías de la carne Angus?"
+    },
+    {
+      "answer": "La sartén de hierro fundido, como una de 4–5 mm de espesor, protege mejor el ácido oleico porque evita que la grasa gotee sobre brasas a más de 400 °C (752 °F) generando humo. En parrilla o kamado, usar calor indirecto inicial logra un resultado nutricional casi equivalente.",
+      "question": "¿Es mejor asar en parrilla de carbón o en hierro fundido para cuidar el perfil lipídico?"
+    }
+  ],
+  "relatedSlugs": [
+    "ganado-angus-vs-hereford-diferencias",
+    "maduracion-en-seco-vs-maduracion-humeda",
+    "que-es-la-maduracion-en-seco-dry-aged-21-dias",
+    "mejores-kamados-ceramicos"
+  ]
+}

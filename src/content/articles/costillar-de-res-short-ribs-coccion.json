@@ -1,0 +1,161 @@
+{
+  "id": 272,
+  "slug": "costillar-de-res-short-ribs-coccion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cortes-de-carne",
+  "title": "Short Ribs (Costillar de Res): Diferencia entre Corte Inglés y Flanken",
+  "metaDescription": "Guía completa sobre short ribs costillar de res: técnica paso a paso, tiempos y temperaturas exactas, tabla práctica y recomendaciones para tu parrilla.",
+  "primaryKeyword": "short ribs costillar de res",
+  "secondaryKeywords": [
+    "short ribs costillar de res guia",
+    "short ribs costillar de res trucos parrilla",
+    "short ribs costillar de res consejos"
+  ],
+  "searchIntentSummary": "Guía informativa en español orientada a resolver short ribs costillar de res con pasos prácticos, tabla y recomendación real.",
+  "amazonBrandsModels": [
+    "Lodge EC6D43 Esmaltada",
+    "Traeger Pro 575"
+  ],
+  "grillSpecBadge": {
+    "capacityOrSize": "Bloques de 5–7 cm / Tiras de 1–1.5 cm",
+    "categoryFocus": "Short Ribs: Corte Inglés vs. Flanken",
+    "fuelOrMaterial": "Carbón, Pellets o Hierro Fundido Esmaltado",
+    "idealTemp": "Inglés: 121 °C (95 °C int.) | Flanken: 245 °C (60 °C int.)",
+    "keyAlert": "Sin llegar a 93–96 °C internos en corte inglés, el colágeno queda duro."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-04",
+  "publishedAt": "2027-04-04",
+  "updatedAt": "2027-04-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1136,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los short ribs o costillar de res proceden de las costillas 2 a 5 del cuarto delantero. El corte inglés se sierra paralelo al hueso en bloques de 5 a 7 cm para ahumar o brasear hasta 95 °C internos; el corte flanken se lamina transversalmente a 1 cm para asado rápido a fuego alto.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Short Ribs Corte Inglés vs. Flanken y Asado de Tira",
+    "headers": [
+      "Parámetro técnico",
+      "Corte Inglés",
+      "Corte Flanken",
+      "Asado de Tira"
+    ],
+    "rows": [
+      [
+        "Corte en sierra",
+        "Paralelo al hueso",
+        "Transversal (3-4 huesos)",
+        "Transversal (4-5 huesos)"
+      ],
+      [
+        "Grosor y peso",
+        "5–7 cm (350–450 g)",
+        "1–1.5 cm (180–240 g)",
+        "2.5–4 cm (450–600 g)"
+      ],
+      [
+        "Método ideal",
+        "Ahumado o braseado lento",
+        "Parrilla a fuego directo",
+        "Calor medio mixto"
+      ],
+      [
+        "Temp. y tiempo",
+        "121 °C / 5–7 h (95 °C int.)",
+        "245 °C / 6–8 min (60 °C int.)",
+        "160 °C / 75 min (85 °C int.)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "analysis": "La Lodge EC6D43 resuelve el punto crítico de los short ribs en corte inglés: sostener un hervor apenas perceptible de 90–95 °C (194–203 °F) durante tres horas sin resecar el bloque. Su hierro fundido soporta el sellado inicial a 230 °C (446 °F) antes de incorporar vino tinto, fondo oscuro y aromáticos. La tapa pesada condensa el vapor y baña continuamente las fibras musculares. Rinde igual en horno doméstico que sobre una barbacoa con tapa, usando siempre calor indirecto para proteger el esmalte exterior de la llama viva y choques térmicos.",
+      "badge": "Referencia para Braseado",
+      "bestFor": "Brasear short ribs corte inglés en horno, parrilla o barbacoa",
+      "cons": [
+        "Peso de 6.2 kg vacía al manipularla caliente con líquido",
+        "El esmalte puede astillarse por golpes secos o llama directa"
+      ],
+      "dimensionsOrWeight": "27 cm diámetro (5.7 L / 6 qt) | 6.2 kg",
+      "fuelOrPower": "Parrilla, barbacoa con tapa, horno (260 °C / 500 °F) e inducción",
+      "keySpecs": [
+        "Capacidad de 5.7 L para 6–8 bloques ingleses",
+        "Tapa pesada con picos de autocondensación interna",
+        "Resiste hasta 260 °C (500 °F) en horno y asador"
+      ],
+      "material": "Hierro fundido con esmaltado porcelánico y pomo de acero inoxidable",
+      "name": "Lodge EC6D43 Olla Holandesa de Hierro Fundido Esmaltado (5.7 L)",
+      "priceRange": "75–95 € / $70–$90 USD",
+      "pros": [
+        "Retención térmica estable para gelificar el colágeno sin hervir fuerte",
+        "Interior esmaltado que facilita el desglasado sin requerir curado previo"
+      ],
+      "queryES": "Lodge EC6D43 Esmaltada",
+      "queryUS": "Lodge EC6D43 Enameled Cast Iron Dutch Oven"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Anatomía del costillar de res: del chuck plate al corte en la sierra",
+      "paragraphs": [
+        "En esta guía técnica sobre short ribs o costillar de res, el origen anatómico define el resultado. Las mejores piezas provienen de las costillas 2 a 5 del cuarto delantero (chuck short ribs), donde el músculo serratus ventralis acumula infiltración densa. En ganado Angus o Hereford con maduración seca de 21 días, ese marmoleo funde sin resecar la carne.",
+        "En la sierra de cinta nacen dos geometrías opuestas. El corte inglés separa bloques de 5 a 7 cm paralelos al hueso (350–450 g). El corte flanken, clásico del LA galbi coreano, rebana transversalmente 3 o 4 huesos en tiras de 1 cm. Frente a cortes rápidos como el bife de chorizo o la entraña fina, aquí manda el colágeno."
+      ]
+    },
+    {
+      "callout": {
+        "label": "Regla del 95 °C",
+        "text": "Retirar un corte inglés a 65 °C internos es un error clásico: la carne estará cocida pero el colágeno seguirá rígido. Solo entre 93 y 96 °C (200–205 °F) se vuelve gelatina sedosa."
+      },
+      "heading": "Cómo cocinar short ribs corte inglés: ahumado low-and-slow y braseado",
+      "paragraphs": [
+        "Para domar el corte inglés en parrilla o barbacoa, el fuego indirecto resulta obligatorio. En un ahumador de pellets como el Traeger Pro 575, estabiliza la cámara a 121 °C (250 °F) con madera de roble o nogal durante cinco a siete horas. Al superar el stall cerca de 74 °C (165 °F), envuelve con papel carnicero sin plástico para proteger la corteza.",
+        "Si prefieres brasear en una olla holandesa como la Lodge EC6D43, sella cada cara en aceite neutro hasta lograr una reacción de Maillard profunda antes de desglasar. Mantén el horno o asador a 150 °C (302 °F) durante tres horas. El punto real lo indica la sonda: debe atravesar el centro sin resistencia a 93–96 °C (200–205 °F)."
+      ]
+    },
+    {
+      "bullets": [
+        "Seca cada tira con papel absorbente antes de llevarla al hierro si asas sin marinada.",
+        "Evita exceso de azúcar en la mezcla inicial o se carbonizará antes de sellar el hueso.",
+        "Coloca las tiras perpendiculares a los barrotes de la parrilla para evitar que caigan al arquease.",
+        "Para un estilo asado de tira argentino, pide 3 cm de grosor y asa 70 minutos a fuego medio."
+      ],
+      "heading": "Trucos de parrilla para el corte flanken: fuego vivo y marinado",
+      "paragraphs": [
+        "Al aplicar trucos de parrilla en short ribs o costillar de res estilo flanken, su grosor de 1 cm cambia las reglas: exige calor radiante intenso en lugar de largas horas. Asa sobre brasa blanca de quebracho o encina a 245 °C (473 °F) en la rejilla, o sobre plancha de acero al carbono, durante apenas 3 a 4 minutos por lado.",
+        "El corte transversal acorta las fibras musculares, permitiendo servirlo jugoso entre 58 y 62 °C (136–144 °F) sin endurecerse. Una marinada con pera asiática rallada, salsa de soja, ajo y aceite de sésamo ablanda la superficie y acelera el caramelizado. En mesa, separa cada bocado entre los discos de hueso con tijera de cocina para servir porciones limpias."
+      ]
+    },
+    {
+      "heading": "Consejos de compra en carnicería, limpieza y reposo antes de servir",
+      "paragraphs": [
+        "Entre los mejores consejos para comprar short ribs o costillar de res está revisar la proporción hueso-carne y priorizar el chuck sobre el plate si buscas bloques parejos, aunque un costillar entero de hueso largo estilo tomahawk luce imponente en mesa. Exige grasa blanca cremosa, buena veta uniforme y maduración seca de 21 días para concentrar el sabor.",
+        "Antes de sazonar con sal kosher gruesa y pimienta negra molida al número 16, retira la membrana plateada trasera del hueso o haz incisiones en rombo. En corte inglés, respeta 45 minutos de reposo dentro de una nevera térmica envuelto en papel carnicero: así la gelatina se estabiliza en las fibras y la carne conserva sus jugos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Ambos salen del costillar de res, pero el corte inglés va paralelo al hueso en bloques altos para brasear o ahumar, mientras el asado de tira y el flanken cortan transversalmente varios huesos. El flanken mide 1 cm para fuego vivo; el asado de tira ronda 3 cm para cocción media.",
+      "question": "¿Cuál es la diferencia entre short ribs y asado de tira tradicional?"
+    },
+    {
+      "answer": "Calcula entre 400 y 450 gramos en crudo por comensal para corte inglés, equivalente a un bloque generoso con hueso. El hueso representa del 25 % al 30 % del peso total y, durante la cocción lenta, la carne merma cerca de un 30 % por pérdida de humedad.",
+      "question": "¿Cuántos gramos de short ribs con hueso debo calcular por persona?"
+    },
+    {
+      "answer": "Sí. En una parrilla o barbacoa con tapa configura dos zonas de calor a 135 °C (275 °F) sobre una bandeja de acero inoxidable con caldo. Tras tres horas, sella la bandeja con doble papel aluminio grueso hasta alcanzar 95 °C internos y una textura tierna al tacto.",
+      "question": "¿Se pueden hacer short ribs corte inglés sin ahumador ni olla holandesa?"
+    }
+  ],
+  "relatedSlugs": [
+    "bife-de-chorizo-vs-ribeye-diferencias",
+    "entrana-fina-vs-vacio-diferencias",
+    "que-es-el-corte-tomahawk-peso-coccion",
+    "traeger-pro-575-analisis"
+  ]
+}

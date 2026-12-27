@@ -1,0 +1,161 @@
+{
+  "id": 302,
+  "slug": "como-usar-deflector-calor-en-kamado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fuego-y-parrilla",
+  "title": "Cómo Usar el Deflector de Calor en Kamado para Cocciones Lentas",
+  "metaDescription": "Guía completa sobre deflector de calor kamado uso: técnica paso a paso, tiempos y temperaturas exactas, tabla práctica y recomendaciones para tu parrilla.",
+  "primaryKeyword": "deflector de calor kamado uso",
+  "secondaryKeywords": [
+    "deflector de calor kamado uso guia",
+    "deflector de calor kamado uso trucos parrilla",
+    "deflector de calor kamado uso consejos"
+  ],
+  "searchIntentSummary": "Guía informativa en español orientada a resolver deflector de calor kamado uso con pasos prácticos, tabla y recomendación real.",
+  "amazonBrandsModels": [
+    "Kamado Joe Classic III",
+    "Monolith Classic Pro 2.0"
+  ],
+  "grillSpecBadge": {
+    "capacityOrSize": "Parrilla de 44–46 cm (18 pulgadas)",
+    "categoryFocus": "Cocción indirecta y ahumado en kamado",
+    "fuelOrMaterial": "Cordierita cerámica (16–18 mm) y carbón vegetal duro",
+    "idealTemp": "105 °C – 135 °C (225 °F – 275 °F)",
+    "keyAlert": "No pongas deflectores fríos sobre brasas vivas ni los laves con agua."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-18",
+  "publishedAt": "2027-04-18",
+  "updatedAt": "2027-04-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1120,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dominar el deflector de calor kamado —uso, altura y tiro— exige colocar las placas de cordierita sobre su soporte a 8-10 cm de las brasas antes de estabilizar el fuego. Así bloqueas la radiación directa y generas convección envolvente entre 105 °C y 135 °C (225 °F–275 °F) para brisket, costillar o asados largos.",
+  "comparisonTable": {
+    "caption": "Configuraciones técnicas de cocción indirecta en kamado (44–46 cm)",
+    "headers": [
+      "Configuración",
+      "Temp. objetivo",
+      "Distancia a brasa",
+      "Corte recomendado"
+    ],
+    "rows": [
+      [
+        "Doble media luna (cordierita 16 mm)",
+        "110 °C (230 °F)",
+        "10–12 cm",
+        "Brisket, costillar de res"
+      ],
+      [
+        "Una media luna (dos zonas)",
+        "180 °C (355 °F)",
+        "10 cm",
+        "Picaña, bife ancho, chuletón"
+      ],
+      [
+        "Cámara hiperbólica (SloRoller)",
+        "105–125 °C (225–255 °F)",
+        "12–15 cm",
+        "Pulled pork, costillas"
+      ],
+      [
+        "Deflector + bandeja elevada",
+        "115 °C (239 °F)",
+        "10 cm + 1 cm aire",
+        "Pecho, paletilla, cordero"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "analysis": "El Kamado Joe Classic III resuelve la mayor debilidad del asador cerámico tradicional: la distribución desigual del humo alrededor del deflector. Su cámara hiperbólica SloRoller sustituye a las placas clásicas entre 65 °C y 260 °C (150 °F–500 °F), forzando ondas ciclónicas que envuelven la carne sin puntos calientes en los bordes. Si buscas sellar después, el bastidor Divide & Conquer de tres niveles permite bajar la rejilla de acero inoxidable 304 o alternar con medias lunas de cordierita. Frente a competidores como el Monolith Classic Pro 2.0, ofrece mayor altura útil bajo la cúpula.",
+      "badge": "Mejor flujo térmico para ahumado",
+      "bestFor": "Ahumados largos de 8 a 16 horas con convección uniforme",
+      "cons": [
+        "Su peso de 119 kg dificulta moverlo sobre césped o grava.",
+        "El módulo SloRoller no debe superar 260 °C (500 °F)."
+      ],
+      "dimensionsOrWeight": "Rejilla 46 cm / 119 kg con carro",
+      "fuelOrPower": "Carbón vegetal en trozos grandes (quebracho o encina)",
+      "keySpecs": [
+        "Divide & Conquer de 3 niveles con medias lunas cerámicas",
+        "Cámara SloRoller ciclónica (65–260 °C)",
+        "Junta de fibra de vidrio con cierre Air Lift"
+      ],
+      "material": "Cerámica gruesa, aluminio fundido y acero inoxidable 304",
+      "name": "Kamado Joe Classic III (46 cm)",
+      "priceRange": "1.800 € – 2.200 € / $1,900 – $2,200",
+      "pros": [
+        "Mantiene ±3 °C estables más de 12 horas sin recargar carbón.",
+        "Combina zona directa e indirecta con medias lunas independientes."
+      ],
+      "queryES": "Kamado Joe Classic III",
+      "queryUS": "Kamado Joe Classic III"
+    }
+  ],
+  "sections": [
+    {
+      "callout": {
+        "label": "Regla de oro del tiro",
+        "text": "Cierra los tiros inferior y superior al 80 % cuando falten 15 °C (27 °F) para tu temperatura objetivo; la inercia cerámica hará el resto."
+      },
+      "heading": "Cómo funciona el deflector de calor y cuándo montarlo",
+      "paragraphs": [
+        "En esta guía sobre el deflector de calor kamado, uso y física térmica van de la mano: las placas cerámicas bloquean los rayos infrarrojos directos del carbón y transforman la barbacoa en un horno de convección. Al interponer cordierita de 16 a 18 mm entre las brasas y la parrilla, el aire caliente asciende por el perímetro de la cuba y rebota suavemente en la cúpula.",
+        "El momento de instalación es decisivo. Enciende el carbón sin acelerantes químicos y, en cuanto prenda un núcleo pequeño de brasa —unos 10 cm de diámetro—, coloca las placas deflectoras frías. Dejar que el asador suba primero a 220 °C (430 °F) obliga a esperar casi una hora para enfriar la masa cerámica y somete la cordierita a choque térmico innecesario."
+      ]
+    },
+    {
+      "bullets": [
+        "Usa carbón en trozos grandes de quebracho o encina para mantener buen tiro.",
+        "Coloca dos trozos de roble o manzano bajo el deflector antes de montarlo.",
+        "Añade agua templada a 60 °C (140 °F) solo si buscas humedad extra.",
+        "En dos zonas, retira una media luna para sellar el corte al final."
+      ],
+      "heading": "Montaje, bandeja de goteo y trucos de parrilla",
+      "paragraphs": [
+        "La configuración clásica del Kamado Joe Classic III y del Monolith Classic Pro 2.0 divide el deflector en dos medias lunas. Para piezas enteras como brisket o paletilla de cerdo, coloca ambas placas juntas sobre la araña soporte. Entre la cerámica y la rejilla principal deja al menos 3 cm de cámara de aire; si apoyas la parrilla directo, el fondo quemará la carne.",
+        "Sobre las medias lunas sitúa siempre una bandeja de acero inoxidable o aluminio elevada con tres bolas de papel aluminio o tuercas de acero de 1 cm. Ese pequeño colchón de aire evita que la grasa fundida hierva y genere humo acre amargo. Si aplicas estos trucos de parrilla en tu deflector de calor kamado, el bark quedará limpio y aromático."
+      ]
+    },
+    {
+      "heading": "Cocción en dos zonas para cortes de steakhouse",
+      "paragraphs": [
+        "Cuando trabajas cortes gruesos como picaña, bife ancho o chuletón Angus de 5 cm con maduración de 21 días, la técnica de dos zonas brilla. Instala solo una media luna en el lado izquierdo del Monolith Classic Pro 2.0 o del Kamado Joe y deja la brasa libre a la derecha. Lleva la pieza en indirecto a 115 °C (240 °F) hasta 48 °C (118 °F) internos.",
+        "Al alcanzar ese punto, retira la carne, abre ambos tiros al máximo durante cuatro minutos hasta rozar 260 °C (500 °F) y sella sobre una sartén de hierro fundido bien curada o directo sobre el hierro de la parrilla. Este sellado inverso protege los jugos intramusculares. Al terminar, deja reposar diez minutos y trincha siempre sobre una tabla de cortar de madera maciza."
+      ]
+    },
+    {
+      "heading": "Cuidado de la cordierita y errores frecuentes",
+      "paragraphs": [
+        "Estos consejos de deflector de calor kamado para su uso prolongado te ahorrarán reemplazos costosos: jamás sumerjas las placas en agua ni uses jabón o cepillos metálicos agresivos. La cordierita es porosa y absorbe humedad; si se moja, puede agrietarse al siguiente encendido. Para limpiar restos de grasa tras un asado largo, realiza una pirólisis suave a 280 °C (535 °F) durante treinta minutos.",
+        "Otro error habitual es abrir la cúpula cada veinte minutos para rociar la carne. Cada apertura rompe el colchón térmico superior, inyecta oxígeno en el brasero y dispara picos de 15 °C (27 °F) que secan la superficie. Confía en una sonda doble inalámbrica y, al guardar las placas, guárdalas en seco dentro del mismo asador o en un lugar ventilado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Si tus placas son de cordierita reversibles sin borde, da igual qué cara mire arriba; conviene alternarlas en cada cocción para que la pirólisis queme la grasa acumulada. En modelos con patas moldeadas en una cara, orienta las patas hacia abajo para elevar la placa sobre el anillo.",
+      "question": "¿El deflector de calor del kamado se coloca con la cara lisa hacia arriba?"
+    },
+    {
+      "answer": "No es obligatorio porque la cerámica del kamado ya retiene cerca del 85 % de la humedad interna. Una bandeja metálica vacía elevada 1 cm basta para recoger grasa y evitar llamaradas. Añade un dedo de agua caliente solo si horneas a más de 135 °C (275 °F) o cocinas piezas magras.",
+      "question": "¿Es obligatorio usar bandeja con agua sobre el deflector del kamado?"
+    },
+    {
+      "answer": "Cubrir el deflector con papel aluminio pegado a la cerámica facilita la limpieza, pero refleja parte del calor hacia las brasas y puede generar puntos calientes en los bordes de la rejilla. Es mucho mejor usar una bandeja de goteo separada por 1 cm de aire.",
+      "question": "¿Qué pasa si envuelvo las placas deflectoras en papel aluminio?"
+    }
+  ],
+  "relatedSlugs": [
+    "como-curar-sarten-de-hierro-fundido",
+    "como-encender-carbon-sin-liquido-inflamable",
+    "como-limpiar-sarten-hierro-fundido-sin-quitar-curado",
+    "mejores-tablas-de-cortar-madera-carne"
+  ]
+}

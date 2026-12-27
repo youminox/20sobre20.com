@@ -1,0 +1,161 @@
+{
+  "id": 283,
+  "slug": "cortes-de-carne-para-hamburguesas-proporcion-grasa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cortes-de-carne",
+  "title": "Mejores Cortes de Res para Moler Hamburguesas (Proporción 80/20)",
+  "metaDescription": "Guía completa sobre cortes de carne para hamburguesas: técnica paso a paso, tiempos y temperaturas exactas, tabla práctica y recomendaciones para tu parrilla.",
+  "primaryKeyword": "cortes de carne para hamburguesas",
+  "secondaryKeywords": [
+    "cortes de carne para hamburguesas guia",
+    "cortes de carne para hamburguesas trucos parrilla",
+    "cortes de carne para hamburguesas consejos"
+  ],
+  "searchIntentSummary": "Guía informativa en español orientada a resolver cortes de carne para hamburguesas con pasos prácticos, tabla y recomendación real.",
+  "amazonBrandsModels": [
+    "KitchenAid KSMMGA Metálica",
+    "Lodge LGPR3"
+  ],
+  "grillSpecBadge": {
+    "capacityOrSize": "Disco medio 4,5–6 mm | Medallones 150–180 g",
+    "categoryFocus": "Cortes y Blend 80/20 de Res",
+    "fuelOrMaterial": "Carne Angus/Hereford fresca + molino metálico",
+    "idealTemp": "Molienda 0–2 °C (32–35 °F) | Sellado 240 °C (465 °F)",
+    "keyAlert": "Enfría piezas y cuchillas 30 min para evitar grasa pastosa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-09",
+  "publishedAt": "2027-04-09",
+  "updatedAt": "2027-04-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1129,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores cortes de carne para hamburguesas con proporción 80/20 combinan 50 % de aguja o diezmillo (chuck), 25 % de pecho (brisket) y 25 % de costilla corta o falda. Esta mezcla aporta sabor intenso, grasa intramuscular que funde a 55 °C (131 °F) y jugosidad superior en parrilla, barbacoa o plancha.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de cortes para hamburguesas 80/20",
+    "headers": [
+      "Corte (ES / Latam)",
+      "Magro / Grasa",
+      "Aporte en el blend",
+      "Proporción sugerida"
+    ],
+    "rows": [
+      [
+        "Aguja / Diezmillo (Chuck)",
+        "80 / 20",
+        "Base estructural y sabor bovino",
+        "50 %"
+      ],
+      [
+        "Pecho / Tapa de pecho (Brisket)",
+        "72 / 28",
+        "Profundidad y costra caramelizada",
+        "25 %"
+      ],
+      [
+        "Costilla / Asado de tira (Short Rib)",
+        "68 / 32",
+        "Grasa sedosa y jugosidad",
+        "25 %"
+      ],
+      [
+        "Lomo alto / Ojo de bife (Ribeye)",
+        "78 / 22",
+        "Aroma mantecoso (maduración 21 días)",
+        "15–20 % opcional"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "analysis": "La picadora metálica KitchenAid KSMMGA destaca frente a las versiones plásticas por su capacidad térmica. Al meter el cuerpo de aluminio fundido en el congelador durante 30 minutos antes de trabajar, la grasa de cortes como el diezmillo o el pecho se corta limpiamente sin derretirse por fricción. Su disco medio de 4,5 mm ofrece una textura equilibrada para hamburguesas clásicas a la parrilla, mientras que el disco grueso permite una sola pasada estilo steakhouse. La bandeja ancha agiliza el trabajo en tandas de hasta 2 kg sin atascos ni pérdida de frío.",
+      "badge": "Mejor Accesorio para Moler",
+      "bestFor": "Moler blends 80/20 en frío con textura de steakhouse",
+      "cons": [
+        "Requiere batidora de pie KitchenAid para operar",
+        "No apto para lavavajillas; lavado manual obligatorio"
+      ],
+      "dimensionsOrWeight": "1,5 kg aprox. | Tubo metálico refrigerable",
+      "fuelOrPower": "Acople mecánico a batidora KitchenAid",
+      "keySpecs": [
+        "3 discos de acero inoxidable (fino, medio y grueso)",
+        "Cuerpo metálico apto para congelador",
+        "Incluye 2 tubos embutidores y cepillo"
+      ],
+      "material": "Aluminio fundido y acero inoxidable",
+      "name": "KitchenAid KSMMGA Metálica",
+      "priceRange": "95 € – 125 € / $99 – $135 USD",
+      "pros": [
+        "Retiene el frío mucho mejor que los molinos plásticos",
+        "Disco grueso de 8 mm ideal para mordida jugosa"
+      ],
+      "queryES": "KitchenAid KSMMGA picadora carne metalica",
+      "queryUS": "KitchenAid KSMMGA metal food grinder attachment"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué la proporción 80/20 manda en los cortes de carne para hamburguesas",
+      "paragraphs": [
+        "En esta guía sobre cortes de carne para hamburguesas, la regla del 80 % de músculo magro y 20 % de grasa es el estándar de oro en asadores y steakhouses. Por debajo de ese umbral, como en un 90/10, el medallón pierde agua durante el sellado y queda seco. Con 20 % de grasa infiltrada, el calor funde los lípidos gradualmente y lubrica cada fibra muscular.",
+        "Elegir ganado Angus o Hereford con buena terminación garantiza grasa blanca firme y de punto de fusión bajo, cerca de 55 °C (131 °F). Si buscas elevar el perfil aromático, incorpora un 15 % de recortes de ribeye con maduración seca de 21 días, aprovechando los contrastes grasos que distinguen al bife de chorizo frente al ojo de bife sin disparar el costo."
+      ]
+    },
+    {
+      "bullets": [
+        "Blend Steakhouse (80/20): 50 % aguja + 25 % pecho + 25 % costilla corta.",
+        "Blend Madurado (78/22): 60 % diezmillo + 25 % falda + 15 % ribeye dry-aged 21 días.",
+        "Blend Smash Rápido (75/25): 50 % aguja + 50 % pecho para bordes bien crujientes.",
+        "Blend Clásico Económico (80/20): 70 % paleta o aguja + 30 % falda de res."
+      ],
+      "heading": "Combinaciones ganadoras de cortes para moler en casa",
+      "paragraphs": [
+        "Un solo corte rara vez ofrece textura, colágeno y aroma al mismo tiempo. La mezcla clásica de 50 % aguja (diezmillo), 25 % pecho (brisket) y 25 % costilla corta equilibra suavidad y carácter bovino intenso. La aguja aporta estructura magra con grasa bien distribuida, mientras que el pecho suma notas profundas y el asado de tira entrega untuosidad persistente en boca.",
+        "También puedes aprovechar recortes nobles de la parrilla: las puntas de vacío o los bordes de un corte tomahawk bien perfilado funcionan de maravilla si compensas su proporción magra con grasa dura de riñonada o pecho. En cambio, conviene reservar la entraña fina entera para cocción rápida directa y no desperdiciar su fibra larga en la picadora."
+      ]
+    },
+    {
+      "callout": {
+        "label": "Regla de oro del carnicero",
+        "text": "Nunca sales la carne molida antes de formar el medallón; la sal disuelve proteínas de miosina y crea una textura elástica similar a la de una salchicha. Sala por fuera justo antes de tocar la parrilla."
+      },
+      "heading": "Técnica de molienda en frío: consejos para textura perfecta",
+      "paragraphs": [
+        "Uno de los mejores consejos al preparar cortes de carne para hamburguesas es controlar la temperatura antes de encender la picadora. Corta la carne en cubos de 3 cm y llévalos al congelador 25 minutos hasta alcanzar entre -2 °C y 0 °C (28 °F a 32 °F). Si la grasa se templa con el roce de las cuchillas, formará una pasta grisácea que expulsa jugo al cocinarse.",
+        "Realiza una sola pasada por disco medio de 4,5 mm o grueso de 6 mm para obtener hebras sueltas que atrapen aire y jugos en el interior. Al formar discos de 160 g a 180 g y unos 2 cm de grosor, compacta solo lo justo para que no se desarmen y presiona suavemente el centro con el pulgar para evitar que se abomben."
+      ]
+    },
+    {
+      "heading": "Trucos de parrilla y plancha para sellar un blend 80/20",
+      "paragraphs": [
+        "Dominar los cortes de carne para hamburguesas y sus trucos en parrilla o barbacoa exige fuego alto y disciplina. Precalienta la rejilla de hierro o la plancha a 235 °C–255 °C (455 °F–490 °F) para activar la reacción de Maillard en menos de 90 segundos. Si trabajas estilo smash en plancha, una prensa pesada de hierro fundido como la Lodge LGPR3 asegura contacto uniforme y costra crocante.",
+        "En asador de carbón, crea dos zonas térmicas: sella sobre brasa viva 2 minutos por lado sin aplastar el medallón con la espátula, o perderás la grasa fundida en llamaradas. Luego pasa a fuego indirecto —o ahúma suavemente a 110 °C (230 °F) en un equipo de pellets como el Traeger Ironwood 650— hasta alcanzar 63 °C (145 °F) internos para carne recién molida."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "La aguja o diezmillo (chuck) de res Angus o Hereford es la mejor opción individual porque ronda de forma natural la proporción 80/20. Combina fibra jugosa, colágeno suave y grasa intramuscular bien repartida, logrando hamburguesas tiernas en parrilla o plancha sin necesidad de añadir grasa externa.",
+      "question": "¿Cuál es el mejor corte único para hamburguesas si no quiero hacer mezclas?"
+    },
+    {
+      "answer": "Un molido sencillo en disco medio de 4,5 mm a 6 mm es superior para la parrilla, pues conserva bolsas de aire entre las hebras donde se retiene la grasa fundida. El molido doble compacta demasiado la carne y ofrece una mordida más densa, útil solo para smash ultrafinas.",
+      "question": "¿Se debe pedir molido doble o sencillo en la carnicería?"
+    },
+    {
+      "answer": "Si mueles piezas enteras frescas en casa con utensilios desinfectados y en frío, puedes retirarla a 60 °C–63 °C (140 °F–145 °F) para un punto jugoso rosado. Con carne molida comercial, el estándar de seguridad alimentaria recomienda alcanzar 71 °C (160 °F) en el centro.",
+      "question": "¿A qué temperatura interna debo cocinar una hamburguesa 80/20?"
+    }
+  ],
+  "relatedSlugs": [
+    "bife-de-chorizo-vs-ribeye-diferencias",
+    "entrana-fina-vs-vacio-diferencias",
+    "que-es-el-corte-tomahawk-peso-coccion",
+    "traeger-ironwood-650-analisis"
+  ]
+}

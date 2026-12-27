@@ -1,0 +1,161 @@
+{
+  "id": 271,
+  "slug": "salsa-de-hongos-trufada-para-fettuccine",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "salsas-guarniciones",
+  "title": "Salsa Cremosa de Setas, Parmigiano Reggiano y Trufa para Pastas",
+  "metaDescription": "Guía completa sobre salsa de hongos y trufa pasta: técnica paso a paso, tiempos y temperaturas exactas, tabla práctica y recomendaciones para tu parrilla.",
+  "primaryKeyword": "salsa de hongos y trufa pasta",
+  "secondaryKeywords": [
+    "salsa de hongos y trufa pasta guia",
+    "salsa de hongos y trufa pasta trucos parrilla",
+    "salsa de hongos y trufa pasta consejos"
+  ],
+  "searchIntentSummary": "Guía informativa en español orientada a resolver salsa de hongos y trufa pasta con pasos prácticos, tabla y recomendación real.",
+  "amazonBrandsModels": [
+    "Le Creuset Signature Skillet",
+    "Staub Sartén Hierro 26 cm"
+  ],
+  "grillSpecBadge": {
+    "capacityOrSize": "Sartén 26 cm (10.25 in) · Rinde 4 porciones",
+    "categoryFocus": "Salsas Emulsionadas y Guarniciones de Parrilla",
+    "fuelOrMaterial": "Hierro fundido esmaltado (4.5 mm) · Hornalla o brasas",
+    "idealTemp": "Sellado 210 °C (410 °F) · Emulsión 68 °C (154 °F)",
+    "keyAlert": "Nunca hiervas la trufa ni el Parmigiano; el calor excesivo volatiliza los aromas y corta la emulsión."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-03",
+  "publishedAt": "2027-04-03",
+  "updatedAt": "2027-04-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1151,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lograr una salsa de hongos y trufa para pasta de nivel steakhouse, dora setas secas en sartén de hierro a 210 °C (410 °F) sin sal inicial para activar la reacción de Maillard. Desglasa a fuego bajo, emulsiona con Parmigiano Reggiano de 24 meses, agua almidonada de cocción y añade la trufa fuera del fuego.",
+  "comparisonTable": {
+    "caption": "Rendimiento técnico de setas y lácteos en salsa cremosa para pasta",
+    "headers": [
+      "Variedad / Ingrediente",
+      "Humedad aprox.",
+      "Temp. óptima",
+      "Aporte en salsa"
+    ],
+    "rows": [
+      [
+        "Portobello / Cremini",
+        "88–90 %",
+        "205–215 °C (400–420 °F) sellado",
+        "Cuerpo carnoso y tono oscuro"
+      ],
+      [
+        "Boletus (Porcini) seco",
+        "10–12 % (hidratar)",
+        "185 °C (365 °F) salteado",
+        "Umami profundo y caldo base"
+      ],
+      [
+        "Shiitake fresco",
+        "83–85 %",
+        "200–210 °C (390–410 °F) sellado",
+        "Textura firme y nota terrosa"
+      ],
+      [
+        "Parmigiano Reggiano 24m",
+        "30–32 %",
+        "65–70 °C (149–158 °F) emulsión",
+        "Espesante salino sin grumos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "analysis": "La Staub Sartén Hierro 26 cm destaca frente a sartenes delgadas de aluminio cuando buscas dorar hongos con precisión de steakhouse. Su pared y base de hierro fundido de 4.5 mm mantienen la superficie estable a 210 °C (410 °F), evitando que las setas suelten agua de golpe y terminen hervidas. El interior negro mate microtexturado genera un fond dorado ideal para desglasar con vino blanco o caldo de porcini, mientras su alternativa clásica, la Le Creuset Signature Skillet, ofrece un esmalte satinado similar. Soporta las brasas del asador para ahumar los hongos antes de emulsionar la crema.",
+      "badge": "Control Térmico Superior",
+      "bestFor": "Dorar setas sin hervirlas y emulsionar salsas sobre fuego directo o parrilla",
+      "cons": [
+        "Peso elevado de 2.55 kg para salteados continuos a una mano",
+        "Precio superior frente a sartenes de acero al carbono sin esmalte"
+      ],
+      "dimensionsOrWeight": "26 cm diámetro (10.25 in) · 2.55 kg",
+      "fuelOrPower": "Inducción, gas, horno y brasas de parrilla/barbacoa",
+      "keySpecs": [
+        "Diámetro de 26 cm con base de 4.5 mm para máxima retención calórica",
+        "Esmalte negro mate rugoso que acelera el dorado y el fond",
+        "Resiste hasta 260 °C (500 °F) en horno, asador o fuego vivo"
+      ],
+      "material": "Hierro fundido esmaltado negro mate (4.5 mm en base)",
+      "name": "Staub Sartén Hierro 26 cm",
+      "priceRange": "150 – 190 € / $160 – $200 USD",
+      "pros": [
+        "No pierde temperatura al recibir setas frías en tandas",
+        "Mango auxiliar ergonómico para saltear fettuccine con seguridad"
+      ],
+      "queryES": "Staub sarten hierro 26 cm",
+      "queryUS": "Staub cast iron skillet 26 cm"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Selección de setas y técnica de sellado sin humedad",
+      "paragraphs": [
+        "El error más frecuente al preparar una salsa de hongos y trufa para pasta es saturar la sartén fría. Los hongos contienen hasta un 90 % de agua; si se amontonan, la temperatura cae por debajo de 100 °C (212 °F) y se cuecen en su propio jugo grisáceo. Limpia 400 g de portobello, cremini y shiitake con cepillo seco o papel húmedo, nunca bajo el chorro.",
+        "Calienta una sartén pesada de hierro fundido, como la Staub de 26 cm o una Le Creuset Signature Skillet, a 210 °C (410 °F) con 20 ml de aceite de oliva refinado. Sella los hongos en dos tandas sin sal inicial para no extraer humedad antes de tiempo. Cuando los bordes caramelicen y reduzcan su volumen, incorpora 30 g de mantequilla y sal fina."
+      ]
+    },
+    {
+      "bullets": [
+        "Hidrata 25 g de porcini secos en 200 ml de agua a 80 °C (176 °F) por 20 minutos.",
+        "Usa maderas neutras como encino o manzano; evita leñas resinosas que amarguen la trufa.",
+        "Sirve junto a papas amarillas fritas crujientes si buscas contraste de texturas frente a la pasta.",
+        "Reserva el chimichurri para el corte principal y mantén la salsa de setas aparte en mesa."
+      ],
+      "heading": "Trucos de parrilla para un fondo ahumado y guarnición de carnes",
+      "paragraphs": [
+        "En un asador o barbacoa, puedes elevar esta receta cocinando los portobellos enteros sobre rejilla directa a 230 °C (446 °F) durante 4 minutos por lado sobre brasas de quebracho o encino. Este toque aporta compuestos fenólicos de humo que equilibran la grasa láctea. Después, pícalos gruesos y llévalos a la sartén sobre un costado de la parrilla con fuego indirecto.",
+        "Esta guarnición brilla junto a un bife ancho o ribeye Angus/Hereford con maduración seca de 21 días, sellado a 55 °C (131 °F) internos medidos con termómetros precisos para carne. Mientras reposa el corte bajo una mantequilla compuesta de ajo asado y hierbas, terminas la pasta en la misma zona templada del asador sin ensuciar toda la cocina."
+      ]
+    },
+    {
+      "callout": {
+        "label": "Consejo crítico de aroma",
+        "text": "La trufa negra (Tuber melanosporum) pierde sus compuestos volátiles por encima de 70 °C (158 °F). Incorpora 15 g de pasta de trufa o 10 ml de aceite infusionado fuera del fuego justo antes de servir."
+      },
+      "heading": "Emulsión estable con Parmigiano Reggiano y trufa sin cortar la salsa",
+      "paragraphs": [
+        "Desglasa el fondo dorado de la sartén con 80 ml de vino blanco seco y el caldo filtrado de los porcini. Reduce a la mitad, agrega 180 ml de crema espesa o nata para cocinar (35 % de materia grasa) y cocina 3 minutos a fuego suave hasta alcanzar 82 °C (180 °F). Retira la sartén del fuego directo antes de añadir el queso curado.",
+        "Transfiere 320 g de fettuccine al dente directo de la olla con pinzas, sumando 90 ml de su agua almidonada. Espolvorea 90 g de Parmigiano Reggiano de 24 meses recién rallado en lluvia fina mientras remueves con energía. El objetivo es estabilizar la salsa entre 65 °C y 70 °C (149–158 °F), logrando brillo sedoso sin hilos grasos."
+      ]
+    },
+    {
+      "heading": "Consejos de servicio, punto de pasta y errores frecuentes",
+      "paragraphs": [
+        "Cuece el fettuccine en agua con apenas 10 g de sal por litro, dos minutos menos de lo indicado en el paquete. El Parmigiano Reggiano y la reducción de hongos aportan sodio concentrado; salar de más al inicio arruina el equilibrio. El almidón del último hervor une la grasa de la crema con el queso sin necesidad de espesantes.",
+        "Si la salsa espesa demasiado al llegar a la mesa, corrige al instante con dos cucharadas de agua tibia de cocción; nunca añadas crema fría de golpe. Termina el plato con pimienta negra recién molida, láminas finas de queso y perejil liso picado. Sirve en platos precalentados a 55 °C (131 °F) para preservar la textura fluida."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Los fettuccine, tagliatelle o pappardelle frescos al huevo son ideales porque su superficie rugosa y ancho de 6 a 12 mm atrapan los trozos de seta y la emulsión de Parmigiano Reggiano. En pasta seca de sémola, elige tagliolini o rigatoni bronceados para garantizar buena adherencia sin deslizarse.",
+      "question": "¿Con qué tipo de pasta funciona mejor la salsa de hongos y trufa?"
+    },
+    {
+      "answer": "Sí, pero busca etiquetas con trufa real (Tuber melanosporum o aestivum) y evita aromas sintéticos de 2,4-ditiapentano en exceso, que resultan invasivos. Añade 1 cucharadita de pasta de trufa (15 g) fuera del fuego, pues el calor superior a 70 °C (158 °F) evapora su fragancia.",
+      "question": "¿Se puede usar pasta de trufa o aceite trufado en lugar de trufa fresca?"
+    },
+    {
+      "answer": "Nunca la hiervas en microondas ni a fuego alto; la grasa láctea se separa por encima de 75 °C (167 °F). Caliéntala a fuego mínimo o al baño María removiendo sin pausa mientras agregas de 15 a 30 ml de leche o agua tibia hasta recuperar la emulsión.",
+      "question": "¿Cómo recalentar la salsa de setas y Parmigiano sin que se corte?"
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-papas-amarillas-fritas-crujientes",
+    "mantequilla-compuesta-ajo-asado-hierbas-bife",
+    "receta-chimichurri-argentino-autentico",
+    "mejores-termometros-para-carne"
+  ]
+}

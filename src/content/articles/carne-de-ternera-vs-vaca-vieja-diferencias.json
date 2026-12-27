@@ -1,0 +1,161 @@
+{
+  "id": 315,
+  "slug": "carne-de-ternera-vs-vaca-vieja-diferencias",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cortes-de-carne",
+  "title": "Ternera vs Novillo vs Vaca Madura: Diferencias de Textura y Sabor",
+  "metaDescription": "Guía completa sobre ternera vs vaca vieja carne: técnica paso a paso, tiempos y temperaturas exactas, tabla práctica y recomendaciones para tu parrilla.",
+  "primaryKeyword": "ternera vs vaca vieja carne",
+  "secondaryKeywords": [
+    "ternera vs vaca vieja carne guia",
+    "ternera vs vaca vieja carne trucos parrilla",
+    "ternera vs vaca vieja carne consejos"
+  ],
+  "searchIntentSummary": "Guía informativa en español orientada a resolver ternera vs vaca vieja carne con pasos prácticos, tabla y recomendación real.",
+  "amazonBrandsModels": [
+    "Lodge L10SK3",
+    "Sal Maldon Original"
+  ],
+  "grillSpecBadge": {
+    "capacityOrSize": "Cortes de 3 a 5 cm (350 g – 1,2 kg)",
+    "categoryFocus": "Cortes de res según edad y maduración",
+    "fuelOrMaterial": "Brasas de carbón, leña o hierro fundido",
+    "idealTemp": "50 °C – 58 °C (122 °F – 136 °F) interno",
+    "keyAlert": "No sobrecocinar la vaca madura ni sellar cortes fríos de cámara."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-24",
+  "publishedAt": "2027-04-24",
+  "updatedAt": "2027-04-24",
+  "readTime": "6 min de lectura",
+  "wordCount": 1068,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La principal diferencia en ternera vs vaca vieja carne radica en la edad del animal, el marmoleo y la intensidad gustativa. La ternera ofrece fibras finas, textura mantecosa y sabor suave; el novillo equilibra terneza y grasa infiltrada; la vaca madura supera los 4 años, aportando grasa amarilla, mordida firme y profundidad cárnica inconfundible.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: ternera, novillo y vaca vieja en parrilla",
+    "headers": [
+      "Categoría",
+      "Edad del animal",
+      "Grasa y textura",
+      "Punto recomendado"
+    ],
+    "rows": [
+      [
+        "Ternera",
+        "8 a 14 meses",
+        "Grasa blanca, fibra muy tierna",
+        "55–58 °C (131–136 °F)"
+      ],
+      [
+        "Novillo / Añojo",
+        "18 a 36 meses",
+        "Marmoleo medio, mordida jugosa",
+        "54–57 °C (129–135 °F)"
+      ],
+      [
+        "Vaca madura",
+        "4 a 7 años",
+        "Grasa cremosa, fibra firme",
+        "52–54 °C (125–129 °F)"
+      ],
+      [
+        "Vaca vieja (Dry Aged)",
+        "Más de 7 años",
+        "Grasa amarilla, sabor intenso",
+        "50–52 °C (122–125 °F)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "analysis": "Al comparar ternera vs vaca vieja carne en cocción directa, la masa térmica manda. La Lodge L10SK3 acumula calor sin desplomarse al apoyar un chuletón frío o entrecot grueso, creando una costra Maillard crujiente en 90 segundos por lado. Su base de hierro de 5 mm evita puntos calientes y aprovecha la grasa amarilla de la vaca madura para bañar la pieza con mantequilla y tomillo. Es indispensable cuando no enciendes el asador exterior o rematas cortes sellados a baja temperatura en un ahumador de pellets como el Traeger Ironwood 650.",
+      "badge": "Mejor sellado Maillard",
+      "bestFor": "Cortes gruesos de vaca vieja y madurados",
+      "cons": [
+        "Peso elevado de 3,6 kg para manipular con una sola mano.",
+        "Requiere secado inmediato y aceitado ligero tras cada lavado."
+      ],
+      "dimensionsOrWeight": "30,5 cm (12\") diámetro / 3,6 kg",
+      "fuelOrPower": "Inducción, gas, horno y brasas directas",
+      "keySpecs": [
+        "Diámetro de 30,5 cm (12 pulgadas)",
+        "Soporta hasta 315 °C (600 °F)",
+        "Precurada con aceite vegetal 100 % natural"
+      ],
+      "material": "Hierro fundido sazonado de 5 mm",
+      "name": "Sartén de Hierro Fundido Lodge L10SK3 (30,5 cm)",
+      "priceRange": "40 € – 55 € / $35 – $50",
+      "pros": [
+        "Retención térmica masiva para sellado uniforme en cortes de 4 cm.",
+        "Apta para pasar de la parrilla o fuego vivo directo al horno."
+      ],
+      "queryES": "Lodge L10SK3 hierro fundido",
+      "queryUS": "Lodge L10SK3 cast iron skillet"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Edad del animal y estructura muscular: qué cambia en el plato",
+      "paragraphs": [
+        "La edad define el grosor de la fibra muscular y la concentración de mioglobina. En la ternera menor de 14 meses, el colágeno apenas tiene enlaces cruzados, garantizando una textura sedosa al primer corte con un perfil láctico suave. En cambio, una res adulta ejercitada en pastura desarrolla fibras más densas de color rojo cereza oscuro y mordida firme.",
+        "En ganaderías británicas como Angus o Hereford, el novillo criado a pasto y grano ronda los 24 meses y ofrece el equilibrio que buscan las parrillas sudamericanas: buena infiltración intramuscular sin perder jugosidad. Al pasar a vaca madura de 5 años o más, la carne exige masticación consciente a cambio de notas a fruto seco y mantequilla curada."
+      ]
+    },
+    {
+      "bullets": [
+        "Ternera: 7 a 14 días en húmedo para preservar jugosidad limpia.",
+        "Novillo: 14 a 21 días de maduración para ablandar sin perder frescura.",
+        "Vaca madura: mínimo 21 días dry aged para romper fibras densas.",
+        "Vaca vieja premium: 35 a 45 días para potenciar aromas a queso curado."
+      ],
+      "heading": "Marmoleo, color de grasa y maduración seca de 21 días",
+      "paragraphs": [
+        "El tono de la grasa delata la dieta y los años del animal. La grasa blanco nacarado es propia de reses jóvenes terminadas a cereal, mientras que el betacaroteno del pasto tiñe de amarillo dorado la de la vaca vieja. Esta grasa funde a menor temperatura en boca, liberando compuestos aromáticos inexistentes en cortes tiernos sin madurar.",
+        "Para domar la firmeza de una vaca mayor, esta ternera vs vaca vieja carne guia prioriza la maduración seca (dry aged) de 21 días en cámara a 1–3 °C y 80 % de humedad. Al comparar cortes como el bife de chorizo frente al ribeye o un corte tomahawk de 1,2 kg, esos días concentran el umami."
+      ]
+    },
+    {
+      "callout": {
+        "label": "Consejo de Maestro Parrillero",
+        "text": "En vaca vieja, atempera el corte 60 minutos fuera de la nevera y sala solo tras el trinchado con escamas de Sal Maldon Original, evitando que la sal extraiga jugos antes del sellado."
+      },
+      "heading": "Trucos de parrilla, temperaturas y sellado según la pieza",
+      "paragraphs": [
+        "Aplicar los ternera vs vaca vieja carne trucos parrilla adecuados evita arruinar una pieza costosa. La ternera fina, como una entraña o solomillo de 2,5 cm, pide brasa fuerte a 260 °C (500 °F) durante 3 minutos por lado. En cambio, un lomo alto de vaca madura de 4,5 cm agradece dos zonas: calor indirecto primero y sellado final.",
+        "Para piezas gruesas con hueso, el sellado inverso (reverse sear) en barbacoa con tapa o sartén Lodge L10SK3 ofrece control milimétrico. Lleva el corazón de la carne a 46 °C (115 °F) a fuego suave, reposa 10 minutos y dora el exterior a fuego máximo. Lograrás una banda rosada uniforme de borde a borde sin franjas grises."
+      ]
+    },
+    {
+      "heading": "Cómo elegir entre ternera, novillo o vaca vieja en carnicería",
+      "paragraphs": [
+        "Elegir bien depende del corte y tus comensales. Entre nuestros ternera vs vaca vieja carne consejos, reserva la ternera para piezas magras, milanesas o cortes rápidos como el vacío y la entraña fina, donde manda la suavidad. Si organizas un asado familiar variado, el novillo Angus o Hereford satisface tanto a quienes prefieren punto menos como punto hecho.",
+        "Deja la vaca vieja para paladares que disfrutan la carne poco hecha, a 50–52 °C (122–125 °F), en chuletón o bife ancho de al menos 3,5 cm. Verifica que no exude líquido acuoso en el envase y que la grasa externa tenga brillo ceroso: es garantía de una pieza bien infiltrada y madurada."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Mantener una res adulta durante 5 a 8 años implica mayores costes de alimentación en pastura y menor rendimiento cárnico por animal. A esto se suma la merma del 15 % al 25 % de peso por evaporación y recorte durante la maduración seca de 21 días o más.",
+      "question": "¿Por qué la vaca vieja suele ser más cara que la ternera?"
+    },
+    {
+      "answer": "No es recomendable superar los 56 °C (133 °F) internos. La vaca madura pierde humedad con rapidez al pasar de punto medio, endureciendo sus fibras musculares y volviendo amarga su grasa amarilla. Si tus invitados prefieren carne muy hecha, conviene elegir novillo joven o ternera rosada.",
+      "question": "¿Se puede cocinar la vaca madura bien hecha en barbacoa?"
+    },
+    {
+      "answer": "El grosor óptimo oscila entre 3,5 y 5 cm (1,4 a 2 pulgadas), con un peso aproximado de 700 g a 1,1 kg con hueso. Un corte delgado se sobrecocina por dentro antes de lograr una costra crujiente y caramelizada en la parrilla o sartén de hierro.",
+      "question": "¿Cuál es el grosor mínimo ideal para asar un chuletón de vaca?"
+    }
+  ],
+  "relatedSlugs": [
+    "bife-de-chorizo-vs-ribeye-diferencias",
+    "entrana-fina-vs-vacio-diferencias",
+    "que-es-el-corte-tomahawk-peso-coccion",
+    "traeger-ironwood-650-analisis"
+  ]
+}
