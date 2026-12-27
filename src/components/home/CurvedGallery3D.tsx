@@ -164,11 +164,20 @@ function applyCoverCrop(tex: THREE.Texture, frameAspect: number) {
   tex.needsUpdate = true;
 }
 
+const ALBUM_GROUPS = [
+  { id: 0, range: "01–04", label: "Origen", items: GALLERY_CHAPTERS.slice(0, 4) },
+  { id: 1, range: "05–08", label: "Maduración", items: GALLERY_CHAPTERS.slice(4, 8) },
+  { id: 2, range: "09–12", label: "Parrilla", items: GALLERY_CHAPTERS.slice(8, 12) },
+];
+
 export default function CurvedGallery3D() {
   const outerContainerRef = useRef<HTMLDivElement | null>(null);
   const canvasHostRef = useRef<HTMLDivElement | null>(null);
+  const albumTouchXRef = useRef<number | null>(null);
+  const albumTouchYRef = useRef<number | null>(null);
 
   const [viewMode, setViewMode] = useState<ViewMode>("gallery");
+  const [albumPage, setAlbumPage] = useState<number>(0);
   const [webglUnavailable, setWebglUnavailable] = useState(false);
   const [veilVisible, setVeilVisible] = useState(true);
   const [activeWalkChapter, setActiveWalkChapter] = useState(0);
@@ -194,7 +203,41 @@ export default function CurvedGallery3D() {
 
   useEffect(() => {
     openChapterRef.current = openChapterIdx;
+    if (openChapterIdx !== null) {
+      setAlbumPage(Math.floor(openChapterIdx / 4));
+    }
   }, [openChapterIdx]);
+
+  const handleAlbumPrev = useCallback(() => {
+    setAlbumPage((prev) => (prev + ALBUM_GROUPS.length - 1) % ALBUM_GROUPS.length);
+  }, []);
+
+  const handleAlbumNext = useCallback(() => {
+    setAlbumPage((prev) => (prev + 1) % ALBUM_GROUPS.length);
+  }, []);
+
+  const handleAlbumTouchStart = (e: React.TouchEvent<HTMLDivElement>) => {
+    const t = e.touches[0];
+    if (!t) return;
+    albumTouchXRef.current = t.clientX;
+    albumTouchYRef.current = t.clientY;
+  };
+
+  const handleAlbumTouchEnd = (e: React.TouchEvent<HTMLDivElement>) => {
+    const sx = albumTouchXRef.current;
+    const sy = albumTouchYRef.current;
+    albumTouchXRef.current = null;
+    albumTouchYRef.current = null;
+    if (sx === null || sy === null) return;
+    const t = e.changedTouches[0];
+    if (!t) return;
+    const dx = t.clientX - sx;
+    const dy = t.clientY - sy;
+    if (Math.abs(dx) > 38 && Math.abs(dx) > Math.abs(dy) * 1.15) {
+      if (dx < 0) handleAlbumNext();
+      else handleAlbumPrev();
+    }
+  };
 
   useEffect(() => {
     focusedHitRef.current = focusedHit;
@@ -859,9 +902,10 @@ export default function CurvedGallery3D() {
           <button
             type="button"
             onClick={() => handleSwitchMode("gallery")}
-            className="font-editorial text-base sm:text-lg font-semibold tracking-tight text-[#2E120D] cursor-pointer truncate"
+            className="font-editorial text-base sm:text-lg font-semibold tracking-tight text-[#2E120D] cursor-pointer whitespace-nowrap"
           >
-            veinte sobre veinte
+            <span className="sm:hidden">20sobre20</span>
+            <span className="hidden sm:inline">veinte sobre veinte</span>
           </button>
           <span className="hidden sm:inline font-mono text-[10px] uppercase tracking-[0.16em] text-[#2E120D]/60">
             · Galería de Origen (@20sobre20.restaurante)
@@ -1021,63 +1065,135 @@ export default function CurvedGallery3D() {
         ) : null}
       </div>
 
-      {/* 4. Archival Album List View (12 Real Instagram Photos & Stories) */}
+      {/* 4. Archival Album 4-by-4 Carousel View (3 Slides x 4 Real Instagram Photos = 12, Zero Clipping) */}
       {viewMode === "list" && openChapter === null ? (
         <div
           data-testid="gallery-album-list"
-          className="absolute inset-0 z-25 overflow-y-auto bg-[#FDF3E8] px-4 sm:px-8 pt-20 pb-10"
+          className="absolute inset-0 z-[25] flex flex-col bg-[#FDF3E8] px-3.5 sm:px-8 pt-[58px] pb-3.5"
         >
-          <div className="mx-auto max-w-6xl">
-            <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between border-b border-[#2E120D]/15 pb-4">
-              <div>
-                <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-[#6B1A2C]">
-                  Archivo Fotográfico · @20sobre20.restaurante
-                </p>
-                <h3 className="mt-1 font-condensed text-3xl sm:text-5xl font-semibold uppercase text-[#2E120D]">
-                  Nuestra Historia — Álbum Completo (12)
-                </h3>
-              </div>
-              {!webglUnavailable ? (
-                <button
-                  type="button"
-                  onClick={() => handleSwitchMode("gallery")}
-                  className="w-fit rounded-full bg-[#2E120D] px-4 py-2 font-mono text-[10.5px] font-semibold uppercase tracking-[0.13em] text-[#FFF6EC] hover:bg-[#6B1A2C] transition-colors cursor-pointer"
-                >
-                  ← Entrar al corredor 3D
-                </button>
-              ) : null}
+          {/* Compact 1-Row Sub-Header */}
+          <div className="shrink-0 flex items-baseline justify-between gap-3 border-b border-[#2E120D]/14 pb-2">
+            <div className="min-w-0 flex items-baseline gap-2.5">
+              <h3 className="truncate font-condensed text-xl sm:text-3xl font-semibold uppercase leading-none text-[#2E120D]">
+                <span className="sm:hidden">Álbum de Historia</span>
+                <span className="hidden sm:inline">Nuestra Historia — Álbum (12)</span>
+              </h3>
+              <span className="hidden md:inline font-mono text-[10.5px] text-[#2E120D]/60">
+                · Toca cualquier foto para leer su historia
+              </span>
             </div>
+            <span className="shrink-0 font-mono text-[10.5px] font-semibold uppercase tracking-[0.12em] text-[#6B1A2C]">
+              Lámina {albumPage + 1} de {ALBUM_GROUPS.length}
+            </span>
+          </div>
 
-            <div className="mt-6 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-6">
-              {GALLERY_CHAPTERS.map((chap) => (
-                <button
-                  key={chap.id}
-                  type="button"
-                  onClick={() => setOpenChapterIdx(chap.id)}
-                  className="group text-left focus:outline-none cursor-pointer"
+          {/* 4-in-1 Horizontal Swipeable Carousel Track (Fits 100% height with 0 cut-off pixels) */}
+          <div
+            className="mt-2.5 flex-1 min-h-0 overflow-hidden"
+            onTouchStart={handleAlbumTouchStart}
+            onTouchEnd={handleAlbumTouchEnd}
+          >
+            <div
+              data-testid="album-carousel-track"
+              className="flex h-full w-full transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] will-change-transform"
+              style={{ transform: `translate3d(-${albumPage * 100}%, 0, 0)` }}
+            >
+              {ALBUM_GROUPS.map((group) => (
+                <div
+                  key={group.id}
+                  data-testid={`album-slide-${group.id}`}
+                  className="grid h-full w-full shrink-0 grid-cols-2 grid-rows-2 gap-2.5 sm:gap-4 lg:grid-cols-4 lg:grid-rows-1"
                 >
-                  <div className="rounded-sm bg-[#F3DFC8] p-2.5 shadow-[0_6px_18px_rgba(46,18,13,0.10)] transition-transform duration-300 group-hover:-translate-y-1">
-                    <div className="aspect-[3/4] w-full overflow-hidden bg-[#2b1a11]">
-                      <img
-                        src={chap.image}
-                        alt={chap.alt}
-                        width={480}
-                        height={640}
-                        loading="lazy"
-                        className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
-                      />
-                    </div>
-                  </div>
-                  <p className="mt-2.5 font-editorial text-sm font-medium text-[#2E120D] group-hover:text-[#6B1A2C] transition-colors">
-                    {chap.title}
-                  </p>
-                  <p className="font-editorial text-xs italic text-[#2E120D]/65">{chap.subtitle}</p>
-                  <p className="mt-0.5 font-mono text-[10.5px] text-[#6B1A2C]">
-                    {chap.indexLabel} · {chap.year}
-                  </p>
-                </button>
+                  {group.items.map((chap) => (
+                    <button
+                      key={chap.id}
+                      type="button"
+                      data-testid={`album-card-${chap.indexLabel}`}
+                      onClick={() => setOpenChapterIdx(chap.id)}
+                      className="group flex min-h-0 min-w-0 flex-col text-left focus:outline-none cursor-pointer"
+                    >
+                      <div className="relative flex-1 min-h-0 w-full overflow-hidden rounded-sm bg-[#F3DFC8] p-1.5 sm:p-2.5 shadow-[0_6px_18px_rgba(46,18,13,0.10)] transition-transform duration-300 group-hover:-translate-y-0.5">
+                        <div className="relative h-full w-full overflow-hidden bg-[#2b1a11]">
+                          <img
+                            src={chap.image}
+                            alt={chap.alt}
+                            width={480}
+                            height={640}
+                            loading="lazy"
+                            className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                          />
+                          <span className="absolute left-1.5 top-1.5 rounded-full bg-[#240910]/82 px-2 py-0.5 font-mono text-[9.5px] font-bold text-[#F4C070]">
+                            {chap.indexLabel}
+                          </span>
+                        </div>
+                      </div>
+                      <div className="shrink-0 pt-1.5">
+                        <p className="line-clamp-1 font-editorial text-xs sm:text-sm font-semibold leading-tight text-[#2E120D] group-hover:text-[#6B1A2C] transition-colors">
+                          {chap.title}
+                        </p>
+                        <p className="hidden lg:block line-clamp-1 font-editorial text-xs italic text-[#2E120D]/65">
+                          {chap.subtitle}
+                        </p>
+                        <p className="mt-0.5 line-clamp-1 font-mono text-[10px] text-[#6B1A2C]">
+                          {chap.year} · {chap.stage}
+                        </p>
+                      </div>
+                    </button>
+                  ))}
+                </div>
               ))}
             </div>
+          </div>
+
+          {/* Interactive Bottom Carousel Bar (Arrows + 3 Clickable Stage Segments) */}
+          <div
+            data-testid="album-carousel-bar"
+            className="mt-2.5 shrink-0 flex items-center justify-between gap-2.5 border-t border-[#2E120D]/14 pt-2.5"
+          >
+            <button
+              type="button"
+              onClick={handleAlbumPrev}
+              aria-label="Cuatro fotos anteriores"
+              className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#2E120D]/35 bg-[#FCEFE2] text-sm font-bold text-[#2E120D] transition-colors hover:bg-[#2E120D] hover:text-[#FFF6EC] cursor-pointer"
+            >
+              ←
+            </button>
+
+            <div
+              role="tablist"
+              aria-label="Seleccionar grupo de 4 fotos"
+              className="grid flex-1 max-w-md mx-auto grid-cols-3 gap-1.5"
+            >
+              {ALBUM_GROUPS.map((group) => {
+                const isActive = albumPage === group.id;
+                return (
+                  <button
+                    key={group.id}
+                    type="button"
+                    role="tab"
+                    aria-selected={isActive}
+                    onClick={() => setAlbumPage(group.id)}
+                    className={`rounded-full border px-2 py-1.5 font-mono text-[10px] font-semibold uppercase tracking-[0.08em] transition-colors cursor-pointer ${
+                      isActive
+                        ? "border-[#6B1A2C] bg-[#6B1A2C] text-[#FFF6EC] shadow-xs"
+                        : "border-[#2E120D]/20 bg-[#F8E6D6]/75 text-[#2E120D]/75 hover:border-[#6B1A2C]/50 hover:text-[#2E120D]"
+                    }`}
+                  >
+                    <span>{group.range}</span>
+                    <span className="hidden sm:inline"> · {group.label}</span>
+                  </button>
+                );
+              })}
+            </div>
+
+            <button
+              type="button"
+              onClick={handleAlbumNext}
+              aria-label="Siguientes cuatro fotos"
+              className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#2E120D]/35 bg-[#FCEFE2] text-sm font-bold text-[#2E120D] transition-colors hover:bg-[#2E120D] hover:text-[#FFF6EC] cursor-pointer"
+            >
+              →
+            </button>
           </div>
         </div>
       ) : null}
@@ -1086,9 +1202,39 @@ export default function CurvedGallery3D() {
       {openChapter !== null ? (
         <div
           data-testid="gallery-story-sheet"
-          className="absolute inset-0 z-25 overflow-y-auto bg-[#FDF3E8] pt-16"
+          data-lenis-prevent
+          className="absolute inset-0 z-[25] overflow-y-auto bg-[#FDF3E8] pt-16"
         >
-          <div className="mx-auto max-w-5xl px-5 sm:px-10 py-7 sm:py-10">
+          {/* Prev / Next Chapter Navigation Bar inside Story Sheet */}
+          <div className="border-b border-[#2E120D]/12 bg-[#F8E6D6]/65 px-4 sm:px-10 py-2.5">
+            <div className="mx-auto flex max-w-5xl items-center justify-between gap-2">
+              <button
+                type="button"
+                onClick={() =>
+                  setOpenChapterIdx(
+                    (openChapter.id + GALLERY_CHAPTERS.length - 1) % GALLERY_CHAPTERS.length
+                  )
+                }
+                className="rounded-full border border-[#2E120D]/25 bg-[#FDF3E8] px-3 py-1 font-mono text-[10.5px] font-semibold text-[#2E120D] hover:bg-[#2E120D] hover:text-[#FFF6EC] transition-colors cursor-pointer"
+              >
+                ← Anterior
+              </button>
+              <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#6B1A2C]">
+                Foto {openChapter.indexLabel} / {GALLERY_CHAPTERS.length}
+              </span>
+              <button
+                type="button"
+                onClick={() =>
+                  setOpenChapterIdx((openChapter.id + 1) % GALLERY_CHAPTERS.length)
+                }
+                className="rounded-full border border-[#2E120D]/25 bg-[#FDF3E8] px-3 py-1 font-mono text-[10.5px] font-semibold text-[#2E120D] hover:bg-[#2E120D] hover:text-[#FFF6EC] transition-colors cursor-pointer"
+              >
+                Siguiente →
+              </button>
+            </div>
+          </div>
+
+          <div className="mx-auto max-w-5xl px-5 sm:px-10 py-6 sm:py-9">
             <div className="grid gap-8 md:grid-cols-12 items-start">
               {/* Left Framed Artwork with Archival Mat */}
               <div className="md:col-span-5">
