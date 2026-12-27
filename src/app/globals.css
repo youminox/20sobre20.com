@@ -1,0 +1,173 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-gelasio), Georgia, serif;
+  --font-caps: var(--font-montserrat), ui-sans-serif, sans-serif;
+  --font-condensed: var(--font-antonio), ui-sans-serif, sans-serif;
+  --font-mono: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  /* Seoul Street Dark Stage + 20sobre20 Burdeos/Dorado + Tagine Parchment */
+  --stage: #0c0b0b;
+  --stage-elevated: #161210;
+  --stage-glow: #2e2c2b;
+  --cream: #efe3cf;
+  --parchment: #f5efe6;
+  --parchment-deep: #ebe1d2;
+  --ink-dark: #1a1310;
+  --ink-muted: #958a80;
+  --burdeos: #6b1a2c;
+  --burdeos-light: #8e243c;
+  --ember-gold: #b9803a;
+  --ember-bright: #e09a43;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--stage);
+  color: var(--cream);
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--stage);
+  color: var(--cream);
+  overflow-x: hidden;
+}
+
+.wrap {
+  width: 100%;
+  max-width: 1260px;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+}
+
+/* Editorial Serif & Condensed helpers */
+.font-editorial {
+  font-family: var(--font-serif);
+}
+.font-caps {
+  font-family: var(--font-caps);
+}
+.font-condensed {
+  font-family: var(--font-condensed);
+}
+
+/* Marquee animation (GPU accelerated) */
+@keyframes v20Marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.v20-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: v20Marquee 36s linear infinite;
+  will-change: transform;
+}
+
+.v20-marquee-track:hover {
+  animation-play-state: paused;
+}
+
+/* Subtle ember breathing glow */
+@keyframes emberPulse {
+  0%, 100% {
+    opacity: 0.45;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.72;
+    transform: scale(1.06);
+  }
+}
+
+.v20-ember-glow {
+  animation: emberPulse 4.2s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+/* Subtle skillet sizzle shimmer */
+@keyframes skilletHeat {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(0, -4px, 0) rotate(0.45deg);
+  }
+}
+
+.v20-skillet-float {
+  animation: skilletHeat 5.4s ease-in-out infinite;
+  will-change: transform;
+}
+
+/* Tagine / Kitchen-menu per-letter ink sweep & dish plate fade */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.92) translate3d(18px, -12px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+}
+
+@keyframes letterReveal {
+  0% {
+    opacity: 0.08;
+    transform: translate3d(0, 12px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.tagine-letter {
+  display: inline-block;
+  animation: letterReveal 0.48s cubic-bezier(0.22, 1, 0.36, 1) both;
+  will-change: transform, opacity;
+}
+
+/* Cards hover lift (prunex1 style) */
+.v20-card {
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease;
+}
+
+.v20-card:hover {
+  transform: translate3d(0, -4px, 0);
+}
+
+/* Scroll reveal driven by ClientEffects.tsx */
+[data-reveal] {
+  opacity: 0;
+  transform: translate3d(0, 20px, 0);
+  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+[data-reveal].is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .v20-marquee-track,
+  .v20-ember-glow,
+  .v20-skillet-float,
+  .tagine-letter {
+    animation: none !important;
+  }
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
