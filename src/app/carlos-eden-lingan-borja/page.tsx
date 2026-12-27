@@ -46,11 +46,11 @@ export default function CarlosEdenLinganBorjaPage() {
       />
 
       <div className="wrap max-w-4xl space-y-8">
-        <header className="rounded-[2.25rem] bg-[#140e0c] border border-[#b9803a]/35 p-8 sm:p-12 text-[#efe3cf]">
-          <span className="inline-flex rounded-full bg-[#6b1a2c] px-3.5 py-1 font-mono text-[11px] font-bold uppercase tracking-wider text-[#efe3cf]">
+        <header className="rounded-3xl sm:rounded-[2.25rem] bg-[#140e0c] border border-[#b9803a]/35 p-5 sm:p-12 text-[#efe3cf]">
+          <span className="inline-block max-w-full break-words rounded-2xl sm:rounded-full bg-[#6b1a2c] px-3.5 py-1 font-mono text-[11px] font-bold uppercase tracking-wider text-[#efe3cf]">
             Titularidad Legal y Transparencia Editorial
           </span>
-          <h1 className="mt-4 font-editorial text-3xl sm:text-5xl font-medium leading-[1.08]">
+          <h1 className="mt-4 break-words font-editorial text-2xl sm:text-5xl font-medium leading-[1.08]">
             {LEGAL_OWNER.name}
           </h1>
           <p className="mt-3 text-sm sm:text-base text-[#b8aca0]">
@@ -59,7 +59,7 @@ export default function CarlosEdenLinganBorjaPage() {
           </p>
         </header>
 
-        <section className="v20-card rounded-3xl border border-[#dfd2be] bg-white p-7 sm:p-9 space-y-4">
+        <section className="v20-card rounded-3xl border border-[#dfd2be] bg-white p-5 sm:p-9 space-y-4 break-words">
           <h2 className="font-editorial text-2xl sm:text-3xl font-bold text-[#6b1a2c]">
             Por qué creamos {SITE_DOMAIN}
           </h2>
@@ -80,7 +80,7 @@ export default function CarlosEdenLinganBorjaPage() {
           </p>
         </section>
 
-        <section className="v20-card rounded-3xl border border-[#dfd2be] bg-white p-7 sm:p-9 space-y-4">
+        <section className="v20-card rounded-3xl border border-[#dfd2be] bg-white p-5 sm:p-9 space-y-4 break-words">
           <h2 className="font-editorial text-2xl sm:text-3xl font-bold text-[#6b1a2c]">
             Trayectoria Empresarial y Respaldo de Charlie Lingan
           </h2>
@@ -126,7 +126,7 @@ export default function CarlosEdenLinganBorjaPage() {
           </p>
         </section>
 
-        <section className="v20-card rounded-3xl border border-[#d6c7b2] bg-[#fffaf2] p-7 sm:p-9 space-y-4">
+        <section className="v20-card rounded-3xl border border-[#d6c7b2] bg-[#fffaf2] p-5 sm:p-9 space-y-4 break-words">
           <h2 className="font-editorial text-2xl font-bold text-[#6b1a2c]">
             Contacto Directo y Compromiso de Transparencia
           </h2>

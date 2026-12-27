@@ -164,21 +164,21 @@ export default function ArticleLayout({
             </nav>
 
             <div
-              className={`mt-6 grid gap-8 ${
+              className={`mt-6 grid grid-cols-1 gap-8 ${
                 showImage ? "lg:grid-cols-12 lg:items-center" : "max-w-4xl"
               }`}
             >
-              <div className={showImage ? "lg:col-span-7" : ""}>
+              <div className={`min-w-0 ${showImage ? "lg:col-span-7" : ""}`}>
                 <div className="flex flex-wrap items-center gap-2">
                   {cluster && (
                     <Link
                       href={`/categoria/${cluster.id}/`}
-                      className="rounded-full bg-[#6b1a2c] px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-[#efe3cf]"
+                      className="max-w-full break-words rounded-2xl sm:rounded-full bg-[#6b1a2c] px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-[#efe3cf]"
                     >
                       {cluster.icon} {cluster.shortName}
                     </Link>
                   )}
-                  <span className="rounded-full border border-[#efe3cf]/20 bg-[#1e1714] px-3 py-1 text-[11px] font-bold text-[#e09a43]">
+                  <span className="max-w-full break-words rounded-2xl sm:rounded-full border border-[#efe3cf]/20 bg-[#1e1714] px-3 py-1 text-[11px] font-bold text-[#e09a43]">
                     {article.type === "transactional" && article.transactionalSubtype
                       ? SUBTYPE_LABELS[article.transactionalSubtype]
                       : "Guía Parrillera"}
@@ -193,27 +193,27 @@ export default function ArticleLayout({
                   )}
                 </div>
 
-                <h1 className="mt-4 font-editorial text-3xl font-medium leading-[1.08] tracking-tight text-[#efe3cf] sm:text-5xl">
+                <h1 className="mt-4 break-words font-editorial text-2xl font-medium leading-[1.1] tracking-tight text-[#efe3cf] sm:text-5xl">
                   {article.title}
                 </h1>
-                <p className="mt-4 text-sm sm:text-base leading-relaxed text-[#b8aca0]">
+                <p className="mt-3.5 text-sm sm:text-base leading-relaxed text-[#b8aca0]">
                   {article.metaDescription}
                 </p>
 
                 {article.grillSpecBadge && (
                   <div className="mt-5 flex flex-wrap gap-2">
                     {article.grillSpecBadge.categoryFocus && (
-                      <span className="rounded-full border border-[#efe3cf]/18 bg-[#1e1815] px-3 py-1 font-mono text-[11px] text-[#efe3cf]">
+                      <span className="inline-block max-w-full break-words rounded-2xl sm:rounded-full border border-[#efe3cf]/18 bg-[#1e1815] px-3 py-1 font-mono text-[11px] text-[#efe3cf]">
                         Enfoque: {article.grillSpecBadge.categoryFocus}
                       </span>
                     )}
                     {article.grillSpecBadge.fuelOrMaterial && (
-                      <span className="rounded-full border border-[#efe3cf]/18 bg-[#1e1815] px-3 py-1 font-mono text-[11px] text-[#efe3cf]">
+                      <span className="inline-block max-w-full break-words rounded-2xl sm:rounded-full border border-[#efe3cf]/18 bg-[#1e1815] px-3 py-1 font-mono text-[11px] text-[#efe3cf]">
                         Material/Fuego: {article.grillSpecBadge.fuelOrMaterial}
                       </span>
                     )}
                     {article.grillSpecBadge.idealTemp && (
-                      <span className="rounded-full border border-[#b9803a]/40 bg-[#b9803a]/15 px-3 py-1 font-mono text-[11px] text-[#e09a43]">
+                      <span className="inline-block max-w-full break-words rounded-2xl sm:rounded-full border border-[#b9803a]/40 bg-[#b9803a]/15 px-3 py-1 font-mono text-[11px] text-[#e09a43]">
                         Temp: {article.grillSpecBadge.idealTemp}
                       </span>
                     )}
@@ -235,8 +235,8 @@ export default function ArticleLayout({
               </div>
 
               {showImage && article.image && (
-                <div className="lg:col-span-5">
-                  <div className="overflow-hidden rounded-[2rem] border-2 border-[#b9803a]/35 bg-[#1e1714] shadow-2xl">
+                <div className="min-w-0 lg:col-span-5">
+                  <div className="overflow-hidden rounded-3xl sm:rounded-[2rem] border-2 border-[#b9803a]/35 bg-[#1e1714] shadow-2xl">
                     <img
                       src={article.image}
                       alt={article.imageAlt || article.title}
@@ -251,12 +251,12 @@ export default function ArticleLayout({
           </div>
         </header>
 
-        {/* Body + Sticky Sidebar */}
-        <div className="wrap mt-10 grid gap-10 lg:grid-cols-12">
-          <div className="space-y-10 lg:col-span-8">
+        {/* Body + Sticky Sidebar (grid-cols-1 + min-w-0 prevents wide tables from blowing out mobile viewport) */}
+        <div className="wrap mt-8 sm:mt-10 grid grid-cols-1 gap-8 lg:gap-10 lg:grid-cols-12">
+          <div className="min-w-0 space-y-8 sm:space-y-10 lg:col-span-8">
             {/* Direct Answer / Quick Verdict Box */}
-            <section className="rounded-3xl border border-[#d6c7b2] bg-[#fffaf2] p-6 sm:p-7 shadow-xs">
-              <div className="flex items-center gap-2">
+            <section className="rounded-3xl border border-[#d6c7b2] bg-[#fffaf2] p-5 sm:p-7 shadow-xs">
+              <div className="flex flex-wrap items-center gap-2">
                 <span className="rounded-full bg-[#6b1a2c] px-3 py-0.5 font-mono text-[10px] font-extrabold uppercase tracking-wider text-[#efe3cf]">
                   {article.type === "transactional" ? "Veredicto Rápido" : "Respuesta Directa"}
                 </span>
@@ -264,11 +264,11 @@ export default function ArticleLayout({
                   Criterio Editorial 20sobre20
                 </span>
               </div>
-              <p className="mt-3 text-sm sm:text-base font-medium leading-relaxed text-[#1a1310]">
+              <p className="mt-3 break-words text-sm sm:text-base font-medium leading-relaxed text-[#1a1310]">
                 {article.directAnswer}
               </p>
               {article.grillSpecBadge?.keyAlert && (
-                <div className="mt-4 rounded-2xl border border-amber-800/20 bg-amber-50 p-3.5 text-xs text-amber-950">
+                <div className="mt-4 break-words rounded-2xl border border-amber-800/20 bg-amber-50 p-3.5 text-xs text-amber-950">
                   <strong className="font-bold">⚠️ Clave práctica: </strong>
                   {article.grillSpecBadge.keyAlert}
                 </div>
@@ -277,16 +277,19 @@ export default function ArticleLayout({
 
             {/* Quick Comparison Table */}
             {article.comparisonTable && article.comparisonTable.rows.length > 0 && (
-              <section id="tabla-comparativa" className="scroll-mt-24">
-                <h2 className="font-editorial text-2xl font-bold text-[#1a1310]">
+              <section id="tabla-comparativa" className="min-w-0 scroll-mt-24">
+                <h2 className="break-words font-editorial text-xl sm:text-2xl font-bold text-[#1a1310]">
                   {article.comparisonTable.caption || "Tabla Comparativa Rápida"}
                 </h2>
-                <div className="mt-4 overflow-x-auto rounded-3xl border border-[#dfd2be] bg-white shadow-xs">
+                <p className="mt-1.5 font-mono text-[10.5px] text-[#78685c] sm:hidden">
+                  ← Desliza la tabla lateralmente para ver todas las columnas →
+                </p>
+                <div className="mt-3 sm:mt-4 w-full max-w-full overflow-x-auto overscroll-x-contain rounded-2xl sm:rounded-3xl border border-[#dfd2be] bg-white shadow-xs">
                   <table className="w-full min-w-[540px] text-left text-xs sm:text-sm">
                     <thead className="bg-[#181210] text-[#efe3cf]">
                       <tr>
                         {article.comparisonTable.headers.map((h) => (
-                          <th key={h} className="px-4 py-3.5 font-semibold">
+                          <th key={h} className="px-3 py-3 sm:px-4 sm:py-3.5 font-semibold">
                             {h}
                           </th>
                         ))}
@@ -298,7 +301,7 @@ export default function ArticleLayout({
                           {row.map((cell, cIdx) => (
                             <td
                               key={cIdx}
-                              className={`px-4 py-3 ${
+                              className={`px-3 py-2.5 sm:px-4 sm:py-3 ${
                                 cIdx === 0 ? "font-bold text-[#6b1a2c]" : "text-[#2d231e]"
                               }`}
                             >
@@ -315,8 +318,8 @@ export default function ArticleLayout({
 
             {/* Products Analyzed / Recommended */}
             {article.products && article.products.length > 0 && (
-              <section id="modelos-analizados" className="scroll-mt-24 space-y-5">
-                <h2 className="font-editorial text-2xl sm:text-3xl font-bold text-[#1a1310]">
+              <section id="modelos-analizados" className="min-w-0 scroll-mt-24 space-y-5">
+                <h2 className="break-words font-editorial text-2xl sm:text-3xl font-bold text-[#1a1310]">
                   {article.type === "transactional"
                     ? article.transactionalSubtype === "single-product"
                       ? "Análisis Detallado y Alternativas en Amazon"
@@ -332,21 +335,21 @@ export default function ArticleLayout({
             )}
 
             {/* Deep Editorial Sections */}
-            <div className="space-y-9">
+            <div className="min-w-0 space-y-7 sm:space-y-9">
               {article.sections.map((sec, idx) => {
                 const secId = sec.id || slugifyId(sec.heading, idx);
                 return (
                   <section
                     key={secId}
                     id={secId}
-                    className="scroll-mt-24 rounded-3xl border border-[#e3d7c6] bg-white p-6 sm:p-8 shadow-xs space-y-4"
+                    className="min-w-0 scroll-mt-24 rounded-3xl border border-[#e3d7c6] bg-white p-5 sm:p-8 shadow-xs space-y-4"
                   >
                     {sec.level === 3 ? (
-                      <h3 className="font-editorial text-xl sm:text-2xl font-bold text-[#1a1310]">
+                      <h3 className="break-words font-editorial text-xl sm:text-2xl font-bold text-[#1a1310]">
                         {sec.heading}
                       </h3>
                     ) : (
-                      <h2 className="font-editorial text-2xl sm:text-3xl font-bold text-[#1a1310]">
+                      <h2 className="break-words font-editorial text-2xl sm:text-3xl font-bold text-[#1a1310]">
                         {sec.heading}
                       </h2>
                     )}
@@ -354,7 +357,7 @@ export default function ArticleLayout({
                     {(sec.paragraphs || []).map((p, pIdx) => (
                       <p
                         key={pIdx}
-                        className="text-sm sm:text-[15px] leading-relaxed text-[#2d231e]"
+                        className="break-words text-sm sm:text-[15px] leading-relaxed text-[#2d231e]"
                       >
                         {p}
                       </p>
@@ -363,9 +366,9 @@ export default function ArticleLayout({
                     {sec.bullets && sec.bullets.length > 0 && (
                       <ul className="space-y-2 rounded-2xl bg-[#faf6f0] p-4 sm:p-5 text-sm text-[#2d231e]">
                         {sec.bullets.map((b, bIdx) => (
-                          <li key={bIdx} className="flex gap-2.5">
-                            <span className="font-bold text-[#6b1a2c]">•</span>
-                            <span>{b}</span>
+                          <li key={bIdx} className="flex gap-2.5 min-w-0">
+                            <span className="shrink-0 font-bold text-[#6b1a2c]">•</span>
+                            <span className="min-w-0 break-words">{b}</span>
                           </li>
                         ))}
                       </ul>
@@ -376,17 +379,17 @@ export default function ArticleLayout({
                         <p className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#6b1a2c]">
                           {sec.callout.label}
                         </p>
-                        <p className="mt-1 leading-relaxed">{sec.callout.text}</p>
+                        <p className="mt-1 break-words leading-relaxed">{sec.callout.text}</p>
                       </div>
                     )}
 
                     {sec.table && sec.table.rows.length > 0 && (
-                      <div className="overflow-x-auto rounded-2xl border border-[#dfd2be]">
+                      <div className="w-full max-w-full overflow-x-auto overscroll-x-contain rounded-2xl border border-[#dfd2be]">
                         <table className="w-full min-w-[480px] text-left text-xs sm:text-sm">
                           <thead className="bg-[#181210] text-[#efe3cf]">
                             <tr>
                               {sec.table.headers.map((h) => (
-                                <th key={h} className="px-3.5 py-2.5 font-semibold">
+                                <th key={h} className="px-3 py-2.5 sm:px-3.5 font-semibold">
                                   {h}
                                 </th>
                               ))}
@@ -396,7 +399,7 @@ export default function ArticleLayout({
                             {sec.table.rows.map((row, rIdx) => (
                               <tr key={rIdx}>
                                 {row.map((cell, cIdx) => (
-                                  <td key={cIdx} className="px-3.5 py-2.5 text-[#2d231e]">
+                                  <td key={cIdx} className="px-3 py-2.5 sm:px-3.5 text-[#2d231e]">
                                     {cell}
                                   </td>
                                 ))}
@@ -415,16 +418,19 @@ export default function ArticleLayout({
             {article.buyersGuide && (
               <section
                 id="guia-de-compra"
-                className="scroll-mt-24 rounded-3xl border border-[#d6c7b2] bg-[#fffaf2] p-6 sm:p-8 space-y-4"
+                className="min-w-0 scroll-mt-24 rounded-3xl border border-[#d6c7b2] bg-[#fffaf2] p-5 sm:p-8 space-y-4"
               >
-                <span className="rounded-full bg-[#6b1a2c]/10 px-3 py-1 font-mono text-[10px] font-bold uppercase tracking-wider text-[#6b1a2c]">
+                <span className="inline-block rounded-full bg-[#6b1a2c]/10 px-3 py-1 font-mono text-[10px] font-bold uppercase tracking-wider text-[#6b1a2c]">
                   Guía de Compra Experta
                 </span>
-                <h2 className="font-editorial text-2xl sm:text-3xl font-bold text-[#1a1310]">
+                <h2 className="break-words font-editorial text-2xl sm:text-3xl font-bold text-[#1a1310]">
                   {article.buyersGuide.heading}
                 </h2>
                 {article.buyersGuide.paragraphs.map((p, i) => (
-                  <p key={i} className="text-sm sm:text-[15px] leading-relaxed text-[#2d231e]">
+                  <p
+                    key={i}
+                    className="break-words text-sm sm:text-[15px] leading-relaxed text-[#2d231e]"
+                  >
                     {p}
                   </p>
                 ))}
@@ -433,7 +439,7 @@ export default function ArticleLayout({
 
             {/* FAQs Accordion */}
             {article.faqs && article.faqs.length > 0 && (
-              <section id="preguntas-frecuentes" className="scroll-mt-24 space-y-4">
+              <section id="preguntas-frecuentes" className="min-w-0 scroll-mt-24 space-y-4">
                 <h2 className="font-editorial text-2xl sm:text-3xl font-bold text-[#1a1310]">
                   Preguntas Frecuentes
                 </h2>
@@ -441,15 +447,17 @@ export default function ArticleLayout({
                   {article.faqs.map((f) => (
                     <details
                       key={f.question}
-                      className="group rounded-2xl border border-[#dfd2be] bg-white p-5"
+                      className="group rounded-2xl border border-[#dfd2be] bg-white p-4 sm:p-5"
                     >
                       <summary className="cursor-pointer list-none font-editorial text-base font-bold text-[#1a1310] flex items-center justify-between gap-4">
-                        <span>{f.question}</span>
-                        <span className="text-[#6b1a2c] transition-transform group-open:rotate-45">
+                        <span className="min-w-0 break-words">{f.question}</span>
+                        <span className="shrink-0 text-[#6b1a2c] transition-transform group-open:rotate-45">
                           +
                         </span>
                       </summary>
-                      <p className="mt-3 text-sm leading-relaxed text-[#42352e]">{f.answer}</p>
+                      <p className="mt-3 break-words text-sm leading-relaxed text-[#42352e]">
+                        {f.answer}
+                      </p>
                     </details>
                   ))}
                 </div>
@@ -457,12 +465,12 @@ export default function ArticleLayout({
             )}
 
             {/* Author / E-E-A-T Box */}
-            <section className="rounded-3xl border border-[#dfd2be] bg-white p-6 flex flex-col sm:flex-row sm:items-center gap-4">
+            <section className="rounded-3xl border border-[#dfd2be] bg-white p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center gap-4">
               <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#6b1a2c] font-editorial text-lg font-bold text-[#efe3cf]">
                 CL
               </div>
-              <div className="text-xs leading-relaxed text-[#4c3e35]">
-                <p className="font-bold text-[#1a1310]">
+              <div className="min-w-0 text-xs leading-relaxed text-[#4c3e35]">
+                <p className="break-words font-bold text-[#1a1310]">
                   Revisado por el Equipo Editorial de {SITE_NAME} · Responsable:{" "}
                   <Link
                     href="/carlos-eden-lingan-borja/"
@@ -471,7 +479,7 @@ export default function ArticleLayout({
                     {LEGAL_OWNER.name}
                   </Link>
                 </p>
-                <p className="mt-1">
+                <p className="mt-1 break-words">
                   Contrastamos especificaciones de fabricante, retención térmica, materiales de
                   construcción y experiencia real en parrilla.{" "}
                   <Link href="/sobre-nosotros/" className="font-semibold underline">
@@ -484,7 +492,7 @@ export default function ArticleLayout({
           </div>
 
           {/* Sticky Right Sidebar: TOC + Restaurant CTA + Related */}
-          <aside className="space-y-6 lg:col-span-4">
+          <aside className="min-w-0 space-y-6 lg:col-span-4">
             <div className="lg:sticky lg:top-24 space-y-6">
               {tocItems.length > 0 && (
                 <nav

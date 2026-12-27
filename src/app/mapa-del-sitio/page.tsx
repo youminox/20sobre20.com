@@ -57,29 +57,29 @@ export default function MapaDelSitioPage() {
           </ul>
         </section>
 
-        <div className="grid gap-6 md:grid-cols-2">
+        <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
           {CLUSTERS.map((cluster) => {
             const items = byCluster.get(cluster.id) || [];
             return (
               <section
                 key={cluster.id}
-                className="rounded-3xl border border-[#dfd2be] bg-white p-6 space-y-3"
+                className="min-w-0 rounded-3xl border border-[#dfd2be] bg-white p-5 sm:p-6 space-y-3"
               >
                 <div className="flex items-center justify-between gap-2 border-b border-[#eee5d8] pb-3">
                   <Link
                     href={`/categoria/${cluster.id}/`}
-                    className="font-editorial text-lg font-bold text-[#6b1a2c] hover:underline"
+                    className="min-w-0 break-words font-editorial text-lg font-bold text-[#6b1a2c] hover:underline"
                   >
                     {cluster.icon} {cluster.name}
                   </Link>
-                  <span className="font-mono text-xs text-[#7a6c60]">{items.length} activas</span>
+                  <span className="shrink-0 font-mono text-xs text-[#7a6c60]">{items.length} activas</span>
                 </div>
                 <ul className="space-y-1.5 text-xs">
                   {items.map((a) => (
                     <li key={a.slug}>
                       <Link
                         href={`/${a.slug}/`}
-                        className="text-[#2d231e] hover:text-[#6b1a2c] hover:underline"
+                        className="break-words text-[#2d231e] hover:text-[#6b1a2c] hover:underline"
                       >
                         {a.title}
                       </Link>

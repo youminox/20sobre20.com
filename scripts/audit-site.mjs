@@ -83,6 +83,15 @@ if (!artLib.includes('import "server-only"')) {
   errors.push('src/lib/articles.ts missing import "server-only"');
 }
 
+// 7. Check mobile grid overflow guard in ArticleLayout.tsx
+const articleLayoutSrc = fs.readFileSync(
+  path.join(ROOT, "src", "components", "ArticleLayout.tsx"),
+  "utf8"
+);
+if (!articleLayoutSrc.includes("grid-cols-1") || !articleLayoutSrc.includes("min-w-0")) {
+  errors.push("src/components/ArticleLayout.tsx missing grid-cols-1 / min-w-0 mobile responsiveness guard");
+}
+
 console.log("=== FULL SITE AUDIT (20sobre20.com) ===");
 console.log(`Articles: ${articleFiles.length}/320 | WebP Images: ${imageFiles.length}/20 | Plan entries: ${plan.length}`);
 if (errors.length > 0) {

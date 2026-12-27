@@ -12,7 +12,7 @@ export default function SobreNosotrosPage() {
   return (
     <div className="bg-[#f5efe6] text-[#1a1310] py-12 sm:py-16">
       <div className="wrap max-w-4xl space-y-8">
-        <header className="rounded-[2rem] bg-[#140e0c] p-8 sm:p-10 text-[#efe3cf]">
+        <header className="rounded-3xl sm:rounded-[2rem] bg-[#140e0c] p-5 sm:p-10 text-[#efe3cf]">
           <p className="font-caps text-[10px] font-bold uppercase tracking-[0.22em] text-[#e09a43]">
             Identidad y Metodología · {SITE_DOMAIN}
           </p>
@@ -25,7 +25,7 @@ export default function SobreNosotrosPage() {
           </p>
         </header>
 
-        <section className="rounded-3xl border border-[#dfd2be] bg-white p-7 sm:p-9 space-y-4 text-sm sm:text-base leading-relaxed text-[#2d231e]">
+        <section className="rounded-3xl border border-[#dfd2be] bg-white p-5 sm:p-9 space-y-4 break-words text-sm sm:text-base leading-relaxed text-[#2d231e]">
           <h2 className="font-editorial text-2xl font-bold text-[#6b1a2c]">
             Sobre este proyecto web
           </h2>

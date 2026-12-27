@@ -110,32 +110,32 @@ export default function CartaPage() {
           <section
             key={sec.id}
             id={sec.id}
-            className="scroll-mt-24 rounded-[2rem] border border-[#dfd2be] bg-white p-6 sm:p-10 shadow-xs"
+            className="scroll-mt-24 rounded-3xl sm:rounded-[2rem] border border-[#dfd2be] bg-white p-5 sm:p-10 shadow-xs"
           >
             <div className="border-b border-[#e8dece] pb-5">
               <p className="font-caps text-[10px] font-bold uppercase tracking-[0.22em] text-[#b9803a]">
                 {sec.eyebrow}
               </p>
-              <h2 className="mt-1 font-editorial text-2xl sm:text-4xl font-semibold text-[#6b1a2c]">
+              <h2 className="mt-1 break-words font-editorial text-2xl sm:text-4xl font-semibold text-[#6b1a2c]">
                 {sec.title}
               </h2>
               {sec.subtitle && (
                 <p className="mt-2 max-w-3xl text-sm text-[#5e5248]">{sec.subtitle}</p>
               )}
               {sec.note && (
-                <p className="mt-3 inline-block rounded-full bg-[#f5efe6] px-3.5 py-1 font-mono text-[11px] font-bold text-[#6b1a2c]">
+                <p className="mt-3 inline-block max-w-full break-words rounded-2xl sm:rounded-full bg-[#f5efe6] px-3.5 py-1 font-mono text-[11px] font-bold text-[#6b1a2c]">
                   ★ {sec.note}
                 </p>
               )}
             </div>
 
-            <div className="mt-6 grid gap-5 md:grid-cols-2">
+            <div className="mt-6 grid grid-cols-1 gap-5 md:grid-cols-2">
               {sec.items.map((item) => (
                 <div
                   key={item.id}
                   className="flex items-start justify-between gap-4 border-b border-dashed border-[#e4d9c8] pb-4"
                 >
-                  <div>
+                  <div className="min-w-0 flex-1">
                     <div className="flex flex-wrap items-center gap-2">
                       <h3 className="font-editorial text-base sm:text-lg font-bold text-[#1a1310]">
                         {item.name}

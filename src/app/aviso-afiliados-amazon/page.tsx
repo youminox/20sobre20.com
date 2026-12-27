@@ -15,7 +15,7 @@ export default function AvisoAfiliadosPage() {
         <h1 className="font-editorial text-3xl sm:text-5xl font-bold text-[#6b1a2c]">
           Aviso de Afiliados de Amazon
         </h1>
-        <div className="rounded-3xl border border-[#dfd2be] bg-white p-7 sm:p-9 space-y-4 text-sm sm:text-base leading-relaxed text-[#2d231e]">
+        <div className="rounded-3xl border border-[#dfd2be] bg-white p-5 sm:p-9 space-y-4 break-words text-sm sm:text-base leading-relaxed text-[#2d231e]">
           <p>
             <strong>{SITE_DOMAIN}</strong>, propiedad de{" "}
             <Link href="/carlos-eden-lingan-borja/" className="font-bold text-[#6b1a2c] underline">

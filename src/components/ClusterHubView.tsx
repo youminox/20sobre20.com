@@ -27,13 +27,13 @@ export default function ClusterHubView({
   return (
     <section className="bg-[#f5efe6] text-[#1a1310] py-12 sm:py-16">
       <div className="wrap">
-        <div className="rounded-[2.25rem] bg-[#140e0c] border border-[#b9803a]/30 p-7 sm:p-10 text-[#efe3cf]">
+        <div className="rounded-3xl sm:rounded-[2.25rem] bg-[#140e0c] border border-[#b9803a]/30 p-5 sm:p-10 text-[#efe3cf]">
           {badge && (
-            <span className="inline-flex rounded-full bg-[#6b1a2c] px-3.5 py-1 font-mono text-[11px] font-bold uppercase tracking-wider text-[#efe3cf]">
+            <span className="inline-block max-w-full break-words rounded-2xl sm:rounded-full bg-[#6b1a2c] px-3.5 py-1 font-mono text-[11px] font-bold uppercase tracking-wider text-[#efe3cf]">
               {badge}
             </span>
           )}
-          <h1 className="mt-3 font-editorial text-3xl font-medium tracking-tight sm:text-5xl">
+          <h1 className="mt-3 break-words font-editorial text-2xl sm:text-5xl font-medium tracking-tight">
             {title}
           </h1>
           <p className="mt-3 max-w-3xl text-sm sm:text-base leading-relaxed text-[#b8aca0]">
@@ -44,12 +44,12 @@ export default function ClusterHubView({
           </p>
         </div>
 
-        <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-8 sm:mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {pageItems.map((item) => (
             <Link
               key={item.slug}
               href={`/${item.slug}/`}
-              className="v20-card group flex flex-col overflow-hidden rounded-3xl border border-[#dfd2be] bg-white shadow-xs"
+              className="v20-card group min-w-0 flex flex-col overflow-hidden rounded-3xl border border-[#dfd2be] bg-white shadow-xs"
             >
               {item.requiresImage && item.image && (
                 <div className="overflow-hidden border-b border-[#eee5d8] bg-[#181210]">
