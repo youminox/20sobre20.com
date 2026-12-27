@@ -57,12 +57,7 @@ function IconChevronRight({ className = "h-3.5 w-3.5" }: { className?: string })
 
 function IconSeal({ className = "h-3 w-3" }: { className?: string }) {
   return (
-    <svg
-      viewBox="0 0 24 24"
-      fill="currentColor"
-      aria-hidden="true"
-      className={className}
-    >
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" className={className}>
       <path d="M12 2 14.9 8.6 22 9.3 16.6 14 18.2 21 12 17.3 5.8 21 7.4 14 2 9.3 9.1 8.6 12 2Z" />
     </svg>
   );
@@ -91,7 +86,7 @@ const CHAPTERS: BookChapter[] = [
     title: "Ganaderos por origen",
     subtitle: "El nacimiento del hato propio",
     text: "Iniciamos la crianza y selección de ganado Angus y Hereford, aprendiendo que una gran carne nace del cuidado diario, la paciencia y el respeto en cada etapa del animal.",
-    caption: "Lote fundador Angus & Hereford · Crianza propia",
+    caption: "Crianza propia Angus — lote 061",
     stamp: "ORIGEN PROPIO · 2015",
     image: "/media/ig-02-ganado-angus.webp",
     alt: "Ganado Angus de crianza propia de 20sobre20",
@@ -101,41 +96,121 @@ const CHAPTERS: BookChapter[] = [
     pageNumber: "02",
     year: "180+ días",
     pillLabel: "180+ días",
-    title: "Alimentación y trazabilidad",
+    title: "Alimentación y crianza",
     subtitle: "Control total de cada ternera",
     text: "Nuestras terneras crecen bajo manejo controlado con dieta balanceada de granos y fibra durante 180 días o más. Cada animal conserva identificación, raza y edad.",
-    caption: "Seguimiento por lote · Raza, dieta y edad certificada",
-    stamp: "TRAZABILIDAD 100%",
+    caption: "Seguimiento en establo · Raza, dieta y edad",
+    stamp: "DIETA BALANCEADA · 180+ DÍAS",
     image: "/media/ig-06-trazabilidad-establo.webp",
     alt: "Trazabilidad en el establo propio de 20sobre20",
   },
   {
     roman: "III",
     pageNumber: "03",
+    year: "Arete 0572",
+    pillLabel: "Arete 0572",
+    title: "Trazabilidad real por ejemplar",
+    subtitle: "Identificación desde el campo",
+    text: "Cada ejemplar del hato lleva su registro individual como el arete 0572. Así garantizamos transparencia absoluta sobre su genética, manejo y fecha exacta de maduración.",
+    caption: "Trazabilidad real · arete 0572",
+    stamp: "TRAZABILIDAD REAL · 100%",
+    image: "/media/ig-08-ganadero-0572.webp",
+    alt: "Ganadero junto a ejemplar Angus identificado con arete 0572",
+  },
+  {
+    roman: "IV",
+    pageNumber: "04",
     year: "2021",
     pillLabel: "2021",
     title: "Nace 20sobre20 en Punta Hermosa",
     subtitle: "Del campo directo al Sur Chico",
-    text: "Abrimos las puertas de veinte sobre veinte en el Sur Chico para llevar nuestra historia ganadera directamente a la parrilla y compartirla en mesa.",
-    caption: "Equipo y fachada original · Punta Hermosa, Km 41.5",
+    text: "Abrimos las puertas de veinte sobre veinte en el Sur Chico junto a nuestro equipo de cocina y sala para llevar nuestra historia ganadera directamente a la parrilla y compartirla en mesa.",
+    caption: "Nuestro equipo de cocina y sala · Punta Hermosa",
     stamp: "PUNTA HERMOSA · KM 41.5",
     image: "/media/ig-03-equipo-fachada.webp",
     alt: "Equipo de cocina y servicio frente a la fachada de 20sobre20",
   },
   {
-    roman: "IV",
-    pageNumber: "04",
+    roman: "V",
+    pageNumber: "05",
     year: "21 días",
     pillLabel: "21 días",
     title: "Maduración seca por lote",
-    subtitle: "Marmoleo, sabor y terneza al fuego",
-    text: "Evaluamos conformación, cobertura de grasa y marmoleo de cada pieza, madurando en seco nuestros cortes nacionales durante 21 días para concentrar sabor y terneza.",
+    subtitle: "Concentración de sabor y terneza",
+    text: "Evaluamos conformación, cobertura de grasa y marmoleo de cada pieza, madurando en seco nuestros cortes nacionales durante 21 días en cámara controlada antes de tocar la brasa.",
     caption: "Cámara dry-aged · Selección corte a corte",
     stamp: "DRY-AGED · 21 DÍAS",
     image: "/media/ig-01-cortes-fuego.webp",
     alt: "Cortes marmoleados madurados listos para la parrilla",
   },
+  {
+    roman: "VI",
+    pageNumber: "06",
+    year: "Marmoleo",
+    pillLabel: "Marmoleo",
+    title: "Veta de Producción Exclusiva",
+    subtitle: "Infiltración intramuscular seleccionada",
+    text: "Solo las piezas con marmoleo fino y cobertura uniforme ingresan a nuestra línea Producción Exclusiva, logrando esa jugosidad mantequillosa que distingue cada corte al sellarse.",
+    caption: "Marmoleo Producción Exclusiva",
+    stamp: "PRODUCCIÓN EXCLUSIVA",
+    image: "/media/pe-corte-dsc9960.webp",
+    alt: "Corte de carne con marmoleo de Producción Exclusiva 20sobre20",
+  },
+  {
+    roman: "VII",
+    pageNumber: "07",
+    year: "Al vacío",
+    pillLabel: "Al vacío",
+    title: "Selección en madera para casa",
+    subtitle: "El mismo estándar en tu parrilla",
+    text: "Empacamos al vacío cortes seleccionados de nuestra propia ganadería para que puedas llevar la experiencia de 20sobre20 a tu parrilla en casa con idéntica terneza y frescura.",
+    caption: "Selección en madera y vacío · 20sobre20.pe",
+    stamp: "CORTES AL VACÍO · TIENDA",
+    image: "/media/pe-corte-dsc9918.webp",
+    alt: "Selección de cortes Angus en madera y empaque al vacío",
+  },
+  {
+    roman: "VIII",
+    pageNumber: "08",
+    year: "A la brasa",
+    pillLabel: "A la brasa",
+    title: "Bife de Chorizo al punto en mesa",
+    subtitle: "Costra caramelizada y centro jugoso",
+    text: "Sellamos a fuego vivo para crear una costra dorada y aromática mientras preservamos el punto exacto que prefieres: azul, jugoso o término medio, reposado antes del corte final.",
+    caption: "Bife de Chorizo al punto en mesa",
+    stamp: "FUEGO VIVO · AL PUNTO",
+    image: "/media/ig-09-corte-mesa.webp",
+    alt: "Bife de Chorizo servido al punto en mesa en 20sobre20",
+  },
+  {
+    roman: "IX",
+    pageNumber: "09",
+    year: "Autoría",
+    pillLabel: "Autoría",
+    title: "Ribeye Angus sobre risotto de setas",
+    subtitle: "Fuego, cocina y producto local",
+    text: "Nuestra cocina combina cortes nobles de la casa con guarniciones de autor como el risotto cremoso de setas, logrando equilibrio entre el humo de la brasa y la suavidad en boca.",
+    caption: "Ribeye Angus sobre risotto de setas",
+    stamp: "COCINA DE FUEGO Y AUTOR",
+    image: "/media/ig-07-ribeye-risotto.webp",
+    alt: "Ribeye Angus sobre risotto de setas servido en 20sobre20",
+  },
+  {
+    roman: "X",
+    pageNumber: "10",
+    year: "El Sur",
+    pillLabel: "El Sur",
+    title: "Cada noche en Punta Hermosa",
+    subtitle: "Hospitalidad frente a la brasa",
+    text: "Madera cálida, copas de vino, brasas encendidas y mesas largas junto al mar. Así cerramos cada jornada en Punta Hermosa, honrando el viaje completo de la crianza a tu mesa.",
+    caption: "Noche en Punta Hermosa · veinte sobre veinte",
+    stamp: "NOCHES EN EL SUR CHICO",
+    image: "/media/ig-12-fachada-noche.webp",
+    alt: "Fachada iluminada de noche en 20sobre20 Punta Hermosa",
+  },
 ];
+
+const TOTAL_ROMAN = "X";
 
 interface TurnAnimation {
   from: number;
@@ -171,11 +246,13 @@ function BrassCorner({ position }: { position: "tl" | "tr" | "bl" | "br" }) {
 function LeftPhotoPage({
   chapter,
   onPrev,
+  onZoom,
   canPrev,
   interactive = true,
 }: {
   chapter: BookChapter;
   onPrev?: () => void;
+  onZoom?: (chapter: BookChapter) => void;
   canPrev?: boolean;
   interactive?: boolean;
 }) {
@@ -198,7 +275,7 @@ function LeftPhotoPage({
       {/* Running book header */}
       <div className="relative z-10 flex items-center justify-between border-b border-[#b9803a]/25 pb-2">
         <span className="font-caps text-[10px] font-semibold uppercase tracking-[0.22em] text-[#7a2335]">
-          Crónica Ganadera · 20sobre20
+          Crónica & Archivo · 20sobre20
         </span>
         <span className="font-mono text-[10px] font-semibold text-[#8c6b48]">
           {chapter.year}
@@ -237,6 +314,16 @@ function LeftPhotoPage({
             <span className="absolute left-2.5 top-2.5 rounded-full border border-[#e09a43]/70 bg-[#24150e]/85 px-2.5 py-0.5 font-mono text-[11px] font-bold tracking-wide text-[#f4c070] shadow-md">
               {chapter.year}
             </span>
+            {interactive && onZoom ? (
+              <button
+                type="button"
+                onClick={() => onZoom(chapter)}
+                aria-label={`Ampliar fotografía: ${chapter.caption}`}
+                className="absolute bottom-2.5 right-2.5 rounded-full border border-[#f6ecdc]/40 bg-[#24150e]/82 px-2.5 py-1 font-mono text-[10px] font-semibold text-[#f6ecdc] backdrop-blur-xs transition hover:border-[#e09a43] hover:text-[#f4c070] cursor-pointer"
+              >
+                Ampliar ↗
+              </button>
+            ) : null}
           </div>
 
           <p className="mt-2.5 text-center font-editorial text-xs italic text-[#5e4736]">
@@ -252,7 +339,7 @@ function LeftPhotoPage({
             type="button"
             onClick={onPrev}
             disabled={!canPrev}
-            className="inline-flex items-center gap-1 rounded-full border border-[#b9803a]/40 bg-[#efe5d2]/85 px-2.5 py-1 font-caps text-[10px] font-semibold uppercase tracking-[0.14em] text-[#5e1726] transition hover:bg-[#e7d7bc] disabled:cursor-not-allowed disabled:opacity-35"
+            className="inline-flex items-center gap-1 rounded-full border border-[#b9803a]/40 bg-[#efe5d2]/85 px-2.5 py-1 font-caps text-[10px] font-semibold uppercase tracking-[0.14em] text-[#5e1726] transition hover:bg-[#e7d7bc] disabled:cursor-not-allowed disabled:opacity-35 cursor-pointer"
           >
             <IconChevronLeft className="h-3.5 w-3.5" />
             Anterior
@@ -291,6 +378,7 @@ function RightStoryPage({
 }) {
   const firstLetter = chapter.text.charAt(0);
   const restText = chapter.text.slice(1);
+  const totalPadded = String(total).padStart(2, "0");
 
   return (
     <div
@@ -311,7 +399,7 @@ function RightStoryPage({
       {/* Top running folio */}
       <div className="relative z-10 flex items-center justify-between border-b border-[#b9803a]/25 pb-2">
         <span className="font-caps text-[10px] font-bold uppercase tracking-[0.22em] text-[#6b1a2c]">
-          Capítulo {chapter.roman} de IV
+          Capítulo {chapter.roman} de {TOTAL_ROMAN}
         </span>
         <span className="font-editorial text-xs italic text-[#7a6049]">
           De la crianza a la parrilla
@@ -352,7 +440,7 @@ function RightStoryPage({
       {/* Bottom pagination bar + folded corner */}
       <div className="relative z-10 flex items-center justify-between border-t border-[#b9803a]/25 pt-2.5">
         <span className="font-mono text-[11px] font-medium text-[#7a6049]">
-          Pág. {chapter.pageNumber} de 0{total}
+          Pág. {chapter.pageNumber} de {totalPadded}
         </span>
 
         {interactive ? (
@@ -362,7 +450,7 @@ function RightStoryPage({
                 type="button"
                 onClick={onPrev}
                 disabled={!canPrev}
-                className="inline-flex items-center gap-1 rounded-full border border-[#6b1a2c]/35 bg-[#efe5d2] px-3 py-1 font-caps text-[10px] font-semibold uppercase tracking-[0.14em] text-[#6b1a2c] transition hover:bg-[#e5d4b6]"
+                className="inline-flex items-center gap-1 rounded-full border border-[#6b1a2c]/35 bg-[#efe5d2] px-3 py-1 font-caps text-[10px] font-semibold uppercase tracking-[0.14em] text-[#6b1a2c] transition hover:bg-[#e5d4b6] cursor-pointer"
               >
                 <IconChevronLeft className="h-3.5 w-3.5" />
                 Volver
@@ -372,7 +460,7 @@ function RightStoryPage({
               type="button"
               onClick={onNext}
               disabled={!canNext}
-              className="inline-flex items-center gap-1 rounded-full bg-[#6b1a2c] px-3.5 py-1.5 font-caps text-[10px] font-semibold uppercase tracking-[0.15em] text-[#f7f1e3] shadow-sm transition hover:bg-[#842238] disabled:cursor-not-allowed disabled:opacity-40"
+              className="inline-flex items-center gap-1 rounded-full bg-[#6b1a2c] px-3.5 py-1.5 font-caps text-[10px] font-semibold uppercase tracking-[0.15em] text-[#f7f1e3] shadow-sm transition hover:bg-[#842238] disabled:cursor-not-allowed disabled:opacity-40 cursor-pointer"
             >
               {canNext ? "Pasar hoja" : "Última hoja"}
               <IconChevronRight className="h-3.5 w-3.5" />
@@ -392,7 +480,7 @@ function RightStoryPage({
           onClick={onNext}
           aria-label="Pasar a la siguiente página del libro"
           title="Pasar hoja"
-          className="group absolute bottom-0 right-0 z-20 h-9 w-9 overflow-hidden focus:outline-none"
+          className="group absolute bottom-0 right-0 z-20 h-9 w-9 overflow-hidden focus:outline-none cursor-pointer"
         >
           <span
             aria-hidden="true"
@@ -410,6 +498,7 @@ function MobileAlbumPage({
   total,
   onPrev,
   onNext,
+  onZoom,
   canPrev,
   canNext,
   interactive = true,
@@ -418,12 +507,14 @@ function MobileAlbumPage({
   total: number;
   onPrev?: () => void;
   onNext?: () => void;
+  onZoom?: (chapter: BookChapter) => void;
   canPrev?: boolean;
   canNext?: boolean;
   interactive?: boolean;
 }) {
   const firstLetter = chapter.text.charAt(0);
   const restText = chapter.text.slice(1);
+  const totalPadded = String(total).padStart(2, "0");
 
   return (
     <div
@@ -433,11 +524,9 @@ function MobileAlbumPage({
       {/* Top folio */}
       <div className="flex items-center justify-between border-b border-[#b9803a]/25 pb-1.5">
         <span className="font-caps text-[9px] font-bold uppercase tracking-[0.2em] text-[#6b1a2c]">
-          Capítulo {chapter.roman} de IV
+          Capítulo {chapter.roman} de {TOTAL_ROMAN}
         </span>
-        <span className="font-mono text-[10px] font-bold text-[#9b6628]">
-          {chapter.year}
-        </span>
+        <span className="font-mono text-[10px] font-bold text-[#9b6628]">{chapter.year}</span>
       </div>
 
       {/* Framed chapter photo */}
@@ -453,6 +542,16 @@ function MobileAlbumPage({
           <span className="absolute left-2 top-2 rounded-full border border-[#e09a43]/70 bg-[#24150e]/85 px-2 py-0.5 font-mono text-[10px] font-bold text-[#f4c070]">
             {chapter.year}
           </span>
+          {interactive && onZoom ? (
+            <button
+              type="button"
+              onClick={() => onZoom(chapter)}
+              aria-label={`Ampliar fotografía: ${chapter.caption}`}
+              className="absolute bottom-2 right-2 rounded-full border border-[#f6ecdc]/35 bg-[#24150e]/80 px-2 py-0.5 font-mono text-[9.5px] font-semibold text-[#f6ecdc] cursor-pointer"
+            >
+              Ampliar ↗
+            </button>
+          ) : null}
         </div>
       </div>
 
@@ -481,7 +580,7 @@ function MobileAlbumPage({
             type="button"
             onClick={onPrev}
             disabled={!canPrev}
-            className="inline-flex items-center gap-0.5 rounded-full border border-[#b9803a]/45 bg-[#efe5d2] px-2.5 py-1 font-caps text-[10px] font-semibold uppercase tracking-[0.12em] text-[#5e1726] transition hover:bg-[#e5d4b6] disabled:cursor-not-allowed disabled:opacity-35"
+            className="inline-flex items-center gap-0.5 rounded-full border border-[#b9803a]/45 bg-[#efe5d2] px-2.5 py-1 font-caps text-[10px] font-semibold uppercase tracking-[0.12em] text-[#5e1726] transition hover:bg-[#e5d4b6] disabled:cursor-not-allowed disabled:opacity-35 cursor-pointer"
           >
             <IconChevronLeft className="h-3.5 w-3.5" />
             Anterior
@@ -491,7 +590,7 @@ function MobileAlbumPage({
         )}
 
         <span className="font-mono text-[10px] font-semibold text-[#7a6049]">
-          Cap. {chapter.roman} / {total}
+          {chapter.pageNumber} / {totalPadded}
         </span>
 
         {interactive ? (
@@ -499,7 +598,7 @@ function MobileAlbumPage({
             type="button"
             onClick={onNext}
             disabled={!canNext}
-            className="inline-flex items-center gap-0.5 rounded-full bg-[#6b1a2c] px-3 py-1 font-caps text-[10px] font-semibold uppercase tracking-[0.12em] text-[#f7f1e3] shadow-sm transition hover:bg-[#842238] disabled:cursor-not-allowed disabled:opacity-40"
+            className="inline-flex items-center gap-0.5 rounded-full bg-[#6b1a2c] px-3 py-1 font-caps text-[10px] font-semibold uppercase tracking-[0.12em] text-[#f7f1e3] shadow-sm transition hover:bg-[#842238] disabled:cursor-not-allowed disabled:opacity-40 cursor-pointer"
           >
             Pasar hoja
             <IconChevronRight className="h-3.5 w-3.5" />
@@ -523,6 +622,7 @@ export default function RanchTimelineSection() {
   const [isBookOpen, setIsBookOpen] = useState(false);
   const [chapterIndex, setChapterIndex] = useState(0);
   const [turnAnim, setTurnAnim] = useState<TurnAnimation | null>(null);
+  const [zoomChapter, setZoomChapter] = useState<BookChapter | null>(null);
 
   const clearTurnTimers = useCallback(() => {
     if (midTimerRef.current !== null) {
@@ -535,12 +635,10 @@ export default function RanchTimelineSection() {
     }
   }, []);
 
-  // Ensure Web Audio unlocks on first user gesture
   useEffect(() => {
     return setupPageFlipAudioUnlock();
   }, []);
 
-  // Cleanup timers on unmount
   useEffect(() => {
     return () => clearTurnTimers();
   }, [clearTurnTimers]);
@@ -688,13 +786,9 @@ export default function RanchTimelineSection() {
     turnAnim && turnAnim.dir === "next" ? CHAPTERS[turnAnim.to] : CHAPTERS[chapterIndex];
 
   const desktopLeafChapter = turnAnim
-    ? turnAnim.dir === "next"
-      ? turnAnim.pastMidpoint
-        ? CHAPTERS[turnAnim.to]
-        : CHAPTERS[turnAnim.from]
-      : turnAnim.pastMidpoint
-        ? CHAPTERS[turnAnim.to]
-        : CHAPTERS[turnAnim.from]
+    ? turnAnim.pastMidpoint
+      ? CHAPTERS[turnAnim.to]
+      : CHAPTERS[turnAnim.from]
     : null;
 
   const mobileDisplayChapter = turnAnim
@@ -710,76 +804,75 @@ export default function RanchTimelineSection() {
       className="v20-wood-surface-alt py-14 sm:py-20 text-[#f6ecdc]"
     >
       <div className="wrap">
-        {/* Compact Top Header + Chapter Bookmark Pills */}
-        <div className="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
-          <div className="max-w-2xl">
-            <p className="font-caps text-[11px] font-semibold uppercase tracking-[0.22em] text-[#e09a43]">
-              Nuestra Historia · Crónica Ganadera
-            </p>
-            <h2 className="mt-2 font-editorial text-3xl sm:text-5xl font-medium leading-[1.08] text-[#f6ecdc]">
-              De la crianza a la parrilla.
-            </h2>
-            <p className="mt-2.5 text-sm leading-relaxed text-[#d4c2ae]">
-              Pasa las hojas de nuestro libro de origen y descubre cómo cada corte nace en nuestro
-              propio establo antes de llegar a la brasa en Punta Hermosa.
-            </p>
-          </div>
-
-          {/* Bookmark Pills + Open/Close Hardcover Toggle */}
-          <div className="flex flex-wrap items-center gap-2">
-            {CHAPTERS.map((chap, idx) => {
-              const isSelected = isBookOpen && activeIndex === idx;
-              return (
-                <button
-                  key={chap.year}
-                  type="button"
-                  onClick={() => flipToChapter(idx, true)}
-                  className={`rounded-full border px-3 py-1.5 font-mono text-[11px] font-semibold transition ${
-                    isSelected
-                      ? "border-[#e09a43] bg-[#6b1a2c] text-[#f6ecdc] shadow-[0_6px_16px_rgba(107,26,44,0.45)]"
-                      : "border-[#f6ecdc]/20 bg-[#2b1a11]/75 text-[#d7c4ae] hover:border-[#e09a43]/55 hover:text-[#f6ecdc]"
-                  }`}
-                >
-                  {chap.pillLabel}
-                </button>
-              );
-            })}
+        {/* Compact Top Header + Single-Row Scrollable Chapter Bookmarks */}
+        <div className="flex flex-col gap-4">
+          <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+            <div className="max-w-2xl">
+              <p className="font-caps text-[11px] font-semibold uppercase tracking-[0.22em] text-[#e09a43]">
+                Nuestra Historia & Galería · 10 Hojas Ilustradas
+              </p>
+              <h2 className="mt-2 font-editorial text-3xl sm:text-5xl font-medium leading-[1.08] text-[#f6ecdc]">
+                De la crianza a la parrilla.
+              </h2>
+              <p className="mt-2 text-sm leading-relaxed text-[#d4c2ae]">
+                Recorre las 10 hojas ilustradas de nuestro libro: desde la ganadería propia Angus y
+                Hereford hasta cada corte, plato y noche en Punta Hermosa.
+              </p>
+            </div>
 
             <button
               type="button"
               onClick={() => (isBookOpen ? handleCloseBook() : handleOpenBook())}
-              className="inline-flex items-center gap-1.5 rounded-full border border-[#e09a43]/55 bg-[#3d2518]/90 px-3.5 py-1.5 font-caps text-[10px] font-semibold uppercase tracking-[0.15em] text-[#f4c070] transition hover:border-[#e09a43] hover:bg-[#4e2f1e]"
+              className="inline-flex w-fit shrink-0 items-center gap-1.5 rounded-full border border-[#e09a43]/55 bg-[#3d2518]/90 px-3.5 py-1.5 font-caps text-[10px] font-semibold uppercase tracking-[0.15em] text-[#f4c070] transition hover:border-[#e09a43] hover:bg-[#4e2f1e] cursor-pointer"
             >
               <IconBookOpen className="h-3.5 w-3.5" />
               {isBookOpen ? "Cerrar libro" : "Abrir libro"}
             </button>
           </div>
+
+          {/* Compact Single-Row Horizontal Scrollable Bookmark Strip */}
+          <div className="v20-no-scrollbar flex items-center gap-1.5 overflow-x-auto pb-1">
+            {CHAPTERS.map((chap, idx) => {
+              const isSelected = isBookOpen && activeIndex === idx;
+              return (
+                <button
+                  key={chap.pageNumber}
+                  type="button"
+                  onClick={() => flipToChapter(idx, true)}
+                  className={`shrink-0 rounded-full border px-3 py-1 font-mono text-[11px] font-semibold transition cursor-pointer ${
+                    isSelected
+                      ? "border-[#e09a43] bg-[#6b1a2c] text-[#f6ecdc] shadow-[0_6px_16px_rgba(107,26,44,0.45)]"
+                      : "border-[#f6ecdc]/20 bg-[#2b1a11]/75 text-[#d7c4ae] hover:border-[#e09a43]/55 hover:text-[#f6ecdc]"
+                  }`}
+                >
+                  {chap.pageNumber} · {chap.pillLabel}
+                </button>
+              );
+            })}
+          </div>
         </div>
 
         {/* 3D Interactive Book Stage */}
-        <div className="v20-book-stage mt-8 sm:mt-10">
+        <div className="v20-book-stage mt-7 sm:mt-9">
           {!isBookOpen ? (
             /* CLOSED EMBOSSED LEATHER HARDCOVER */
             <div className="v20-book-cover-anim mx-auto max-w-[345px] sm:max-w-[420px]">
               <button
                 type="button"
                 onClick={() => handleOpenBook()}
-                className="group relative block w-full text-left focus:outline-none"
-                aria-label="Abrir el libro de historia de 20sobre20"
+                className="group relative block w-full text-left focus:outline-none cursor-pointer"
+                aria-label="Abrir el libro de historia y galería de 20sobre20"
               >
-                {/* Ground shadow */}
                 <div
                   aria-hidden="true"
                   className="pointer-events-none absolute -bottom-4 inset-x-4 h-7 rounded-full bg-black/55 blur-xl"
                 />
 
-                {/* Stacked cream paper edges peeking on right */}
                 <div
                   aria-hidden="true"
                   className="pointer-events-none absolute bottom-2 right-0 top-2 w-3.5 translate-x-2 rounded-r-[6px] border-y border-r border-[#bda37e] bg-gradient-to-r from-[#dfd0b5] via-[#f4ead6] to-[#d9c7a8] shadow-md"
                 />
 
-                {/* Leather cover board */}
                 <div
                   className="relative overflow-hidden rounded-l-[8px] rounded-r-[16px] border border-[#d9a452]/50 px-7 py-10 sm:px-9 sm:py-12 shadow-[0_24px_55px_rgba(14,7,4,0.68)] transition-transform duration-500 group-hover:-translate-y-1"
                   style={{
@@ -787,7 +880,6 @@ export default function RanchTimelineSection() {
                       "radial-gradient(circle at 75% 22%, rgba(217,164,82,0.18), transparent 55%), linear-gradient(135deg, #5e1526 0%, #44101c 54%, #2d1215 100%)",
                   }}
                 >
-                  {/* Bound spine ribs on left */}
                   <div
                     aria-hidden="true"
                     className="pointer-events-none absolute inset-y-0 left-0 w-7 border-r border-[#d9a452]/30 bg-gradient-to-r from-[#240a10] via-[#4a1220] to-[#340c16]"
@@ -798,7 +890,6 @@ export default function RanchTimelineSection() {
                     <span className="absolute inset-x-1 bottom-12 h-1.5 rounded-full bg-[#d9a452]/40" />
                   </div>
 
-                  {/* Gold foil double inset border */}
                   <div
                     aria-hidden="true"
                     className="pointer-events-none absolute inset-3.5 left-9 rounded-[6px] border border-[#d9a452]/55"
@@ -811,10 +902,9 @@ export default function RanchTimelineSection() {
                   <BrassCorner position="tr" />
                   <BrassCorner position="br" />
 
-                  {/* Cover Embossed Typography */}
                   <div className="relative z-10 flex flex-col items-center pl-4 text-center">
                     <span className="font-caps text-[10px] font-semibold uppercase tracking-[0.28em] text-[#e8be78]">
-                      Edición de Origen · Perú
+                      Edición Ilustrada · 10 Hojas
                     </span>
 
                     <div className="my-4 flex items-center gap-2.5">
@@ -827,7 +917,7 @@ export default function RanchTimelineSection() {
                       VEINTE SOBRE VEINTE
                     </p>
                     <p className="mt-2 font-editorial text-base italic text-[#e8be78]">
-                      Crónica Ganadera
+                      Crónica Ganadera & Archivo
                     </p>
                     <p className="mt-1 font-mono text-[11px] uppercase tracking-[0.2em] text-[#d5bca0]">
                       Desde 2015 · Punta Hermosa
@@ -845,20 +935,17 @@ export default function RanchTimelineSection() {
             <div className="v20-book-open-anim">
               {/* DESKTOP (>= 768px): REALISTIC TWO-PAGE HARDCOVER SPREAD */}
               <div className="relative mx-auto hidden max-w-[930px] md:block">
-                {/* Ambient book shadow on wooden table */}
                 <div
                   aria-hidden="true"
                   className="pointer-events-none absolute -bottom-5 inset-x-8 h-9 rounded-full bg-black/55 blur-xl"
                 />
 
-                {/* Burgundy satin ribbon bookmark protruding beneath center spine */}
                 <div
                   aria-hidden="true"
                   className="pointer-events-none absolute -bottom-7 left-1/2 z-0 h-10 w-5 -translate-x-1/2 bg-gradient-to-b from-[#6b1a2c] to-[#4a101d] shadow-md"
                   style={{ clipPath: "polygon(0 0, 100% 0, 100% 100%, 50% 78%, 0 100%)" }}
                 />
 
-                {/* Outer leather hardcover frame */}
                 <div
                   className="relative z-10 rounded-[18px] border border-[#d9a452]/40 p-3 shadow-[0_28px_65px_rgba(12,6,3,0.72)]"
                   style={{
@@ -866,17 +953,14 @@ export default function RanchTimelineSection() {
                       "linear-gradient(90deg, #4b1220 0%, #5c1627 46%, #2b0b12 50%, #5c1627 54%, #4b1220 100%)",
                   }}
                 >
-                  {/* Stacked paper block border */}
                   <div className="relative rounded-[10px] border-x-[6px] border-b-[5px] border-[#dfd0b6] bg-[#e9dcc4] shadow-inner">
-                    {/* Open two-page spread stage */}
-                    <div
-                      className="v20-book-stage relative grid h-[450px] lg:h-[470px] grid-cols-2 overflow-hidden rounded-[6px]"
-                    >
+                    <div className="v20-book-stage relative grid h-[450px] lg:h-[470px] grid-cols-2 overflow-hidden rounded-[6px]">
                       {/* Base Left Page */}
                       <div className="relative h-full overflow-hidden">
                         <LeftPhotoPage
                           chapter={baseLeftChapter}
                           onPrev={handlePrev}
+                          onZoom={setZoomChapter}
                           canPrev={chapterIndex > 0 && !turnAnim}
                         />
                       </div>
@@ -902,7 +986,7 @@ export default function RanchTimelineSection() {
                         <div className="mx-auto h-full w-[1px] border-l border-dashed border-[#f7f1e3]/35" />
                       </div>
 
-                      {/* Animated 3D Spine-Hinged Turning Leaf (Single Face at a Time -> 0% Safari Mirroring) */}
+                      {/* Animated 3D Spine-Hinged Turning Leaf */}
                       {turnAnim && desktopLeafChapter ? (
                         <div
                           key={`${turnAnim.from}-${turnAnim.to}-${turnAnim.dir}`}
@@ -964,7 +1048,6 @@ export default function RanchTimelineSection() {
                       "linear-gradient(145deg, #5a1525 0%, #3d0f1a 55%, #2a1014 100%)",
                   }}
                 >
-                  {/* Stacked cream paper bottom edge */}
                   <div className="v20-book-stage overflow-hidden rounded-[11px] border-b-[4px] border-[#dfd0b6] bg-[#e9dcc4]">
                     <div
                       key={
@@ -991,6 +1074,7 @@ export default function RanchTimelineSection() {
                           total={CHAPTERS.length}
                           onPrev={handlePrev}
                           onNext={handleNext}
+                          onZoom={setZoomChapter}
                           canPrev={chapterIndex > 0 && !turnAnim}
                           canNext={chapterIndex < CHAPTERS.length - 1 && !turnAnim}
                           interactive={!turnAnim}
@@ -1000,13 +1084,52 @@ export default function RanchTimelineSection() {
                   </div>
                 </div>
                 <p className="mt-2.5 text-center font-mono text-[10px] uppercase tracking-[0.16em] text-[#cbb8a3]/85">
-                  Desliza o toca “Pasar hoja” · Capítulo {activeChapter.roman} de IV
+                  Desliza o toca “Pasar hoja” · Capítulo {activeChapter.roman} de {TOTAL_ROMAN}
                 </p>
               </div>
             </div>
           )}
         </div>
       </div>
+
+      {/* Photo Zoom Lightbox for Book Illustrations */}
+      {zoomChapter ? (
+        <div
+          role="dialog"
+          aria-label={`Fotografía ampliada: ${zoomChapter.caption}`}
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/88 p-4 backdrop-blur-sm"
+          onClick={() => setZoomChapter(null)}
+        >
+          <div
+            className="relative w-full max-w-3xl overflow-hidden rounded-3xl border border-[#f6ecdc]/20 bg-[#23150e] shadow-2xl"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <img
+              src={zoomChapter.image}
+              alt={zoomChapter.alt}
+              className="max-h-[72vh] w-full bg-[#160d09] object-contain"
+            />
+            <div className="flex items-center justify-between gap-3 px-5 py-3.5">
+              <div>
+                <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-[#e09a43]">
+                  Capítulo {zoomChapter.roman} · {zoomChapter.year}
+                </p>
+                <p className="text-xs sm:text-sm font-medium text-[#f6ecdc]">
+                  {zoomChapter.caption}
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={() => setZoomChapter(null)}
+                aria-label="Cerrar fotografía ampliada"
+                className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#6b1a2c] text-xs font-bold text-[#f6ecdc] hover:bg-[#8e243c] cursor-pointer"
+              >
+                ✕
+              </button>
+            </div>
+          </div>
+        </div>
+      ) : null}
     </section>
   );
 }
