@@ -31,7 +31,7 @@ const MILESTONES = [
 
 export default function RanchTimelineSection() {
   return (
-    <section id="historia" className="bg-[#0e0c0b] py-20 sm:py-28 text-[#efe3cf]">
+    <section id="historia" className="bg-[#0e0c0b] py-16 sm:py-20 text-[#efe3cf]">
       <div className="wrap">
         <div className="max-w-3xl" data-reveal="">
           <p className="font-caps text-[11px] font-semibold uppercase tracking-[0.22em] text-[#b9803a]">
@@ -47,7 +47,7 @@ export default function RanchTimelineSection() {
           </p>
         </div>
 
-        <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
           {MILESTONES.map((m) => (
             <article
               key={m.year}

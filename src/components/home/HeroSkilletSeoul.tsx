@@ -292,7 +292,7 @@ export default function HeroSkilletSeoul() {
   };
 
   return (
-    <section className="relative min-h-[calc(100vh-74px)] overflow-hidden bg-[#0c0b0b] text-[#efe3cf]">
+    <section className="relative min-h-[min(calc(100vh-74px),860px)] flex flex-col justify-between overflow-hidden bg-[#0c0b0b] text-[#efe3cf]">
       {/* Seoul-style warm top-right corner radial glow */}
       <div
         aria-hidden="true"
