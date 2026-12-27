@@ -1,17 +1,40 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { RESTAURANT } from "@/lib/site";
 
 export default function LocationAndChannelsSection() {
+  const mapCardRef = useRef<HTMLDivElement | null>(null);
   const [mapLoaded, setMapLoaded] = useState(false);
+
+  useEffect(() => {
+    const el = mapCardRef.current;
+    if (!el || mapLoaded) return;
+    if (typeof IntersectionObserver === "undefined") {
+      setMapLoaded(true);
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          setMapLoaded(true);
+          observer.disconnect();
+        }
+      },
+      { rootMargin: "450px 0px" }
+    );
+
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [mapLoaded]);
 
   return (
     <section
       id="ubicacion"
       className="v20-wood-surface border-t border-[#f6ecdc]/12 py-16 sm:py-24 text-[#f6ecdc]"
     >
-      <div className="wrap space-y-14">
+      <div className="wrap space-y-12">
         {/* Channels Bar: Store 20sobre20.pe + Delivery + WhatsApp */}
         <div className="v20-wood-card grid gap-6 lg:grid-cols-12 items-center rounded-[2rem] border p-6 sm:p-10">
           <div className="lg:col-span-6 space-y-4">
@@ -78,9 +101,12 @@ export default function LocationAndChannelsSection() {
           </div>
         </div>
 
-        {/* Location + Click-to-Load Google Maps (Zero LCP Penalty) */}
-        <div className="grid gap-8 lg:grid-cols-12 items-stretch">
-          <div className="v20-wood-card lg:col-span-5 flex flex-col justify-between rounded-[2rem] border p-6 sm:p-8 space-y-6">
+        {/* Single Unified Location Card with Integrated Google Maps */}
+        <div
+          ref={mapCardRef}
+          className="v20-wood-card grid lg:grid-cols-12 overflow-hidden rounded-[2rem] border"
+        >
+          <div className="lg:col-span-5 flex flex-col justify-between p-6 sm:p-8 space-y-5">
             <div className="space-y-4">
               <p className="font-caps text-[11px] font-semibold uppercase tracking-[0.22em] text-[#b9803a]">
                 Visítanos en el Sur Chico
@@ -116,7 +142,7 @@ export default function LocationAndChannelsSection() {
               </div>
             </div>
 
-            <div className="flex flex-wrap gap-3 pt-2">
+            <div className="flex flex-wrap gap-3 pt-1">
               <a
                 href={RESTAURANT.mapsUrl}
                 target="_blank"
@@ -136,38 +162,21 @@ export default function LocationAndChannelsSection() {
             </div>
           </div>
 
-          <div className="lg:col-span-7 overflow-hidden rounded-[2rem] border border-[#f6ecdc]/18 bg-[#352015] min-h-[380px] relative">
+          <div className="lg:col-span-7 relative min-h-[250px] sm:min-h-[320px] lg:min-h-[390px] border-t lg:border-t-0 lg:border-l border-[#f6ecdc]/14 bg-[#26160f]">
             {mapLoaded ? (
               <iframe
                 title="Mapa de ubicación de 20sobre20 en Punta Hermosa"
                 src={RESTAURANT.mapsEmbedUrl}
-                className="h-full w-full min-h-[380px] border-0"
+                className="h-full w-full min-h-[250px] sm:min-h-[320px] lg:min-h-[390px] border-0"
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
               />
             ) : (
-              <div className="relative h-full min-h-[380px] w-full flex flex-col items-center justify-center p-6 text-center">
-                <img
-                  src="/media/ig-12-fachada-noche.webp"
-                  alt="Fachada de 20sobre20 Restaurante en Punta Hermosa"
-                  width={900}
-                  height={600}
-                  loading="lazy"
-                  className="absolute inset-0 h-full w-full object-cover opacity-35"
-                />
-                <div className="relative z-10 max-w-md space-y-4 rounded-3xl border border-[#efe3cf]/20 bg-[#0c0b0b]/85 p-6 backdrop-blur-md">
-                  <p className="font-mono text-xs font-bold text-[#e09a43]">
-                    📍 {RESTAURANT.plusCode}
-                  </p>
-                  <p className="font-editorial text-xl text-[#efe3cf]">{RESTAURANT.address}</p>
-                  <button
-                    type="button"
-                    onClick={() => setMapLoaded(true)}
-                    className="rounded-full bg-[#efe3cf] px-6 py-3 text-xs font-bold text-[#16120f] hover:bg-white transition-colors cursor-pointer"
-                  >
-                    Cargar mapa interactivo de Google Maps
-                  </button>
-                </div>
+              <div
+                aria-hidden="true"
+                className="flex h-full min-h-[250px] sm:min-h-[320px] lg:min-h-[390px] w-full items-center justify-center bg-[#26160f] text-xs font-mono text-[#c7b49e]/65"
+              >
+                Cargando mapa de Punta Hermosa…
               </div>
             )}
           </div>
