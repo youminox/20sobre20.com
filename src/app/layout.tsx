@@ -15,6 +15,7 @@ import {
   SITE_TAGLINE,
   SITE_URL,
 } from "@/lib/site";
+import AmazonClickTracker from "./AmazonClickTracker";
 
 const gelasio = Gelasio({
   subsets: ["latin"],
@@ -96,6 +97,7 @@ export default function RootLayout({
         <Footer />
         <ViewportFireFrame />
         <ChatWidget />
+              <AmazonClickTracker />
       </body>
     </html>
   );
