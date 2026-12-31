@@ -1,6 +1,6 @@
 import Link from "next/link";
 import ReadingProgress from "@/components/ReadingProgress";
-import AmazonProductCard from "@/components/AmazonProductCard";
+import AmazonLiveComparisonBlock from "@/components/AmazonLiveComparisonBlock";
 import { getClusterById, LEGAL_OWNER, SITE_NAME, SITE_URL } from "@/lib/site";
 import { SUBTYPE_LABELS, type ArticleCardDTO, type ArticleData } from "@/lib/types";
 
@@ -316,22 +316,18 @@ export default function ArticleLayout({
               </section>
             )}
 
-            {/* Products Analyzed / Recommended */}
+            {/* Products Analyzed / Recommended (Live Amazon Creators API ES + Cards/Table Toggle) */}
             {article.products && article.products.length > 0 && (
-              <section id="modelos-analizados" className="min-w-0 scroll-mt-24 space-y-5">
-                <h2 className="break-words font-editorial text-2xl sm:text-3xl font-bold text-[#1a1310]">
-                  {article.type === "transactional"
+              <AmazonLiveComparisonBlock
+                products={article.products}
+                heading={
+                  article.type === "transactional"
                     ? article.transactionalSubtype === "single-product"
                       ? "Análisis Detallado y Alternativas en Amazon"
                       : "Modelos Recomendados y Comparativa Real"
-                    : "Equipamiento Recomendado en Amazon"}
-                </h2>
-                <div className="space-y-5">
-                  {article.products.map((prod, idx) => (
-                    <AmazonProductCard key={prod.name} product={prod} index={idx} />
-                  ))}
-                </div>
-              </section>
+                    : "Equipamiento Recomendado en Amazon"
+                }
+              />
             )}
 
             {/* Deep Editorial Sections */}
