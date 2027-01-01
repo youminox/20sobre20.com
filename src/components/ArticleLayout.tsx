@@ -168,7 +168,7 @@ export default function ArticleLayout({
                 showImage ? "lg:grid-cols-12 lg:items-center" : "max-w-4xl"
               }`}
             >
-              <div className={`min-w-0 ${showImage ? "lg:col-span-7" : ""}`}>
+              <div className={`min-w-0 ${showImage ? "min-w-0 lg:col-span-7" : ""}`}>
                 <div className="flex flex-wrap items-center gap-2">
                   {cluster && (
                     <Link
