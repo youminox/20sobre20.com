@@ -27,7 +27,7 @@ export default function AmazonButton({
   directUrl,
   regionOverride,
 }: AmazonButtonProps) {
-  const [detectedRegion, setDetectedRegion] = useState<AmazonStoreRegion>("US");
+  const [detectedRegion, setDetectedRegion] = useState<AmazonStoreRegion>("ES");
 
   useEffect(() => {
     setDetectedRegion(detectUserAmazonRegion());

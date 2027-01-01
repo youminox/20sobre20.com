@@ -37,7 +37,7 @@ export default function AmazonProductCard({
   initialDimensions = [],
   bundleLive = false,
 }: AmazonProductCardProps) {
-  const [detectedRegion, setDetectedRegion] = useState<AmazonStoreRegion>("US");
+  const [detectedRegion, setDetectedRegion] = useState<AmazonStoreRegion>("ES");
   const [imgFailed, setImgFailed] = useState(false);
   const [variations, setVariations] = useState<AmazonLiveVariation[]>(initialVariations);
   const [dimensions, setDimensions] = useState<string[]>(initialDimensions);
